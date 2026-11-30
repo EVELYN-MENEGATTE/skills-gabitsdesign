@@ -192,3 +192,27 @@
 **Arquivos alterados**
 - No artifact: `project/Main.dc.html`
 - No repo: `web-design/estilos/demos/brasa-lenta/refinar-assinaturas/etapas.py`, `etapa-0.html` … `etapa-8.html` (9 commits), `LOG.md`
+
+## 2026-11-30 19:50 (America/Sao_Paulo) — polish (Impeccable) na Brasa Lenta
+
+**O que foi feito**
+- Pedido: `/impeccable-ajustes`. O comando não existe na sessão; foi interpretado como `/impeccable polish` na landing Brasa Lenta, usando a cópia da skill Impeccable deste repo (`web-design/impeccable`).
+- `impeccable context` sem PRODUCT.md/DESIGN.md: refino estreito, o visual atual (skill `estilo-noturno-cinematografico`) é a autoridade.
+- `impeccable detect` sinalizou:
+  - itálico serifado em títulos, fonte Instrument Serif e marquee: mantidos, porque fazem parte do brief/estilo;
+  - entrelinha apertada no manifesto: ajustada;
+  - padding "colado" em seções de tela cheia: falso positivo;
+  - eyebrow acima de título: corrigido.
+- `impeccable shot` em 1440×900 e 390×844, com uma cópia de preview do .dc.html renderizada localmente com as imagens.
+- Contraste conferido (mínimo 4,65:1; botão brasa 4,76:1).
+- Correções:
+  1. a entrada do hero parte de um estado já visível (opacidade .25 → 1, 0,9 s, ease-out exponencial), para o nome não sumir se a animação não rodar;
+  2. seleção de texto e foco de teclado no tom brasa (`::selection`, `a:focus-visible`);
+  3. saíram os eyebrows "A casa" e "O casarão"; "A semana na casa" virou o título da agenda;
+  4. preço sem quebra de linha (o "R$ 46" do Old Fashioned quebrava em duas);
+  5. legendas das polaroids em tamanho fluido (15–20 px) para caber no celular;
+  6. entrelinha do manifesto de 1,18 para 1,24.
+
+**Arquivos alterados**
+- No artifact: `project/Main.dc.html`
+- No repo: `LOG.md`
