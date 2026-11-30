@@ -89,3 +89,14 @@
 **Arquivos alterados**
 - Criado: `web-design/estilos/GUIA.md`
 - Editados: `web-design/estilos/README.md`, `LOG.md`
+
+## 2026-11-30 19:45 (America/Sao_Paulo) — skill long-footer
+
+**O que foi feito**
+- Estudados 8 rodapés de referência: Meridian (gravura sépia de trem), Offline (Macintosh no morro, 3D), QED (montanhas em nanquim com grade tracejada), Linger (poltrona de margaridas à noite), Vellmont Partners (torre P&B nas nuvens), Phosphor (pixel art de CRT), Kenzan (kanji + samurai em sumi-e, links em grade de células), Hashi (ponte em toile violeta).
+- Criada a skill `long-footer` em `web-design/componentes/`: anatomia, 3 layouts (horizonte, objeto-herói, metade/metade), regras de texto (frase-metáfora, colunas no tema), catálogo de 8 estilos de ilustração com paleta e prompt de geração, ideias para Átrio, Aura e GabitsDesign, HTML/CSS base com máscara e `mix-blend-mode`, extras por estilo, movimento, acessibilidade, performance e checklist.
+- Nova pasta `web-design/componentes/` com README.
+
+**Arquivos alterados**
+- Criados: `web-design/componentes/README.md`, `web-design/componentes/long-footer/SKILL.md`
+- Editados: `web-design/README.md`, `README.md`, `LOG.md`
