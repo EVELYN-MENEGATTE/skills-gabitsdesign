@@ -261,3 +261,18 @@
 **Arquivos alterados**
 - No artifact: `project/Main.dc.html`
 - No repo: `LOG.md`
+
+## 2026-11-30 20:05 (America/Sao_Paulo) — correções de mobile na Brasa Lenta
+
+**O que foi feito**
+- Relato da usuária: "o site no mobile não funciona bem". Render conferido em 390×844 e 360×740.
+- Causas encontradas e corrigidas:
+  1. **Alturas em `vh`** no hero (100vh) e no balcão (92vh). No canvas de Design, o `vh` é medido pela moldura do artboard, não pela tela do celular, e as seções podiam ficar enormes ou desproporcionais. Trocadas por `clamp()` em px: hero de 620 a 920 px, balcão de 560 a 860 px.
+  2. **Palavra que se abre no celular**: as palavras saíam da tela e a imagem ficava estreita. Até 760 px a seção vira coluna: imagem em 4:5 na largura toda, "Brasa *Lenta*" abaixo e legenda em fluxo normal, sem animação lateral.
+  3. **Menu em 3 linhas no celular**: o botão "Reservar mesa" do menu some até 760 px, porque a barra fixa já faz esse papel. O menu fica em 2 linhas (logo + links).
+- Conferido: o hero cabe na primeira tela do celular, a seção do balcão aparece inteira e o desktop continua igual.
+- Regra aprendida para a skill: em canvas de Design, nada de `vh` em seção; usar px/`clamp()`.
+
+**Arquivos alterados**
+- No artifact: `project/Main.dc.html`
+- No repo: `LOG.md`

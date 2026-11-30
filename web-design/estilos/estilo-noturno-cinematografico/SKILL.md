@@ -85,6 +85,7 @@ Tudo lento. Nada de bounce, nada abaixo de 0.6 s em entradas grandes. Respeite `
 
 - Escuro demais: texto `--muted` abaixo de 4.5:1 de contraste. Confira.
 - Vídeo pesado: use no máximo 3–5 MB, `poster`, `preload="metadata"` e versão estática no mobile.
+- Seção com altura em `vh` (hero 100vh, "palavra que se abre" em 92vh) quebra dentro de canvas/iframe e varia com a barra do navegador no celular. Prefira `clamp()` em px (ex.: hero `clamp(620px, 48vw + 200px, 920px)`) e, até 760 px, transforme efeitos laterais (palavra que se abre) em coluna sem animação.
 - Misturar fotos de bancos diferentes quebra a atmosfera. Se não houver foto própria, trate todas igual (mesma curva, grão, temperatura).
 - Serifada bold em tudo vira "convite de casamento". Mantenha peso fino.
 
