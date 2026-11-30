@@ -75,3 +75,17 @@
 **Arquivos alterados**
 - Criados: `web-design/estilos/README.md`, `web-design/estilos/<8 pastas>/SKILL.md`
 - Editados: `web-design/GUIA.md` (linhas "Estilos" na etapa Direção e "Evitar template genérico" na etapa Revisar), `web-design/README.md` (menção à pasta estilos), `README.md` (link para estilos), `LOG.md`
+
+## 2026-11-30 19:35 (America/Sao_Paulo) — guia dos estilos por segmento
+
+**O que foi feito**
+- Criado `web-design/estilos/GUIA.md`, com:
+  - decisão em 3 perguntas (urgência? app/software? o que o cliente vende?);
+  - um capítulo por estilo: o que é, sensação, referências, tabela "ideal para / funciona com adaptação / evite" e sinal de que é o estilo certo;
+  - índice rápido segmento → estilo principal e alternativa (36 segmentos, incluindo Átrio, Aura, GabitsDesign e Vitrine FanPop);
+  - regras gerais (um estilo por site, conteúdo dá a personalidade, sempre terminar com evitar-template-generico).
+- Link para o guia adicionado no README da pasta.
+
+**Arquivos alterados**
+- Criado: `web-design/estilos/GUIA.md`
+- Editados: `web-design/estilos/README.md`, `LOG.md`
