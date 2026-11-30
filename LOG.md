@@ -172,3 +172,23 @@
 **Arquivos alterados**
 - No artifact: `project/Main.dc.html` + 9 assets
 - No repo: criado `web-design/estilos/demos/brasa-lenta/gerar-imagens.py`; editado `LOG.md`
+
+## 2026-11-30 19:47 (America/Sao_Paulo) — refinar-secao aplicado na Brasa Lenta (Assinaturas da casa)
+
+**O que foi feito**
+- Primeiro uso real da skill `refinar-secao`, na seção de drinks da Brasa Lenta. Trabalho da seção: fazer a pessoa querer provar e reservar.
+- Um commit por etapa, cada um com o snapshot da seção em `web-design/estilos/demos/brasa-lenta/refinar-assinaturas/etapa-N.html`. O script `etapas.py` refaz todas as etapas a partir do original.
+  1. **Limpar:** saiu o subtítulo que repetia o manifesto ("a carta troca a cada estação") e as frases de efeito nas descrições. Também saiu "O drink que dá nome à casa", que era falso: a casa se chama Brasa Lenta.
+  2. **Texto:** "Assinaturas da casa" → "Os três de *sempre*"; ingredientes como lista de fatos com "·"; novo CTA "Reservar para provar".
+  3. **Tipografia:** itálico decorativo saiu dos nomes dos drinks (fica só no título); preço com números tabulares; ingredientes como rótulo pequeno em caixa alta.
+  4. **Imagem:** a foto virou o card, com nome, preço e ingredientes sobre a imagem e escurecimento na base.
+  5. **Cor:** filete de 3 px no topo de cada card com a cor do drink (Negroni #b8322a, Caju #d9862e, Rapadura #8a4a22); acento brasa só no CTA, com alvo de 44 px.
+  6. **Controles:** pulada. São 3 itens fixos, sem carrossel e sem setas.
+  7. **Layout:** título menor, contêiner de 1320 para 1440 px, card do meio descendo até 96 px para dar ritmo editorial.
+  8. **Micro-interação:** foto aproxima 4% no hover em 350 ms (CSS `.bl-card` no helmet; desligada com `prefers-reduced-motion`).
+  9. **Efeito de assinatura:** não feito (opcional). A página já tem o seu: a palavra que se abre.
+- Versão final publicada no canvas da Brasa Lenta.
+
+**Arquivos alterados**
+- No artifact: `project/Main.dc.html`
+- No repo: `web-design/estilos/demos/brasa-lenta/refinar-assinaturas/etapas.py`, `etapa-0.html` … `etapa-8.html` (9 commits), `LOG.md`
