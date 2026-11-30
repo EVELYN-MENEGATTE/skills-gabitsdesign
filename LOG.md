@@ -112,3 +112,24 @@
 **Arquivos alterados**
 - Criados: `web-design/estilos/estilo-hud-tecnico/SKILL.md`, `web-design/processos/README.md`, `web-design/processos/refinar-secao/SKILL.md`
 - Editados: `web-design/estilos/README.md`, `web-design/estilos/GUIA.md`, `web-design/README.md`, `README.md`, `LOG.md`
+
+## 2026-11-30 20:05 (America/Sao_Paulo) — temas fictícios para testar as skills
+
+**O que foi feito**
+- Criado `web-design/estilos/TEMAS.md`, com uma marca fictícia para cada skill de site:
+  - Brasa Lenta (bar, noturno cinematográfico)
+  - Alecrim (cosmética botânica, editorial claro)
+  - Vão Arquitetura (suíço tipográfico)
+  - Prumo (gestão financeira de clínicas, profissional caloroso)
+  - Volt Já (eletricistas 24h, serviço local bold)
+  - Feirinha (app de feira orgânica, produto em fragmentos)
+  - Lastro (conciliação com IA, SaaS escuro)
+  - Torno Zero (usinagem CNC, HUD técnico)
+  - Ponte (gateway de Pix, long-footer)
+- Cada tema traz: conceito, público, promessa, paleta em hex, fontes, hero (título, subtítulo, CTAs), seções com textos, efeito de assinatura e rodapé.
+- Incluídos dois exercícios: Agulha Fina (seção de serviços genérica de um estúdio de tatuagem, com o resultado esperado em cada uma das 9 etapas do `refinar-secao`) e Sorriso Perfeito (página odontológica com 12+ sinais de template para auditar com o `evitar-template-generico`).
+- Link no README da pasta estilos.
+
+**Arquivos alterados**
+- Criado: `web-design/estilos/TEMAS.md`
+- Editados: `web-design/estilos/README.md`, `LOG.md`

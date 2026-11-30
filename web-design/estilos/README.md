@@ -2,6 +2,8 @@
 
 9 skills de **direção visual**, criadas pela GabitsDesign a partir do estudo de cerca de 45 landings de referência (posts da Pentaclay no X e gravações de tela). São 8 estilos e 1 filtro anti-template.
 
+**Para testar:** [TEMAS.md](TEMAS.md) tem uma marca fictícia completa para cada skill de site (Brasa Lenta, Alecrim, Vão Arquitetura, Prumo, Volt Já, Feirinha, Lastro, Torno Zero, Ponte) e dois exercícios (refinar-secao e evitar-template-generico).
+
 **Para escolher qual usar, leia o [GUIA.md](GUIA.md)** (o que é cada estilo, para qual segmento serve e um índice segmento → estilo).
 
 Cada pasta tem um `SKILL.md` com: quando usar e quando não usar, referências estudadas, paleta em CSS, tipografia (fontes gratuitas), direção de imagem, layout, seções típicas, movimento (com valores), voz do texto, armadilhas e checklist.
