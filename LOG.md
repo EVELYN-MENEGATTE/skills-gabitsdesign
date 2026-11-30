@@ -216,3 +216,34 @@
 **Arquivos alterados**
 - No artifact: `project/Main.dc.html`
 - No repo: `LOG.md`
+
+## 2026-11-30 19:55 (America/Sao_Paulo) — critique (Impeccable) + correções na Brasa Lenta
+
+**O que foi feito**
+- Pedido de usar fotos reais da internet: não foi possível. O ambiente bloqueia bancos de imagem e o canvas não carrega imagens hospedadas fora dele. Pedido à usuária: anexar fotos do Unsplash/Pexels/Wikimedia, com termos de busca sugeridos.
+- `/impeccable critique` rodado em modo reduzido (single-context, sem subagentes). Nota 17/24 (71%, "Bom"), com as heurísticas 5, 7, 9 e 10 como n/a.
+  - Problemas P1: reserva sem saída; imagens geradas com cara de ilustração.
+  - Problemas P2: agenda sem informação; reserva longe do polegar no celular.
+  - Problemas P3: marquee sem pausa, link falso do Instagram, palavra que se abre estourando em 390 px.
+- O snapshot foi salvo em `web-design/estilos/demos/brasa-lenta/critica/`.
+- A usuária escolheu começar pela barra fixa no celular e resolver os 5 itens. Correções publicadas:
+  1. **Barra fixa no celular** (≤760 px) com "Reservar mesa" e WhatsApp, alvos de 48 px; o rodapé ganha espaço no fim para não ficar coberto.
+  2. **Reserva de verdade**: formulário com noite, data (mínimo hoje), horário, pessoas, nome e WhatsApp, com labels.
+     - Se faltar algo, mensagem dizendo o que falta e foco no primeiro campo vazio.
+     - Ao enviar, confirmação com resumo ("Jazz de Sexta, 12/12 às 21h, 2 pessoas"), prazo de resposta e "Fazer outro pedido".
+     - Botão "Prefiro o WhatsApp" e bloco para grupos acima de 6.
+     - Artboard marcado como interativo.
+  3. **Agenda informativa**: horário, atração e couvert em cada noite. Tocar numa noite já preenche a noite no formulário de reserva.
+  4. **Detalhes**:
+     - faixa rolante com botão de pausa (44 px, com rótulo) e pausa no hover;
+     - "Brasa Lenta" cabe em 390 px;
+     - legenda do balcão mais legível;
+     - itálico tirado de "Guarde a sua mesa";
+     - Instagram falso trocado por "Como chegar" (Google Maps);
+     - aviso de venda proibida para menores de 18 anos.
+  5. **Fotos reais**: pendente, aguardando os arquivos.
+- O link do WhatsApp usa `wa.me/?text=…`, sem número (abre a escolha de contato). Trocar pelo número real quando houver.
+
+**Arquivos alterados**
+- No artifact: `project/Main.dc.html`, `project/canvas.json` (altura 7300, `is_interactive`)
+- No repo: `web-design/estilos/demos/brasa-lenta/critica/2026-11-30T22-50-08Z__main-dc-html.md`, `LOG.md`
