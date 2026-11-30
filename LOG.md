@@ -133,3 +133,25 @@
 **Arquivos alterados**
 - Criado: `web-design/estilos/TEMAS.md`
 - Editados: `web-design/estilos/README.md`, `LOG.md`
+
+## 2026-11-30 19:41 (America/Sao_Paulo) — primeiro site de teste: Brasa Lenta
+
+**O que foi feito**
+- Gerada a landing da marca fictícia Brasa Lenta (tema 1 de `web-design/estilos/TEMAS.md`), seguindo a skill `estilo-noturno-cinematografico`. Publicada como canvas de Design no Claude: https://claude.ai/artifact/F9PJhQnM5gvUh7fZncFUNr (privado).
+- Seções:
+  - hero com brilho de vela animado e grão;
+  - manifesto em dois tons;
+  - palavra que se abre com o scroll ("Brasa ← → Lenta" revelando o balcão, com CSS scroll-driven animation);
+  - assinaturas (3 drinks);
+  - casarão em vinho com polaroids rotacionadas;
+  - marquee;
+  - agenda centralizada em serifada com destaque no hover;
+  - reserva com endereço e horário;
+  - rodapé com "Brasa" gigante e foco de luz.
+- Fontes: Instrument Serif + IBM Plex Sans. Paleta da skill (#120d0b, #1c1410, #3d1216, #efe6da, #c2643a).
+- Fotos e vídeo ficaram como placeholders atmosféricos rotulados ([ FOTO: … ]), sem imagens de terceiros.
+- Todos os movimentos são desligados com `prefers-reduced-motion`.
+
+**Arquivos** (no artifact, não no repo)
+- `project/canvas.json`, `project/Main.dc.html`
+- Editado no repo: `LOG.md`
