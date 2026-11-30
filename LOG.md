@@ -100,3 +100,15 @@
 **Arquivos alterados**
 - Criados: `web-design/componentes/README.md`, `web-design/componentes/long-footer/SKILL.md`
 - Editados: `web-design/README.md`, `README.md`, `LOG.md`
+
+## 2026-11-30 19:55 (America/Sao_Paulo) — estilo-hud-tecnico e refinar-secao
+
+**O que foi feito**
+- Criada `web-design/estilos/estilo-hud-tecnico`, a partir de 7 referências (aeroespacial "Engineering Air Superiority", chip "engineered intelligence", Vector, Atomic Sleep/Aura6, Iris, usinagem CNC "Built to print with zero deviation", Quorum). Traz duas bases de cor (escura e clara de laboratório) + acento elétrico, 3 caminhos tipográficos, o "kit HUD" (callouts, cantos de enquadramento, miras, faixas de status, painel de dados, cursores nomeados), seções, movimento, voz, armadilhas e checklist.
+- Criada `web-design/processos/refinar-secao`, generalizada a partir de um vídeo de redesign de carrossel em 9 etapas. As etapas: limpar, texto, tipografia, imagem, cor, controles, layout, micro-interação e efeito de assinatura (opcional). Inclui regras de trabalho (uma camada por vez, um commit por etapa), tabela de efeitos de assinatura por tipo de seção, receita de carrossel cilíndrico 3D (CSS+JS), adaptação para hero, serviços, preços, depoimentos, FAQ, rodapé e formulário, e o formato do relatório.
+- Atualizados: o guia de estilos (pergunta de decisão, capítulo 8 HUD técnico, linhas no índice de segmentos, menção ao refinar-secao) e as contagens nos READMEs.
+- Análise do vídeo feita com ffprobe/ffmpeg (360x270, 22,6 s, sem cortes; chips de etapa acendendo a cada ~1 s).
+
+**Arquivos alterados**
+- Criados: `web-design/estilos/estilo-hud-tecnico/SKILL.md`, `web-design/processos/README.md`, `web-design/processos/refinar-secao/SKILL.md`
+- Editados: `web-design/estilos/README.md`, `web-design/estilos/GUIA.md`, `web-design/README.md`, `README.md`, `LOG.md`

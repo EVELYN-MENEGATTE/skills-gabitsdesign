@@ -11,6 +11,7 @@ Este guia ajuda a escolher a direção visual **antes** de começar um site. Cad
 2. **O produto é um app ou software?**
    → App simples, público amplo: **Produto em fragmentos**.
    → Software B2B, público técnico: **SaaS escuro**.
+   → Tecnologia **mensurável** (precisão, detecção, hardware, biotech): **HUD técnico**.
 3. **Se não for nenhum dos dois, o que o cliente vende?**
    → Uma **experiência** (noite, estadia, ritual, luxo): **Noturno cinematográfico**.
    → **Cuidado e atenção** (com uma peça, uma pele, um caso): **Editorial claro**.
@@ -166,7 +167,28 @@ No fim, sempre: **Evitar template genérico**.
 
 ---
 
-## 8. Evitar template genérico (filtro, não estilo)
+## 8. HUD técnico
+
+**O que é:** estética de interface de instrumento, com mono ou fonte matricial, menus `[entre colchetes]`, rótulos `//`, anotações com linha-guia sobre a imagem, miras, cantos de enquadramento, grade técnica, meio-tom/ASCII e um acento elétrico.
+
+**Sensação:** rigor, precisão, tecnologia de ponta, controle.
+
+**Referências:** aeroespacial ("Engineering Air Superiority"), chip ("engineered intelligence"), Vector, Atomic Sleep, Iris, usinagem CNC ("Built to print with zero deviation"), Quorum.
+
+| Ideal para | Funciona com adaptação | Evite |
+|---|---|---|
+| IA aplicada, visão computacional, robótica | Laboratório de análises, diagnóstico por imagem | Serviço local, varejo |
+| Chips, hardware, eletrônica, drones | Engenharia, metrologia, automação industrial | Gastronomia, hotelaria |
+| Aeroespacial, defesa, satélites | Clínica de alta tecnologia (versão clara tipo Iris) | Bem-estar "suave", terapia |
+| Biotech, healthtech, wearables de sono e saúde | Agência de tecnologia, estúdio de motion | Infantil, educação básica |
+| Usinagem CNC, impressão 3D, manufatura sob demanda | Plataforma colaborativa com IA (tipo Quorum) | Contabilidade e advocacia tradicionais |
+| Cibersegurança, monitoramento, telemetria | | |
+
+**Sinal de que é o estilo certo:** o produto tem números de precisão para mostrar (tolerância, acurácia, latência, prazo) e o comprador quer ver o rigor.
+
+---
+
+## 9. Evitar template genérico (filtro, não estilo)
 
 **O que é:** auditoria final com 23 sinais de "cara de template" (selo "rated", três pessoas sorrindo, gradiente roxo, números sem fonte, cards de ícone iguais, logos falsos, clichês de banco de imagem, texto de enchimento) e o **teste da troca**: cobrir o logo e ver se o site poderia ser de outro negócio.
 
@@ -204,6 +226,8 @@ No fim, sempre: **Evitar template genérico**.
 | Ferramenta de IA B2B | SaaS escuro | Produto em fragmentos |
 | Fotógrafo | Suíço tipográfico | Noturno cinematográfico |
 | Hotel, pousada | Noturno cinematográfico | Editorial claro |
+| Hardware, chips, robótica | HUD técnico | SaaS escuro |
+| Healthtech, biotech | HUD técnico (versão clara) | Profissional caloroso |
 | Imobiliária alto padrão | Editorial claro | Noturno cinematográfico |
 | Investimentos | Profissional caloroso | SaaS escuro (plataforma) |
 | Joalheria, perfumaria | Noturno cinematográfico | Editorial claro |
@@ -216,6 +240,7 @@ No fim, sempre: **Evitar template genérico**.
 | Restaurante autoral | Noturno cinematográfico | Editorial claro |
 | SaaS B2B | SaaS escuro | Produto em fragmentos |
 | Skincare, cosméticos | Editorial claro | — |
+| Usinagem, manufatura sob demanda | HUD técnico | Suíço tipográfico |
 | Spa, termas | Noturno cinematográfico | Editorial claro |
 
 ---
@@ -226,3 +251,4 @@ No fim, sempre: **Evitar template genérico**.
 - **O segmento sugere, o cliente decide.** Uma contabilidade pode ser noturna se o posicionamento for premium; uma lavanderia pode ser fragmentos se tiver app.
 - **Personalidade vem do conteúdo**, não do estilo: promessa concreta, foto própria, dado real. O estilo só organiza isso.
 - **Sempre termine com** `evitar-template-generico`.
+- **Para melhorar uma seção que já existe**, use o processo `web-design/processos/refinar-secao` (limpar → texto → fonte → imagem → cor → controles → layout → micro-interação → efeito opcional).

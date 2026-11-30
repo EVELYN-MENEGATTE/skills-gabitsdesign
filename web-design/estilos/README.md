@@ -1,6 +1,6 @@
 # estilos
 
-8 skills de **direção visual**, criadas pela GabitsDesign a partir do estudo de cerca de 45 landings de referência (posts da Pentaclay no X e gravações de tela). São 7 estilos e 1 filtro anti-template.
+9 skills de **direção visual**, criadas pela GabitsDesign a partir do estudo de cerca de 45 landings de referência (posts da Pentaclay no X e gravações de tela). São 8 estilos e 1 filtro anti-template.
 
 **Para escolher qual usar, leia o [GUIA.md](GUIA.md)** (o que é cada estilo, para qual segmento serve e um índice segmento → estilo).
 
@@ -15,6 +15,7 @@ Cada pasta tem um `SKILL.md` com: quando usar e quando não usar, referências e
 | [`estilo-servico-local-bold`](estilo-servico-local-bold/SKILL.md) | Escuro + laranja/amarelo, condensada em caixa alta, telefone no hero | Plumbing done right, POWER DONE RIGHT, Sawlpv | Eletricista, encanador, reformas, emergência |
 | [`estilo-produto-em-fragmentos`](estilo-produto-em-fragmentos/SKILL.md) | Claro e amigável, app mostrado em pedaços de UI, imagens no título | Roava, Reelux, Chekkit, Bring your projects | Apps, plataformas, Vitrine FanPop |
 | [`estilo-saas-escuro`](estilo-saas-escuro/SKILL.md) | Preto, produto em vidro, preço com coluna em destaque | Zero, Nexora (escuro), Vizually, Avora | Só software (estilo saturado) |
+| [`estilo-hud-tecnico`](estilo-hud-tecnico/SKILL.md) | Interface de instrumento: mono, [colchetes], //rótulos, callouts sobre a imagem, miras, 1 acento elétrico | aeroespacial, chip, Vector, Atomic Sleep, Iris, usinagem CNC, Quorum | IA aplicada, deep tech, hardware, biotech, indústria |
 | [`evitar-template-generico`](evitar-template-generico/SKILL.md) | Auditoria com 23 sinais de template, pesos e correções | Zenith, Solarify, Oravo, Archevo, Vantaé, Formhaus, Barbershop, Nexora, Aerova | Filtro final de qualquer site |
 
 ## Como usar no fluxo
