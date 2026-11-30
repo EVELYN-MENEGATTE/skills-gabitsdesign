@@ -247,3 +247,17 @@
 **Arquivos alterados**
 - No artifact: `project/Main.dc.html`, `project/canvas.json` (altura 7300, `is_interactive`)
 - No repo: `web-design/estilos/demos/brasa-lenta/critica/2026-11-30T22-50-08Z__main-dc-html.md`, `LOG.md`
+
+## 2026-11-30 20:03 (America/Sao_Paulo) — fechamento dos ajustes Impeccable na Brasa Lenta
+
+**O que foi feito**
+- Pedido: "aplique e termine o impeccable ajustes". Nenhuma foto real foi anexada, então as imagens geradas continuam; a troca fica pendente.
+- Verificação no render (shot 1440×900 e 390×844, com o formulário em estado de erro) do que entrou depois da crítica: agenda informativa, formulário de reserva, mensagem de erro, rodapé e barra fixa no celular.
+- Defeitos encontrados e corrigidos:
+  1. no celular, a barra fixa cobria e duplicava o botão "Reservar mesa" do hero. Agora o botão do hero some até 760 px e a barra assume a ação;
+  2. o botão de pausa da faixa rolante ganhou uma sombra lateral na cor do fundo, para o texto que passa por baixo não colar nele.
+- O snapshot da crítica não foi fechado: o P1 das fotos reais continua aberto.
+
+**Arquivos alterados**
+- No artifact: `project/Main.dc.html`
+- No repo: `LOG.md`
