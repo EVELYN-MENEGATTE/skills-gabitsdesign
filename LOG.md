@@ -55,3 +55,23 @@
 **Arquivos alterados**
 - Criado: `web-design/GUIA.md`
 - Editados: `web-design/README.md` (link para o guia), `README.md` (link para o guia), `LOG.md`
+
+## 2026-11-30 19:30 (America/Sao_Paulo) — skills de estilo visual (pasta estilos/)
+
+**O que foi feito**
+- Estudadas ~45 landings de referência enviadas pela Evelyn: prints de posts da Pentaclay no X e 2 gravações de tela analisadas com ffprobe/ffmpeg (grades de 9 e 6 sites rolando; extraídos frames, velocidade de scroll e animações).
+- As referências foram agrupadas em 7 estilos + 1 grupo de anti-referência, e criada uma skill para cada um em `web-design/estilos/`:
+  - `estilo-noturno-cinematografico` (EMBER, Marlo's, Nocturne, Harlow & Vane, Tepida, Zero)
+  - `estilo-editorial-claro` (maison olive, Aurelle, Rooted in community, Meet Thalia, Build something worth paying for, Fernwell, Harvey, High-growth machine)
+  - `estilo-suico-tipografico` (Ansel Architects, Justine Mahoney, Zynqehouse)
+  - `estilo-profissional-caloroso` (Noovotic, Ventrix, CPA firm, tally&pine, Adrian Kovač, Healthcare centered on you)
+  - `estilo-servico-local-bold` (Plumbing done right, POWER DONE RIGHT, Sawlpv)
+  - `estilo-produto-em-fragmentos` (Roava, Reelux, Chekkit, Bring your projects)
+  - `estilo-saas-escuro` (Zero, Nexora escuro, Vizually, Avora)
+  - `evitar-template-generico` — auditoria com 23 sinais pesados + teste da troca (anti-referências: Zenith, Solarify, Oravo, Archevo, Vantaé, Formhaus, Barbershop, Nexora, Aerova)
+- Cada SKILL.md traz: quando usar/não usar, referências, paleta em CSS, fontes gratuitas, imagem, layout, seções típicas, tabela de movimento com valores, voz do texto, armadilhas, checklist e com quais skills combinar.
+- Não foram incluídas imagens das referências no repo (sites de terceiros; as skills descrevem padrões).
+
+**Arquivos alterados**
+- Criados: `web-design/estilos/README.md`, `web-design/estilos/<8 pastas>/SKILL.md`
+- Editados: `web-design/GUIA.md` (linhas "Estilos" na etapa Direção e "Evitar template genérico" na etapa Revisar), `web-design/README.md` (menção à pasta estilos), `README.md` (link para estilos), `LOG.md`

@@ -2,6 +2,8 @@
 
 11 skills para tirar a "cara de IA" de interfaces e sites. Cada pasta é a skill completa, copiada do repositório original (SKILL.md + referências, dados e scripts), sem alterações.
 
+Além delas, a pasta [`estilos/`](estilos/) tem **8 skills próprias da GabitsDesign**: 7 direções visuais (noturno cinematográfico, editorial claro, suíço tipográfico, profissional caloroso, serviço local bold, produto em fragmentos, SaaS escuro) e o filtro `evitar-template-generico`.
+
 **Não sabe qual usar? Veja o [GUIA.md](GUIA.md)**: para que serve cada skill, quando usar e o fluxo direção → criar → polir → revisar.
 
 | Pasta | Skill | Fonte original | Commit | Licença |

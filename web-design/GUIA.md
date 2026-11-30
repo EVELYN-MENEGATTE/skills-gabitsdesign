@@ -14,6 +14,7 @@ Regra geral: **uma skill principal por etapa**. Várias skills fazem coisas pare
 |---|---|---|
 | **UI UX Pro Max** | Base de dados pesquisável de estilos, paletas, pares de fontes, guidelines de UX, ícones e gráficos. | No início, para escolher estilo, paleta e fontes pelo ramo do cliente. Trate como consulta, não como regra. |
 | **Anti UI Slop** | Obriga a definir o "contrato" da tela (público, tarefa principal, estados) e tem um portão final que barra UI genérica. | Telas de app e produto. Em landing, o Hallmark já cobre esse papel. |
+| **Estilos** (`estilos/estilo-*`) | 7 direções visuais prontas (paleta, fontes, layout, seções, movimento, voz), tiradas de referências estudadas. | Escolha **um** pelo ramo do cliente antes de criar. Ver [estilos/README.md](estilos/README.md). |
 
 ### 2. Criar
 
@@ -37,6 +38,7 @@ Regra geral: **uma skill principal por etapa**. Várias skills fazem coisas pare
 | Skill | Para que serve | Quando usar |
 |---|---|---|
 | **Tapa de UX** | 70 verificações de UX em 10 assuntos, cada uma com fonte. Em português. | **Revisão principal.** Ótima para justificar ajustes ao cliente. Dispara sozinha com "revisa essa tela". |
+| **Evitar template genérico** (`estilos/evitar-template-generico`) | Auditoria com 23 sinais de "cara de template", pesos e correções, mais o teste da troca. | Sempre, antes de entregar qualquer site de cliente. |
 | **Web Design Guidelines** (Vercel) | Checagem técnica do código contra boas práticas de interface e acessibilidade. | Revisão rápida do código antes de publicar. |
 
 ## Resumo de bolso
