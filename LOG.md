@@ -155,3 +155,20 @@
 **Arquivos** (no artifact, não no repo)
 - `project/canvas.json`, `project/Main.dc.html`
 - Editado no repo: `LOG.md`
+
+## 2026-11-30 19:45 (America/Sao_Paulo) — imagens na Brasa Lenta
+
+**O que foi feito**
+- Como o ambiente não acessa bancos de imagem, as 9 imagens foram geradas em código (Python + numpy + PIL), todas com a mesma luz de vela, bokeh, grão e vinheta, como pede a direção de arte única da skill:
+  - hero: salão com garrafas contra a luz e vela em primeiro plano;
+  - balcão de madeira com prateleira e reflexos;
+  - 3 drinks: Negroni, Fitzgerald e Old Fashioned;
+  - 4 polaroids: escada de 1912, vitrola, mesa 7 na janela e bonde passando.
+- Na primeira versão os drinks pareciam ícone. Foram ajustados: copos maiores, líquido em degradê, gelo translúcido, menos bokeh. As polaroids ganharam desfoque para parecer foto.
+- Imagens enviadas como assets WebP (50–185 KB cada) e colocadas no lugar dos espaços marcados. O hero ganhou uma camada de escurecimento para manter o contraste do texto. O rótulo de vídeo foi removido.
+- Todas as imagens com texto alternativo; a do hero é decorativa (`alt=""`).
+- O gerador ficou salvo no repo para reaproveitar ou ajustar: `web-design/estilos/demos/brasa-lenta/gerar-imagens.py` (uso: `python3 gerar-imagens.py <pasta-de-saída>`).
+
+**Arquivos alterados**
+- No artifact: `project/Main.dc.html` + 9 assets
+- No repo: criado `web-design/estilos/demos/brasa-lenta/gerar-imagens.py`; editado `LOG.md`
