@@ -367,3 +367,19 @@
 **Arquivos alterados**
 - No artifact: `project/Main.dc.html`
 - No repo: `LOG.md`
+
+## 2026-12-01 19:01 (America/Sao_Paulo) — adicionada a skill cara-propria
+
+**O que foi feito**
+- Adicionada `web-design/cara-propria/` ← matheusmongarde/cara-propria @ abb197f (Matheus Mongarde, licença MIT), copiada sem alterações (exceto o `.gitignore` do repo original, que não faz parte da skill).
+- O que a skill faz: método em 8 passos, em português, para tirar a cara de IA de qualquer interface: ficha de 5 linhas, escolha de um "mundo" (material, luz, uma cor de ação, fontes), tokens (escala 1,25, base de 8px, grade de 12), moldura fixa e uma estrutura dominante por tela, medição no navegador (360/390/1440 px, claro e escuro), lista anti-IA e um `DESIGN.md` deixado no projeto.
+- Conteúdo: `SKILL.md`, 11 referências (`referencias/`), 6 casos reais (`casos/`), modelos (`modelos/DESIGN.md`, `tokens.css`, `composicao.md`), 2 scripts Node sem dependências (`scripts/varredura.mjs`, `scripts/medir-no-navegador.js`) e 15 prints (`prints/`). 42 arquivos, ~5,4 MB.
+- Criado o carregador `web-design/_loaders/cara-propria/SKILL.md`: baixa a skill completa do GitHub para `/tmp/skills/cara-propria` e segue o original; espelho de reserva neste repo. Inclui aviso para não copiar a identidade dos casos em projetos de cliente.
+- `web-design/README.md`: nova linha na tabela (fonte, commit, licença) e contagem 11 → 12.
+- `README.md`: contagem 11 → 12.
+- `web-design/GUIA.md`: Cara Própria adicionada na etapa "2. Criar", para identidade própria do zero ou quando o projeto precisa de um `DESIGN.md`.
+- Instalação no Claude (claude.ai): proposta a skill pelo carregador.
+
+**Arquivos alterados**
+- Criados: `web-design/cara-propria/**` (42 arquivos), `web-design/_loaders/cara-propria/SKILL.md`
+- Editados: `README.md`, `web-design/README.md`, `web-design/GUIA.md`, `LOG.md`

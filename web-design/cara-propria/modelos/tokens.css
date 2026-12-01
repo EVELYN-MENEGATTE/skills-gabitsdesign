@@ -1,0 +1,186 @@
+/*
+ * cara-propria · modelo de tokens
+ * Troque os valores pelos do seu mundo. Mantenha os NOMES: toda a skill fala neles.
+ * Neutros puxados 2–4% para o material (aqui: morno). Uma cor de ação.
+ */
+:root {
+  /* superfícies */
+  --fundo: #f6f5f1;
+  --superficie: #ffffff;
+  --rebaixo: #eeece6;
+
+  /* tinta */
+  --tinta: #1a1917;
+  --tinta-2: #4f4b45;
+  --tinta-3: #78736b;   /* confira 4,5:1 sobre --superficie */
+
+  /* linhas */
+  --linha: rgba(26, 25, 23, 0.09);
+  --linha-forte: rgba(26, 25, 23, 0.18);
+
+  /* ação: uma só */
+  --acao: #1c1b19;
+  --acao-forte: #000000;
+  --acao-suave: color-mix(in srgb, var(--acao) 8%, transparent);
+  --acao-texto: #ffffff;
+
+  /* marca (opcional, não é botão) */
+  --marca: #a3401b;
+  --marca-suave: color-mix(in srgb, var(--marca) 9%, var(--superficie));
+
+  /* estados: só para estado */
+  --ok: #15803d;       --ok-suave: #e7f5ec;
+  --alerta: #a15c07;   --alerta-suave: #fdf3e3;
+  --erro: #c0262d;     --erro-suave: #fdecec;
+  --info: #3e63dd;     --info-suave: #edf1fd;
+  --foco: #3e63dd;
+
+  /* profundidade: escolha sombra OU borda para os cards */
+  --sombra: 0 1px 2px rgba(26, 25, 23, 0.04), 0 6px 20px -10px rgba(26, 25, 23, 0.09);
+  --sombra-alta: 0 8px 28px -8px rgba(26, 25, 23, 0.14);
+  --sombra-gaveta: -24px 0 64px -24px rgba(26, 25, 23, 0.28);
+
+  /* foto */
+  --foto-filtro: brightness(1.06) saturate(0.9) contrast(0.96);
+
+  /* tipografia: escala 1,25 a partir de 16px */
+  --font-display: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --t-rotulo: 13px;
+  --t-corpo: 16px;
+  --t-1: 20px;
+  --t-2: 25px;
+  --t-3: 31px;
+  --t-4: 39px;
+  --t-5: 49px;
+  --t-6: 61px;
+  --t-7: 76px;
+  --lh-corpo: 1.5;
+  --lh-titulo: 1.15;
+  --medida: 66ch;
+
+  /* espaço: base 8 */
+  --e-meio: 4px;
+  --e-1: 8px;
+  --e-2: 16px;
+  --e-3: 24px;
+  --e-4: 32px;
+  --e-5: 40px;
+  --e-6: 48px;
+  --e-8: 64px;
+  --e-10: 80px;
+  --e-12: 96px;
+  --e-16: 128px;
+  --secao: clamp(64px, 8vw, 128px);
+
+  /* grade */
+  --goteira: clamp(16px, 2vw, 24px);
+  --margem: clamp(16px, 5vw, 40px);
+  --conteudo: 72rem;
+
+  /* raios: um por família */
+  --r-controle: 10px;
+  --r-card: 16px;
+  --r-pilula: 999px;
+
+  /* toque */
+  --alvo: 44px;
+  --alvo-cta: 48px;
+
+  /* camadas */
+  --z-menu: 10;
+  --z-gaveta: 30;
+  --z-modal: 40;
+  --z-aviso: 50;
+
+  /* movimento */
+  --curva: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --curva-gaveta: cubic-bezier(0.22, 1, 0.36, 1);
+  --d-rapida: 120ms;
+  --d-media: 180ms;
+  --d-gaveta: 260ms;
+
+  color-scheme: light;
+}
+
+/* escuro: segue o sistema, a menos que a pessoa tenha escolhido claro */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) {
+    --fundo: #121110;
+    --superficie: #1b1917;
+    --rebaixo: #25221f;
+    --tinta: #f3f1ec;
+    --tinta-2: #bdb7ad;
+    --tinta-3: #8d877d;
+    --linha: rgba(255, 250, 244, 0.08);
+    --linha-forte: rgba(255, 250, 244, 0.16);
+    --acao: #f3f1ec;
+    --acao-forte: #ffffff;
+    --acao-texto: #121110;
+    --marca: #d98e57;
+    --ok: #4ade80;     --ok-suave: rgba(74, 222, 128, 0.14);
+    --alerta: #f0b45a; --alerta-suave: rgba(240, 180, 90, 0.14);
+    --erro: #f38b8b;   --erro-suave: rgba(243, 139, 139, 0.14);
+    --info: #8ea6ff;   --info-suave: rgba(142, 166, 255, 0.14);
+    --foco: #8ea6ff;
+    --sombra: 0 1px 0 rgba(255, 255, 255, 0.02) inset;
+    --sombra-alta: 0 16px 40px -16px rgba(0, 0, 0, 0.6);
+    --sombra-gaveta: -24px 0 64px -16px rgba(0, 0, 0, 0.7);
+    --foto-filtro: brightness(0.8) saturate(0.85) contrast(1.02);
+    color-scheme: dark;
+  }
+}
+/* escuro escolhido à mão: copie o bloco acima aqui */
+:root[data-tema="escuro"] { /* mesmos valores do bloco acima */ }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --d-rapida: 0ms; --d-media: 0ms; --d-gaveta: 0ms; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* base */
+body {
+  background: var(--fundo);
+  color: var(--tinta);
+  font-family: var(--font-sans);
+  font-size: var(--t-corpo);
+  line-height: var(--lh-corpo);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, .display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  line-height: var(--lh-titulo);
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+h1 { letter-spacing: -0.032em; }
+p { text-wrap: pretty; max-width: var(--medida); }
+.num { font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.rotulo { font-size: var(--t-rotulo); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tinta-3); }
+:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+::selection { background: var(--info-suave); color: var(--tinta); }
+.grid > *, [class*="grid"] > * { min-width: 0; }
+img { max-width: 100%; height: auto; }
+img.foto { filter: var(--foto-filtro); }
+
+/* Tailwind 4: exponha os tokens
+@theme inline {
+  --color-fundo: var(--fundo);
+  --color-superficie: var(--superficie);
+  --color-rebaixo: var(--rebaixo);
+  --color-tinta: var(--tinta);
+  --color-tinta-2: var(--tinta-2);
+  --color-tinta-3: var(--tinta-3);
+  --color-linha: var(--linha);
+  --color-linha-forte: var(--linha-forte);
+  --color-acao: var(--acao);
+  --color-acao-texto: var(--acao-texto);
+  --color-ok: var(--ok);
+  --color-alerta: var(--alerta);
+  --color-erro: var(--erro);
+  --color-info: var(--info);
+}
+*/

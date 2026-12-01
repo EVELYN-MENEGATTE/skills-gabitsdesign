@@ -22,6 +22,7 @@ Regra geral: **uma skill principal por etapa**. Várias skills fazem coisas pare
 |---|---|---|
 | **Hallmark** | Páginas novas que parecem desenhadas, não geradas. Vem com lint (`sloplint`) que aponta padrões de IA. | **Principal para site ou landing de cliente.** Em design já existente, só chamando pelo nome: `/hallmark redesign <pasta>` ou `/hallmark audit <pasta>`. |
 | **Taste Skill** | Sites de empresa com copy de voz própria, um sistema visual, uma seção por tela. | Site institucional em que a marca e o texto pesam mais que tudo. |
+| **Cara Própria** | Método em 8 passos em português: ficha, "mundo" (material, luz, uma cor de ação, fontes), tokens, moldura fixa e uma estrutura dominante por tela. Mede no navegador (360/390/1440, claro e escuro), roda lista anti-IA e deixa um `DESIGN.md` no projeto. | Quando o projeto precisa de identidade própria do zero ou de um `DESIGN.md` para outros agentes seguirem; serve para landing e para painel. Comando: `/cara-propria`. |
 | **Impeccable** | Design, redesign, crítica e polimento de qualquer frontend, incluindo dashboards e design system. | **Principal para app, painel ou dashboard.** Também serve para redesenhar algo existente. |
 | **Stageshow** | UI falsa de produto com cara de real, estática ou animada com cursor (janelas, celulares, terminais, bento grids). | Só para o mockup do produto no hero, card de feature ou demo animada. |
 | **Frontend Design** (Anthropic) | Direção estética geral para não cair no template. | Reserva. Hallmark e Taste cobrem o mesmo com mais profundidade. |
