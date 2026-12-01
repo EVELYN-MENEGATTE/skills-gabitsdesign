@@ -276,3 +276,31 @@
 **Arquivos alterados**
 - No artifact: `project/Main.dc.html`
 - No repo: `LOG.md`
+
+## 2026-12-01 11:47 (America/Sao_Paulo) — fotos reais na Brasa Lenta
+
+**O que foi feito**
+- Os sites de imagem (Unsplash etc.) seguem bloqueados no ambiente, mas o GitHub é liberado. Foram clonados 15 repositórios públicos de sites de bar e catalogadas 164 imagens em folhas de contato.
+- Só foram usadas fotos com origem e licença declaradas:
+  - template **cru-lite** (mikesmithdesign): README/LICENSE declaram que as fotos são do Unsplash e do Pexels;
+  - site **Flicker** (rudra-xi): créditos declarados para Pexels e Pixabay;
+  - um arquivo com ID do Pexels no nome: `pexels-rachel-claire-5865312` (Rachel Claire).
+- Fotos sem origem declarada, ou de bares reais, foram descartadas.
+- Escolha:
+  - hero: balcão de garrafas (Rachel Claire, Pexels);
+  - balcão: adega com prateleiras (cru-lite);
+  - drinks (Flicker): vermelho na taça com fumaça para o Negroni, laranja sendo finalizado para o Fitzgerald, âmbar com casca de laranja para o Old Fashioned;
+  - polaroids (cru-lite): martinis na bandeja, taças, brinde e garrafas no gelo.
+- Tratamento igual em todas (Python/PIL): recorte por espaço, aquecimento âmbar, curva S suave, vinheta e grão leve, WebP de 40 a 330 KB.
+- Ajustes:
+  - foto do salão em arco descartada, porque tinha letreiro em inglês ("Real food. Real people.");
+  - "15 PLN" escrito a giz recortado da foto das garrafas;
+  - as legendas das polaroids passaram a descrever as fotos (sem escada, vitrola nem bonde, que não tinham foto com licença clara);
+  - alts reescritos;
+  - camada escura do hero aliviada, porque a foto real já é escura.
+- Crédito no rodapé: "Fotos: Rachel Claire (Pexels) e acervos livres do Unsplash, Pexels e Pixabay, tratadas pela GabitsDesign."
+- Para cliente real: trocar por fotos próprias do lugar.
+
+**Arquivos alterados**
+- No artifact: `project/Main.dc.html` + 9 assets novos
+- No repo: `LOG.md`
