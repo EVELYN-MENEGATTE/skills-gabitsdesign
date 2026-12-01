@@ -349,3 +349,21 @@
 **Arquivos alterados**
 - No artifact: `project/Main.dc.html`
 - No repo: `LOG.md`
+
+## 2026-12-01 12:00 (America/Sao_Paulo) — barra de navegação no celular (Brasa Lenta)
+
+**O que foi feito**
+- Antes, no celular, o topo mostrava "Brasa Lenta" e uma linha solta de links pequenos (Carta · O casarão · Agenda).
+- Agora (até 760 px): uma linha só, com "Brasa Lenta" à esquerda e o botão "Menu ☰" à direita (44 px, fundo translúcido, `aria-expanded`/`aria-controls`). No desktop a navegação continua igual.
+- "Menu" abre uma tela cheia (`role="dialog"`, `aria-modal`):
+  - fundo noturno com brilho brasa no canto;
+  - links grandes em serifada, alternando romano e itálico, com subtítulo à direita (Carta · Os três de sempre; O casarão · 1912, Santa Teresa; Agenda · Quinta a domingo; **Reservar** em laranja-brasa · Resposta em até 2 h);
+  - entrada em cascata de 70 ms;
+  - endereço e horário no rodapé do menu, mais o botão do WhatsApp;
+  - "Fechar ✕" no topo.
+- Tocar num link fecha o menu e rola até a seção.
+- Render conferido em 390×844, com o menu fechado e aberto.
+
+**Arquivos alterados**
+- No artifact: `project/Main.dc.html`
+- No repo: `LOG.md`
