@@ -324,3 +324,28 @@
 **Arquivos alterados**
 - No artifact: `project/Main.dc.html` (CSS do hero e do manifesto, markup e lógica no `DCLogic`)
 - No repo: `LOG.md`
+
+## 2026-12-01 11:56 (America/Sao_Paulo) — performance do hero no celular (Brasa Lenta)
+
+**O que foi feito**
+- Relato: "no celular fica travado". Causa provável: a cada quadro o código redesenhava camadas de tela cheia:
+  - `radial-gradient` com variáveis CSS mudando, o que também recalculava o estilo de todos os filhos da seção;
+  - camada em `mix-blend-mode: screen`;
+  - filtro SVG `feTurbulence`;
+  - 25 brasas com `box-shadow`;
+  - `text-shadow` animado em letras de 236 px.
+- Reescrito para mexer só em `transform` e `opacity` (composição na GPU):
+  - a escuridão virou uma camada pronta com o dobro do tamanho do hero e o "furo" de luz no centro, movida por `translate3d`;
+  - brilho âmbar e chama ficam num grupo "lamp", também movido por `translate3d`; o tremor da vela é animação CSS de escala;
+  - a abertura no escuro virou uma capa preta que some (opacidade) enquanto o brilho cresce (escala), sem gradiente animado;
+  - granulado SVG e blend removidos do hero; brasas reduzidas a 14 no total, com fundo em degradê em vez de `box-shadow`, e `will-change`;
+  - letras e palavras do manifesto animam só a cor (sem `text-shadow`).
+- Laço do `requestAnimationFrame`:
+  - lê o tamanho do hero uma vez por quadro e escreve só 2 transforms;
+  - pula a escrita quando a luz está parada;
+  - pausa quando o hero sai da tela (IntersectionObserver).
+- O toque usa o tamanho guardado do último quadro, sem forçar layout a cada movimento do dedo.
+
+**Arquivos alterados**
+- No artifact: `project/Main.dc.html`
+- No repo: `LOG.md`
