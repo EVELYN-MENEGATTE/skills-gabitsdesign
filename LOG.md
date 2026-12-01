@@ -304,3 +304,23 @@
 **Arquivos alterados**
 - No artifact: `project/Main.dc.html` + 9 assets novos
 - No repo: `LOG.md`
+
+## 2026-12-01 11:53 (America/Sao_Paulo) — hero e manifesto "uau" na Brasa Lenta
+
+**O que foi feito**
+- Pedido: as duas primeiras seções precisam surpreender, principalmente no celular. Conceito: **"acenda o bar"**.
+- **Hero:**
+  - Abertura cinematográfica: tudo escuro, uma chama aparece em 0,5 s e a luz se espalha em 1,9 s (ease-out cúbico) revelando a foto do bar.
+  - A **vela segue o dedo/mouse**: `onPointerMove`/`onPointerDown` + laço `requestAnimationFrame` com suavização (lerp .09), escrevendo `--x/--y/--r` no estilo da seção. A camada de escuridão é um `radial-gradient` com o "furo" de luz nesse ponto, mais um brilho âmbar em `screen`.
+  - A luz tremula como vela (raio oscila 2–3%). Sem toque por 2,6 s, ela passeia sozinha pela cena.
+  - `touch-action: pan-y` mantém a rolagem vertical no celular.
+  - Chama em CSS no ponto da luz; 18 brasas subindo com tempos e desvios variados.
+  - "Brasa Lenta" acende letra a letra (cinza → laranja-brasa com brilho → creme), "Lenta" em itálico na segunda linha do celular.
+  - Dica "Toque ou arraste para acender o bar" (ou "Mova o mouse…"), que some no primeiro toque.
+- **Manifesto:** cada palavra acende com a rolagem (cinza → brasa com brilho → creme) via `view-timeline` (scroll-driven animations), com faixas escalonadas por palavra e 7 brasas no fundo. Sem suporte, o texto aparece pronto.
+- Com movimento reduzido, a luz abre inteira, sem tremor, chama ou brasas.
+- Render conferido em 390×844 e 1440×900 com estado simulado da luz.
+
+**Arquivos alterados**
+- No artifact: `project/Main.dc.html` (CSS do hero e do manifesto, markup e lógica no `DCLogic`)
+- No repo: `LOG.md`
