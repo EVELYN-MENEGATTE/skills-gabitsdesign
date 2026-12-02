@@ -1,5 +1,18 @@
 # LOG
 
+## 2026-12-02 12:15 (America/Sao_Paulo) — Alecrim: avaliações realistas e fotos mais rápidas
+
+**Pedidos:** "Coloca mais avaliações realistas, troca a que tem" e "depois vê por que as fotos demoram a carregar".
+**Avaliações:** o depoimento único (bloco escuro) virou a seção "O que dizem as clientes" em fundo bege: média 4,8 com estrelas e "126 avaliações, enviadas pelo WhatsApp", e 6 cartões com estrelas, texto em tom de mensagem real, nome com idade, cidade, rotina e há quanto tempo usa, e mês. Duas notas 4 com crítica concreta (frete para Recife, hidratante leve no inverno) e uma com ressalva (cheiro forte nos primeiros dias), para não parecer propaganda. No celular, carrossel de deslizar. Rodapé agora diz que marca, avaliações e dados são inventados.
+**Por que as fotos demoravam (medido com rede limitada a 1,6 Mbps e 150 ms):**
+1. No celular a foto do topo era trocada por CSS (`content:url`): o navegador baixava primeiro a foto do computador (101 KB) e só depois a do celular. → `<picture>` com fonte própria para o celular e pré-carregamento.
+2. A foto do topo não tinha prioridade e competia com as cápsulas da seção seguinte. → `preload` + `fetchpriority="high"`; cápsulas com `loading="lazy"`.
+3. Fotos maiores que o necessário. → topo em 1280/1600/2000 px por `srcset` (29/46/79 KB), topo do celular 600 px (38 KB), ingredientes 137→49 KB, diário 132→60 KB, gravura do rodapé 1600 px (77 KB) com a de 2560 só em telas grandes.
+4. Efeito de desfoque que se desfazia ao rolar (e no topo) parecia foto carregando. → removido.
+- Resultado (maior elemento visível): celular 2,6 s → 0,9 s; computador 2,6 s → 1,2 s.
+**Arquivos:** `index.html` e `img/` (hero-1280, hero-1600, hero-cel-colheita-600, canteiro-1600 novos; hero, ingredientes, diario-flor recomprimidos).
+**Publicado:** https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 12:00 (America/Sao_Paulo) — Alecrim: cards de rotina novos e fim dos menus recolhíveis
 
 **Pedido:** "Na parte de rotinas os cards podem melhorar e diminui a quantidade de menus recolhíveis, dá um jeito".
