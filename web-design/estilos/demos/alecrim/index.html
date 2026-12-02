@@ -424,6 +424,29 @@ em{font-style:italic;color:var(--salvia)}
   .rev{flex-basis:min(84%,360px)}
 }
 @media (max-width:1100px){.faqs{grid-template-columns:1fr}}
+
+/* diagramação do celular */
+.so-cel{display:none}
+@media (max-width:860px){
+  .so-cel{display:inline}.so-desk{display:none}
+  h1,h2,h3,h4{text-wrap:balance}
+  p,li,.passo p,.prod{text-wrap:pretty}
+  .porque h2{max-width:none;line-height:1.08}
+  .cap{width:60px;height:34px;top:-.06em}
+  .numeros span{text-wrap:balance}
+  .rot{gap:4px 12px;line-height:1.35}.rot span:last-child{text-align:right}
+  .contato{gap:8px}.contato a,.contato div{padding:12px 14px}
+  /* rodapé compacto: os contatos já estão no bloco "Prefere falar direto?" logo acima */
+  .lf-info{gap:10px;padding-top:56px}
+  .lf-contatos,.lf-visitas,.lf-contato{display:none!important}
+  .lf .frase{margin-bottom:0}
+  .lf-info .btn{margin-bottom:2px}
+  .lf-nav{margin-top:0;gap:0 20px}
+  .lf-cena{margin-top:-40px}
+  .lf-cena .cena{aspect-ratio:16/10;object-position:58% 100%}
+}
+@media (max-width:400px){.lf .legal{flex-wrap:wrap;justify-content:center;row-gap:0}.lf .legal>*{white-space:nowrap}}
+
 </style>
 </head>
 <body>
@@ -484,7 +507,7 @@ em{font-style:italic;color:var(--salvia)}
 
 <section class="porque w" id="sitio" aria-labelledby="h-porque">
   <div class="rot"><span>Como trabalhamos</span><span>Colombo, PR</span></div>
-  <h2 id="h-porque"><span class="nq">Cada <img class="cap" loading="lazy" decoding="async" src="img/folha.webp" alt="ramo de alecrim" width="640" height="360"></span> <span class="nq">frasco feito</span> <span class="nq"><img class="cap" loading="lazy" decoding="async" src="img/maos.webp" alt="mãos colhendo alecrim" width="640" height="360"> à mão,</span> <em>aos poucos.</em></h2>
+  <h2 id="h-porque"><span class="nq">Cada <img class="cap" loading="lazy" decoding="async" src="img/folha.webp" alt="ramo de alecrim" width="640" height="360"> frasco</span> <span class="nq">feito à mão,</span> <span class="nq"><img class="cap" loading="lazy" decoding="async" src="img/maos.webp" alt="mãos colhendo alecrim" width="640" height="360"> <em>aos poucos.</em></span></h2>
   <p class="manifesto"><span>Colhemos</span> <span>o</span> <span>alecrim</span> <span>às</span> <span>sete</span> <span>da</span> <span>manhã,</span> <span>quando</span> <span>a</span> <span>folha</span> <span>tem</span> <span>mais</span> <span>óleo.</span> <span>Cada</span> <span>produto</span> <span>leva</span> <span>no</span> <span>máximo</span> <span>cinco</span> <span>ingredientes.</span> <span>E</span> <span>o</span> <span>rótulo</span> <span>mostra</span> <span>quanto</span> <span>tem</span> <span>de</span> <span>cada</span> <span>um.</span></p>
   <div class="numeros">
     <div><b>5</b><span>ingredientes no máximo em cada produto</span></div>
@@ -639,7 +662,7 @@ em{font-style:italic;color:var(--salvia)}
   <div class="lado">
     <div class="rot"><span>Fazer pedido</span></div>
     <h2 class="titulo" id="h-montar">Faça o pedido <em>pelo WhatsApp</em></h2>
-    <p style="max-width:40ch;color:var(--texto)">Preencha os campos. O WhatsApp abre com a mensagem já escrita. A Marta, que faz os produtos, lê e responde. Ela confere se a rotina serve para a sua pele e passa o frete e o pagamento. Se dois produtos bastarem, ela vai dizer dois.</p>
+    <p class="montar-intro" style="max-width:40ch;color:var(--texto)">Preencha os campos. O WhatsApp abre com a mensagem já escrita. A Marta, que faz os produtos, lê e responde. Ela confere se a rotina serve para a sua pele e passa o frete e o pagamento. Se dois produtos bastarem, ela vai dizer dois.</p>
     <img src="img/colheita.webp" alt="Mãos colhendo ramos de alecrim no canteiro" loading="lazy" decoding="async" width="1000" height="1250">
   </div>
   <form class="form" id="f" novalidate>
@@ -672,9 +695,9 @@ em{font-style:italic;color:var(--salvia)}
     <a class="marca" href="#inicio" aria-label="Alecrim, voltar ao início"><svg aria-hidden="true"><use href="#ramo"/></svg><span><b>Alecrim</b><small>cosmética botânica</small></span></a>
     <p class="frase">Feito devagar, no tempo da planta.</p>
     <a class="btn cheio" href="https://wa.me/5541998765432?text=Ol%C3%A1%2C%20Alecrim!" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Falar no WhatsApp</a>
-    <ul class="lf-linha"><li><a href="https://wa.me/5541998765432" target="_blank" rel="noopener">(41) 99876-5432</a></li><li><a href="mailto:contato@alecrim.example">contato@alecrim.example</a></li><li><a href="https://instagram.com/" target="_blank" rel="noopener">@alecrim.sitio</a></li><li>Seg a sex, 8h às 17h</li></ul>
-    <ul class="lf-linha"><li>Estrada do Capivari, km 4, Colombo (PR)</li><li>Visitas no 1º sábado do mês</li></ul>
-    <nav class="lf-linha lf-nav" aria-label="Rodapé"><a href="#rotinas">Rotinas</a><a href="#ingredientes">Ingredientes</a><a href="#diario">Diário</a><a href="#antes">Entrega e dúvidas</a><a href="#contato">Contato</a></nav>
+    <ul class="lf-linha lf-contatos"><li><a href="https://wa.me/5541998765432" target="_blank" rel="noopener">(41) 99876-5432</a></li><li><a href="mailto:contato@alecrim.example">contato@alecrim.example</a></li><li><a href="https://instagram.com/" target="_blank" rel="noopener">@alecrim.sitio</a></li><li>Seg a sex, 8h às 17h</li></ul>
+    <ul class="lf-linha lf-end"><li>Estrada do Capivari, km 4, Colombo (PR)</li><li class="lf-visitas">Visitas no 1º sábado do mês</li></ul>
+    <nav class="lf-linha lf-nav" aria-label="Rodapé"><a href="#rotinas">Rotinas</a><a href="#ingredientes">Ingredientes</a><a href="#diario">Diário</a><a href="#antes"><span class="so-desk">Entrega e dúvidas</span><span class="so-cel">Entrega</span></a><a href="#contato" class="lf-contato">Contato</a></nav>
   </div>
   <div class="lf-cena">
     <img class="cena" src="img/canteiro-1600.webp" srcset="img/canteiro-1600.webp 1600w, img/canteiro.webp 2560w" sizes="100vw" alt="" loading="lazy" decoding="async" width="2560" height="1100">

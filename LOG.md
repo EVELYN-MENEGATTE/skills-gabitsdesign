@@ -1,5 +1,19 @@
 # LOG
 
+## 2026-12-02 12:45 (America/Sao_Paulo) — Alecrim: diagramação dos textos no celular e rodapé mais curto
+
+**Pedido:** "Diagrama todos os textos na versão de celular. E o footer agora ficou muito longo."
+- Revisão seção por seção em 390 e 360 px (capturas da página inteira).
+- "Cada frasco feito à mão, aos poucos": no celular quebra em 3 linhas fechadas ("Cada [foto] frasco / feito à mão, / [foto] aos poucos."), cápsulas menores (60×34).
+- Até 860 px: títulos com `text-wrap: balance`, parágrafos e itens com `pretty`; descrições dos números equilibradas; rótulo de seção com informação à direita alinhada à direita quando quebra; bloco "Prefere falar direto?" mais compacto.
+- Rodapé no celular: 872 → 494 px (390) e 475 px (360). Saíram a linha de contatos e "Visitas no 1º sábado" (o bloco de contato fica logo acima), "Contato" saiu do menu do rodapé e "Entrega e dúvidas" virou "Entrega" (uma linha só); menos espaço no topo; gravura em 16:10. Até 400 px, a faixa "© 2026 Alecrim / Site feito por GabitsDesign" vira duas linhas centralizadas, sem quebrar no meio.
+- Desktop sem mudança. Sem rolagem lateral e sem alvo de toque < 44 px em 360/390/768/1024/1440.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
+**Arquivos alterados**
+- Editados: `web-design/estilos/demos/alecrim/index.html`, `LOG.md`
+- Cópia de segurança (pasta de trabalho): `versoes/index-antes-diagramacao.html`
+
 ## 2026-12-02 12:30 (America/Sao_Paulo) — Alecrim: rótulo 3D legível, botão sobre o sérum e Impeccable ajustes, etapas 5 a 9
 
 **Pedido:** "Melhora a legibilidade do texto no rotulo e corrija o botao q aprece em cima do serum. Depois termine a impeccable ajustes". Como a pessoa pediu para terminar sem parar, nas etapas 4 e 5 foi seguida a opção recomendada: P1 e P2 da crítica, dados fictícios mantidos (já avisados nos créditos).
