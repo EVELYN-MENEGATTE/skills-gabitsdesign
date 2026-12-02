@@ -1,5 +1,18 @@
 # LOG
 
+## 2026-12-02 11:55 (America/Sao_Paulo) — Alecrim: Impeccable ajustes, etapa 4 (critique)
+
+**O que foi feito** (só avaliação, nada editado no site)
+- Capturas em 1440 e 390 px de todas as seções, quiz respondido, formulário enviado vazio (mensagem "Falta preencher…" conferida).
+- Detector `impeccable detect --json`: 48 achados. Reais: 14 tamanhos de fonte fora da escala, 10 cores e 5 raios fora do DESIGN.md, 6 títulos com a mesma fórmula em itálico. Falsos positivos: fundo creme e Fraunces (briefing), contraste do hero (texto sobre foto), padding em seções de fundo inteiro.
+- Nota Nielsen: 26/36 (72%, Bom), H7 n/a. 0 P0, 2 P1 (fotos de frasco sem rótulo repetidas; prova social inventada), 4 P2, P3 menores.
+- Rodada sem sub-agentes (marcada como DEGRADED no relatório).
+- Parado para aprovação, como pede a skill.
+
+**Arquivos alterados**
+- Criado: `web-design/estilos/demos/alecrim/.impeccable/critique/2026-12-02T14-51-09Z__index-html.md`
+- Editado: `LOG.md`
+
 ## 2026-12-02 11:50 (America/Sao_Paulo) — Alecrim: Impeccable ajustes, etapas 1 a 3 (init, document, adapt)
 
 **Pedido:** "Impeccable ajustes" (roteiro de 9 etapas). Cópia de segurança antes: `versoes/index-antes-impeccable.html` e `versoes/index-antes-adapt.html` (na pasta de trabalho).
