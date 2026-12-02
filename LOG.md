@@ -1,5 +1,19 @@
 # LOG
 
+## 2026-12-02 10:40 (America/Sao_Paulo) — Demo 2: Alecrim (estilo-editorial-claro)
+
+**Pedido:** "Gera proximo site com a proxima skill" → tema 2 do TEMAS.md, Alecrim (cosmética botânica, Colombo/PR).
+
+**O que foi feito**
+- Canvas no Claude Design: https://claude.ai/artifact/2RDAwfghNd8Y6HFxwBnGiQ (slug 0b7a7d73-a643-4cb9-93e7-f7f97d3faaa5), página fluida 1440 × ~7500.
+- 9 blocos, já no escopo do plano Plus: nav, hero ("Pele, calmamente cuidada."), (01) Por que Alecrim com fotos em cápsula no título e parágrafo que acende com a rolagem, (02) três rotinas com preço total, (03) seis ingredientes em acordeão com origem, faixa rolante, depoimento único no bloco escuro, (04) diário, (05) formulário que monta a mensagem do WhatsApp, rodapé longo com toile sálvia.
+- Fotos reais com licença livre (ver `estilos/demos/alecrim/FOTOS.md`): série única de Polina Kovaleva (Pexels) para todos os produtos, para manter uma só direção de arte; alecrim e mãos do Unsplash.
+- Ilustração do rodapé gerada em código (`gerar-canteiro-toile.py`): canteiro de alecrim, araucárias, casa do sítio e cerca, uma cor sobre papel, exportada em WebP 2560 px (222 KB).
+- Contraste: texto de apoio em #6b6359 (5,2:1 no papel) em vez de #7a7268 (4,17:1), que ficou só no título em dois tons.
+- Movimento: título palavra a palavra, desfoque → nitidez na hero e nas fotos (scroll-driven, com queda segura), parágrafo que acende, faixa rolante; tudo desligado com "reduzir movimento". Sem `vh`.
+
+**Arquivos:** `web-design/estilos/demos/alecrim/` (Main.dc.html, gerar-canteiro-toile.py, FOTOS.md), `LOG.md`.
+
 ## 2026-11-19 10:30 (America/Sao_Paulo) — criação do repo e da pasta web-design
 
 **O que foi feito**
