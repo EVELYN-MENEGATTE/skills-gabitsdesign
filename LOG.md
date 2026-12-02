@@ -1,5 +1,19 @@
 # LOG
 
+## 2026-12-02 11:35 (America/Sao_Paulo) — Alecrim: texto mais simples e menos comercial
+
+**Pedido:** "Deixe o texto mais acessível pra leitores burros e menos comercial".
+**Critério:** frases curtas, uma ideia por frase, palavras do dia a dia (sem "formular", "rotina de dez passos", "reativa" sem explicação), nada de urgência ou escassez para vender.
+**Mudanças principais:**
+- Topo: "Cuidados para o rosto, feitos com plantas" + "Fazemos produtos simples para lavar, tratar e hidratar o rosto. Cada um tem no máximo cinco ingredientes. As plantas vêm do nosso sítio, em Colombo (PR)." Botões "Ver os produtos" e "Me ajude a escolher".
+- Saíram do topo os gatilhos de venda: "Pedidos até 14h saem hoje", "Frete grátis acima de R$ 250" e "174 de 300 frascos ainda no sítio". Ficaram "Entregamos em todo o Brasil" e "Você também pode buscar no sítio"; o cartão do lote só explica que cada frasco tem o número do lote. O prazo de envio continua, como informação, em "Entrega e pagamento".
+- Rotinas: "Três rotinas simples. Cada uma tem dois ou três produtos."; "3 produtos / 2 produtos" no lugar de "passos"; "os três juntos / os dois juntos" no lugar de "a rotina"; botão "Escolher esta"; frase de uso começando por quando usar ("Para usar de manhã…").
+- Quiz, ingredientes, entrega, perguntas comuns e pedido reescritos com frases curtas ("Vai no sérum da manhã", "Você não paga nada aqui").
+- Títulos: "O que vai nos produtos", "Notícias do sítio", "Como chega até você", "Faça o pedido pelo WhatsApp", "Perguntas comuns".
+- Correção: o script quebrava quando o prazo de envio saiu do topo; agora só preenche onde o texto existe.
+**Verificação:** 390 e 1440 px sem rolagem lateral e sem erros; quiz, "Escolher esta", resumo do pedido e menu testados.
+**Publicado:** https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 11:25 (America/Sao_Paulo) — Alecrim: revisão de copy (teste dos 5 segundos)
 
 **Pedido:** "Faz uma revisão da copy como profissional e se pergunta se o cliente entende sobre o que é a empresa em 5 segundos".
