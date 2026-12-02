@@ -1,5 +1,27 @@
 # LOG
 
+## 2026-12-02 12:10 (America/Sao_Paulo) — Alecrim: frasco do sérum em 3D (Three.js)
+
+**Pedido:** "Quero substituir o serum feito em svg por outro, threejs vc consegue usar pra fazer ele?" → "Pode fazer".
+- **Escopo:** 3D com WebGL fica fora de todos os planos (`ANIMACOES-PLANO-PRO.md`: "avaliado à parte"). Avisado antes; registrado no `PRODUCT.md` como adicional fora do plano Plus e nos créditos do rodapé.
+- **O frasco** (Three.js 0.187, modelado em código):
+  - vidro âmbar com transmissão, clearcoat e reflexo de estúdio (RoomEnvironment), conta-gotas com tampa canelada, bulbo de borracha e pipeta;
+  - líquido cor de mel que sobe com a rolagem, balançando de leve enquanto sobe;
+  - rótulo de papel curvo (textura em canvas, Fraunces + Hanken Grotesk) em que cada ingrediente aparece quando a gravura entra no frasco;
+  - o frasco gira ~37° ao longo da seção, respira devagar e inclina seguindo o mouse (só com mouse);
+  - luz de estúdio atrás (halo que termina exatamente na cor da seção) e sombra de contato.
+- **As gravuras** continuam voando até a boca do frasco: a posição da boca na tela é calculada a cada quadro (`sec._boca`).
+- **Desempenho:** um arquivo só (`js/frasco3d.js`, 545 KB, 140 KB com gzip), baixado só quando a seção está a 900 px da tela; renderiza só com a seção visível; densidade de pixels limitada a 1,5 no celular.
+- **Reserva:** o SVG antigo continua no HTML e aparece com movimento reduzido, sem WebGL, se o contexto WebGL cair ou até o 3D ficar pronto (troca com fade).
+- **Correções durante o teste:** o primeiro aviso do IntersectionObserver às vezes chegava como "fora da tela" e o 3D nunca começava; a visibilidade agora é medida direto (também na rolagem). O canvas cobria o fim do texto do passo no celular; os passos ficaram por cima (`z-index`).
+- **Verificação:** capturas em 1440, 768 e 390 px em 3 pontos da rolagem; sem rolagem lateral em 360/390/768/1024/1440; com movimento reduzido o 3D nem é baixado; sem erros no console.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP (versão 1796224210-074d).
+
+**Arquivos alterados**
+- Criados: `web-design/estilos/demos/alecrim/js/frasco3d.js` (pacote), `web-design/estilos/demos/alecrim/src3d/frasco3d.fonte.js` (fonte legível)
+- Editados: `web-design/estilos/demos/alecrim/index.html`, `web-design/estilos/demos/alecrim/PRODUCT.md`, `LOG.md`
+- Cópia de segurança (pasta de trabalho): `versoes/index-antes-3d.html`
+
 ## 2026-12-02 11:55 (America/Sao_Paulo) — Alecrim: Impeccable ajustes, etapa 4 (critique)
 
 **O que foi feito** (só avaliação, nada editado no site)

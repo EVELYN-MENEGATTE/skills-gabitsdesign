@@ -47,3 +47,7 @@ Landing page da Alecrim, marca de cosmética botânica feita em lotes de 300 fra
 - Texto AA em todo o site; áreas de toque ≥ 44 px no celular.
 - Movimento reduzido respeitado (a cena do frasco vira lista estática).
 - Leitura simples, para quem lê pouco (pedido da Evelyn).
+
+## Adicional fora do plano
+
+- Frasco em 3D (Three.js/WebGL) na seção "O sérum por dentro", pedido em 2026-12-02. Pelo `ANIMACOES-PLANO-PRO.md`, 3D com WebGL não faz parte de nenhum plano: é avaliado à parte. No portfólio, a Alecrim deve ser apresentada como Plus com esse adicional. O frasco em SVG continua como reserva (movimento reduzido, sem WebGL, perda de contexto).
