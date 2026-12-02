@@ -4,267 +4,340 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alecrim — cosmética botânica</title>
-<meta name="description" content="Cosmética botânica feita em lotes de 300 frascos num sítio em Colombo, PR. Cinco ingredientes, nenhum que você não saiba pronunciar. Projeto conceitual da GabitsDesign.">
+<meta name="description" content="Cosmética botânica feita em lotes de 300 frascos num sítio em Colombo, PR. No máximo cinco ingredientes, e o rótulo diz quanto de cada um. Projeto conceitual da GabitsDesign.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&amp;family=Courier+Prime:wght@400;700&amp;display=swap">
 <style>
-html{scroll-behavior:smooth;scroll-padding-top:16px;color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f4f0e8}[hidden]{display:none!important}a{color:#1f1b16}a:hover{color:#5e6b4e}::selection{background:#5e6b4e;color:#fff}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #5e6b4e;outline-offset:3px}
-.ac-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:500 15px/1 'Hanken Grotesk',sans-serif;text-decoration:none;transition:background .25s,color .25s,border-color .25s}
-.ac-solid{background:#5e6b4e;color:#fff;border:1px solid #5e6b4e}.ac-solid:hover{background:#4f5a41;color:#fff}
-.ac-line{background:transparent;color:#1f1b16;border:1px solid rgba(31,27,22,.35)}.ac-line:hover{border-color:#1f1b16;color:#1f1b16}
-.ac-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:end}
-.ac-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,32px)}
-.ac-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,96px);align-items:start}
-.ac-cap{display:inline-block;width:clamp(72px,9vw,150px);height:clamp(40px,4.6vw,76px);border-radius:999px;object-fit:cover;vertical-align:middle;margin:0 .12em;position:relative;top:-.08em}
-.ac-acc{all:unset;box-sizing:border-box;display:flex;width:100%;justify-content:space-between;align-items:baseline;gap:16px;padding:22px 0;cursor:pointer;font:400 clamp(22px,2.2vw,30px)/1.2 Fraunces,serif;color:#1f1b16}
-.ac-field{display:flex;flex-direction:column;gap:8px;font:500 13px/1.2 'Hanken Grotesk',sans-serif;letter-spacing:.04em;color:#1f1b16}
-.ac-field input,.ac-field select{box-sizing:border-box;width:100%;min-height:50px;padding:0 14px;border:1px solid rgba(31,27,22,.25);border-radius:10px;background:#fbf9f4;font:400 16px 'Hanken Grotesk',sans-serif;color:#1f1b16;letter-spacing:0}
-.ac-rise{animation:ac-rise 1s cubic-bezier(.2,.7,.2,1) both}@keyframes ac-rise{from{opacity:0;transform:translateY(40%)}to{opacity:1;transform:none}}
-.ac-focus{animation:ac-focus 1.2s cubic-bezier(.2,.7,.2,1) both}@keyframes ac-focus{from{filter:blur(12px);opacity:.4;transform:scale(1.03)}to{filter:none;opacity:1;transform:none}}
-@supports (animation-timeline:view()){.ac-w{animation:ac-lit linear both;animation-timeline:view();animation-range:entry 100% cover 42%}.ac-sharp{animation:ac-focus linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}
-@keyframes ac-lit{from{color:#b4ab9f}to{color:#1f1b16}}
-@keyframes ac-marq{to{transform:translateX(-50%)}}.ac-marq{animation:ac-marq 36s linear infinite}
-@media (max-width:860px){.ac-hero,.ac-2{grid-template-columns:1fr}.ac-3{grid-template-columns:1fr;gap:40px}.ac-hidem{display:none!important}.ac-sticky{position:static!important}.ac-heroimg{content:url(img/hero-cel.webp);aspect-ratio:3/4!important}.ac-cols{grid-template-columns:1fr 1fr!important}.ac-scene{position:static!important;height:auto!important;aspect-ratio:4/3;object-fit:cover;object-position:42% 100%;content:url(img/canteiro-cel.webp)}.ac-foot{min-height:0!important}.ac-finfo{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.ac-finfo>div:first-child{grid-column:1/-1}.ac-pad{padding-left:20px!important;padding-right:20px!important}}
-@media (prefers-reduced-motion:reduce){.ac-rise,.ac-focus,.ac-w,.ac-sharp,.ac-marq{animation:none!important}}
+/* VOZ: calma e factual, como a bula de uma farmácia de manipulação de bairro.
+   IDEIA: o rótulo honesto. A página se comporta como o rótulo do frasco: diz quanto de cada coisa.
+   IMAGEM: as fotos de produto na mesma luz de janela sobre linho; o rótulo datilografado é o momento da página.
+   COR E TIPO: linho cinza das fotos, tinta quase preta, verde-alecrim só no que se clica, âmbar só no rótulo.
+   Familjen Grotesk nos títulos, Source Serif no texto (lê como impresso), Courier Prime só dentro do rótulo.
+   LAYOUT: alinhado à esquerda, grade assimétrica, ritmo variado; cantos retos, nada de pílulas. */
+:root{color-scheme:light;--paper:#ecebe5;--paper-2:#e1e0d8;--sheet:#fbfaf7;--ink:#1e1f1b;--muted:#5d5e57;--line:rgba(30,31,27,.18);--green:#3d5238;--green-dk:#2e3f2a;--deep:#24301f;--amber:#7a4216}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 'Source Serif 4',Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.gro{font-family:'Familjen Grotesk',system-ui,sans-serif;font-weight:500;letter-spacing:-.025em;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--ink);text-underline-offset:3px}a:hover{color:var(--green)}
+::selection{background:var(--green);color:#fff}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+[hidden]{display:none!important}
+.w{padding-inline:max(5vw,20px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;font:500 16px/1 'Familjen Grotesk',sans-serif;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.cheio{background:var(--green);border-color:var(--green);color:#fff}.btn.cheio:hover{background:var(--green-dk);border-color:var(--green-dk)}
+.meta{font:400 15px/1.5 'Familjen Grotesk',sans-serif;color:var(--muted)}
+
+/* topo */
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:20px}
+.marca{font:600 26px/1 'Familjen Grotesk',sans-serif;letter-spacing:-.03em;text-decoration:none}
+.nav nav{display:flex;gap:32px;font:400 16px 'Familjen Grotesk',sans-serif}
+.nav nav a{text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:32px 48px;align-items:end;padding-top:clamp(32px,5vw,72px);padding-bottom:clamp(28px,3vw,44px)}
+.hero h1{font-size:clamp(56px,9.4vw,152px);line-height:.9;letter-spacing:-.045em;font-weight:500}
+.hero .lado{display:flex;flex-direction:column;gap:22px;padding-bottom:10px}
+.hero .lado p{font-size:19px;max-width:30ch}
+.acoes{display:flex;flex-wrap:wrap;gap:10px}
+.foto-hero{position:relative;margin:0}
+.foto-hero img{display:block;width:100%;height:clamp(320px,46vw,720px);object-fit:cover;object-position:50% 80%}
+.etiqueta{position:absolute;right:max(5vw,20px);bottom:24px;background:var(--sheet);border:1.5px solid var(--ink);padding:10px 14px;font:400 14px/1.4 'Courier Prime',monospace;color:var(--ink);transform:rotate(-1.5deg)}
+
+/* promessa */
+.promessa{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:32px 64px;align-items:end;padding-block:clamp(72px,9vw,150px) clamp(56px,6vw,96px)}
+.promessa h2{font-size:clamp(40px,5.4vw,84px);line-height:1.02}
+.cap{display:inline-block;width:clamp(76px,9vw,148px);height:clamp(42px,4.8vw,78px);object-fit:cover;vertical-align:middle;position:relative;top:-.06em;margin-inline:.06em;border-radius:999px}
+.promessa p{max-width:36ch}
+
+/* rótulo */
+.rotulo-sec{background:var(--paper-2);padding-block:clamp(64px,8vw,128px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px clamp(40px,6vw,104px);align-items:center}
+.rotulo-sec h2{font-size:clamp(34px,3.8vw,56px);line-height:1.05;margin-bottom:20px}
+.rotulo-sec .txt p+p{margin-top:14px}
+.rotulo{background:var(--sheet);border:1.5px solid var(--ink);padding:clamp(22px,3vw,40px);font:400 16px/1.45 'Courier Prime',monospace;color:var(--ink)}
+.rotulo .topo{display:flex;justify-content:space-between;gap:16px;align-items:baseline;border-bottom:1.5px solid var(--ink);padding-bottom:14px;margin-bottom:16px}
+.rotulo .nome{font:700 clamp(22px,2.4vw,30px)/1.15 'Courier Prime',monospace;letter-spacing:-.01em}
+.rotulo .lote{text-align:right;white-space:nowrap;color:var(--amber)}
+.ing{display:grid;grid-template-columns:minmax(0,1fr) 54px;gap:4px 14px;align-items:center;padding:9px 0;border-bottom:1px dashed rgba(30,31,27,.35)}
+.ing span:nth-child(2){text-align:right;font-weight:700}
+.barra{grid-column:1/-1;height:6px;background:rgba(122,66,22,.14)}
+.barra i{display:block;height:100%;width:var(--p);background:var(--amber);transform-origin:left;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rotulo.anima .barra i{transform:scaleX(0)}
+.rotulo.anima.visto .barra i{transform:scaleX(1)}
+.rotulo .rodape{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;margin-top:16px;font-size:14px}
+
+/* rotinas */
+.secao{padding-block:clamp(64px,8vw,120px)}
+.cab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:16px 64px;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.cab h2{font-size:clamp(36px,4.6vw,72px);line-height:1}
+.rot{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,3fr);gap:24px clamp(24px,4vw,64px);padding-block:28px;border-top:1.5px solid var(--ink);align-items:start}
+.rot:last-child{border-bottom:1.5px solid var(--ink)}
+.rot img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.rot h3{font-size:clamp(28px,2.8vw,40px);line-height:1.05;margin-bottom:6px}
+.rot ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:p}
+.rot li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--line);counter-increment:p}
+.rot li::before{content:counter(p) '.';font:500 15px 'Familjen Grotesk',sans-serif;color:var(--muted);width:1.6em;flex:none;padding-top:3px}
+.rot li span:first-of-type{flex:1}
+.rot li span:last-child,.total{white-space:nowrap}
+.rot .fim{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.total{font:500 clamp(30px,3vw,44px)/1 'Familjen Grotesk',sans-serif;letter-spacing:-.03em}
+
+/* ingredientes */
+.ings{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(40px,6vw,104px);align-items:start}
+.ings .fixo{position:sticky;top:24px;display:flex;flex-direction:column;gap:24px}
+.ings .fixo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.acc{border-top:1.5px solid var(--ink)}
+.acc>div{border-bottom:1px solid var(--line)}
+.acc button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto 24px;gap:16px;align-items:baseline;width:100%;padding:20px 0;font:500 clamp(22px,2vw,28px)/1.2 'Familjen Grotesk',sans-serif;letter-spacing:-.02em}
+.acc button:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.acc button small{font:400 15px 'Familjen Grotesk',sans-serif;color:var(--muted);letter-spacing:0}
+.acc button i{font-style:normal;text-align:right;color:var(--muted)}
+.acc .pan{padding:0 0 24px;max-width:48ch}
+
+/* depoimento */
+.dep{background:var(--deep);color:var(--paper);padding-block:clamp(72px,9vw,140px)}
+.dep blockquote{margin:0;max-width:22ch;font:400 clamp(34px,4.4vw,68px)/1.12 'Source Serif 4',serif;letter-spacing:-.02em}
+.dep figcaption{margin-top:32px;font:400 16px/1.5 'Familjen Grotesk',sans-serif;color:#c9d3c0}
+.dep figcaption b{color:var(--paper);font-weight:500}
+
+/* diário */
+.diario{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(32px,5vw,80px)}
+.diario .grande img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:18px}
+.diario h3{font-size:clamp(24px,2.4vw,34px);line-height:1.12;margin-top:6px}
+.lista{display:flex;flex-direction:column}
+.lista article{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.lista article:first-child{border-top:1.5px solid var(--ink);padding-top:0;border-top:0}
+.lista img{width:120px;aspect-ratio:1;object-fit:cover}
+.lista h3{font-size:22px}
+
+/* formulário */
+.montar{background:var(--paper-2);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(40px,6vw,104px);align-items:start;padding-block:clamp(64px,8vw,120px)}
+.montar h2{font-size:clamp(36px,4.6vw,72px);line-height:1;margin-bottom:20px}
+form{display:flex;flex-direction:column;gap:18px;background:var(--sheet);border:1.5px solid var(--ink);padding:clamp(22px,3vw,40px)}
+label{display:flex;flex-direction:column;gap:8px;font:500 15px 'Familjen Grotesk',sans-serif}
+input,select{width:100%;min-height:50px;padding:0 14px;border:1.5px solid rgba(30,31,27,.45);border-radius:0;background:#fff;font:400 16px 'Familjen Grotesk',sans-serif;color:var(--ink);appearance:none;-webkit-appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 15px) 22px;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+input:focus,select:focus{border-color:var(--green)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.erro{color:#8a2d1c;font:500 15px 'Familjen Grotesk',sans-serif}
+.ok{color:var(--green);font:500 15px 'Familjen Grotesk',sans-serif}
+
+/* rodapé longo */
+.lf{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(760px,62vw,980px);background:var(--paper);display:flex;flex-direction:column}
+.lf .info{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));gap:32px 40px;padding-top:clamp(56px,7vw,96px)}
+.lf .info h2{font:600 34px/1 'Familjen Grotesk',sans-serif;letter-spacing:-.03em}
+.lf .info .frase{margin-top:12px;font-size:20px;color:#3d3a33;max-width:24ch}
+.lf .info h3{font:600 15px 'Familjen Grotesk',sans-serif;letter-spacing:0;margin-bottom:12px}
+.lf .info p,.lf .info a{font:400 15px/1.7 'Familjen Grotesk',sans-serif;color:#57534a}
+.lf .cena{position:absolute;inset:auto 0 0 0;z-index:1;width:100%;height:68%;object-fit:cover;object-position:50% 100%}
+.lf .legal{position:relative;z-index:2;margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-block:16px;background:rgba(236,235,229,.92);font:400 13px/1.5 'Familjen Grotesk',sans-serif;color:#3d3a33}
+
+@media (max-width:900px){
+  .nav nav{display:none}
+  .hero,.promessa,.rotulo-sec,.cab,.ings,.diario,.montar{grid-template-columns:1fr}
+  .rot{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+  .rot .fim{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center;width:100%}
+  .ings .fixo{position:static}
+  .lf{min-height:0}.lf .info{grid-template-columns:1fr 1fr;gap:28px 20px}.lf .info>div:first-child{grid-column:1/-1}
+  .lf .cena{position:static;height:auto;aspect-ratio:4/3;object-position:42% 100%;content:url(img/canteiro-cel.webp)}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .rot{grid-template-columns:1fr}.rot img{aspect-ratio:16/10}
+  .etiqueta{left:20px;right:auto;bottom:16px;max-width:calc(100% - 48px);font-size:13px}
+  .foto-hero img{content:url(img/hero-cel.webp);height:auto;aspect-ratio:4/5}
+  .lista article{grid-template-columns:88px minmax(0,1fr)}.lista img{width:88px}
+  .duo{grid-template-columns:1fr}
+  .rotulo .topo{flex-direction:column;gap:6px}.rotulo .lote{text-align:left;white-space:normal}
+  .ings .fixo img{aspect-ratio:16/10}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rotulo.anima .barra i{transform:none!important;transition:none}}
 </style>
 </head>
 <body>
-<div id="topo" style="background:#f4f0e8;color:#1f1b16;font-family:'Hanken Grotesk',sans-serif;font-size:17px;line-height:1.6;overflow-x:clip">
+<div id="topo">
 
-<!-- NAV -->
-<header class="ac-pad" style="padding:22px clamp(20px,6vw,96px);display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(31,27,22,.12)">
-<a href="#topo" style="font:400 30px/1 Fraunces,serif;letter-spacing:-.02em;text-decoration:none;color:#1f1b16">Alecrim</a>
-<nav aria-label="Principal" class="ac-hidem" style="display:flex;gap:36px;font-size:15px">
-<a href="#rotinas" style="text-decoration:none">Rotinas</a>
-<a href="#ingredientes" style="text-decoration:none">Ingredientes</a>
-<a href="#diario" style="text-decoration:none">Diário</a>
-<a href="#sitio" style="text-decoration:none">O sítio</a>
-</nav>
-<a href="#montar" class="ac-btn ac-line" style="min-height:44px;padding:0 18px;font-size:14px">Montar rotina</a>
+<header class="nav w">
+  <a class="marca" href="#topo">alecrim</a>
+  <nav aria-label="Principal"><a href="#rotulo">O rótulo</a><a href="#rotinas">Rotinas</a><a href="#ingredientes">Ingredientes</a><a href="#diario">Diário</a></nav>
+  <a class="btn" href="#montar" style="min-height:44px;padding:0 16px;font-size:15px">Montar rotina</a>
 </header>
 
-<!-- HERO -->
-<section class="ac-pad" style="padding:clamp(40px,6vw,88px) clamp(20px,6vw,96px) clamp(56px,7vw,112px)">
-<div class="ac-hero">
-<div style="display:flex;flex-direction:column;gap:28px;padding-bottom:8px">
-<p style="margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6b6359">Cosmética botânica · Colombo, PR</p>
-<h1 style="margin:0;font:300 clamp(52px,7.2vw,112px)/.98 Fraunces,serif;letter-spacing:-.035em;font-variation-settings:'opsz' 144">
-<span class="ac-rise" style="display:inline-block">Pele,</span><br>
-<em class="ac-rise" style="display:inline-block;animation-delay:.08s;color:#5e6b4e;font-weight:300">calmamente</em><br>
-<span class="ac-rise" style="display:inline-block;animation-delay:.16s">cuidada.</span>
-</h1>
-<p class="ac-rise" style="margin:0;max-width:30ch;font-size:clamp(17px,1.4vw,20px);color:#3d3730;animation-delay:.3s">Cinco ingredientes. Nenhum que você não saiba pronunciar. Fórmulas curtas, feitas em lotes de 300 frascos no nosso sítio.</p>
-<div class="ac-rise" style="display:flex;flex-wrap:wrap;gap:12px;animation-delay:.4s">
-<a href="#montar" class="ac-btn ac-solid">Montar minha rotina</a>
-<a href="#ingredientes" class="ac-btn ac-line">Ver ingredientes</a>
-</div>
-</div>
-<figure style="margin:0;position:relative">
-<img class="ac-heroimg ac-focus" src="img/hero.webp" alt="Frascos âmbar e potes de vidro com tampa de bambu sobre linho, na luz da manhã" style="display:block;width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:4px">
-<figcaption style="position:absolute;left:16px;bottom:16px;padding:8px 12px;border-radius:999px;background:rgba(244,240,232,.92);font-size:13px;color:#1f1b16">Lote 14 · colhido em novembro</figcaption>
+<section class="hero w" aria-labelledby="h1">
+  <h1 id="h1">Pele, calmamente cuidada.</h1>
+  <div class="lado">
+    <p>No máximo cinco ingredientes por fórmula, nenhum que você não saiba pronunciar. Feito em lotes de 300 frascos num sítio em Colombo, PR.</p>
+    <div class="acoes"><a class="btn cheio" href="#montar">Montar minha rotina</a><a class="btn" href="#ingredientes">Ver ingredientes</a></div>
+  </div>
+</section>
+<figure class="foto-hero">
+  <img src="img/hero.webp" alt="Frascos âmbar e potes de vidro com tampa de bambu sobre linho, na luz da janela" width="2000" height="1250">
+  <figcaption class="etiqueta">Lote 14 · 300 frascos · colhido em nov.</figcaption>
 </figure>
-</div>
+
+<section class="promessa w" aria-labelledby="h-prom">
+  <h2 id="h-prom">Cada <img class="cap" src="img/folha.webp" alt="ramo de alecrim"> frasco, feito <img class="cap" src="img/maos.webp" alt="mãos colhendo alecrim"> em lote pequeno.</h2>
+  <p>Colhemos o alecrim às sete da manhã, quando o óleo da folha está mais forte, e destilamos no mesmo dia. Quando o lote de 300 acaba, o próximo só sai na colheita seguinte.</p>
 </section>
 
-<!-- 01 POR QUE -->
-<section id="sitio" class="ac-pad" style="padding:clamp(64px,8vw,128px) clamp(20px,6vw,96px);border-top:1px solid rgba(31,27,22,.12)">
-<div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin-bottom:clamp(40px,5vw,72px);font-size:14px;color:#6b6359">
-<span>(01) Por que Alecrim</span><span>Lotes de 300 frascos · Colombo, PR</span>
-</div>
-<h2 style="margin:0 auto;max-width:15ch;text-align:center;font:300 clamp(38px,5.6vw,88px)/1.1 Fraunces,serif;letter-spacing:-.03em">Cada <img class="ac-cap" src="img/folha.webp" alt="Ramo de alecrim"> frasco, feito <img class="ac-cap" src="img/maos.webp" alt="Mãos colhendo alecrim"> em <em style="color:#5e6b4e">lote pequeno.</em></h2>
-<p style="margin:clamp(48px,6vw,88px) auto 0;max-width:34ch;text-align:center;font:400 clamp(22px,2.3vw,32px)/1.45 Fraunces,serif;letter-spacing:-.01em"><span class="ac-w">Colhemos</span> <span class="ac-w">o</span> <span class="ac-w">alecrim</span> <span class="ac-w">às</span> <span class="ac-w">sete</span> <span class="ac-w">da</span> <span class="ac-w">manhã,</span> <span class="ac-w">quando</span> <span class="ac-w">o</span> <span class="ac-w">óleo</span> <span class="ac-w">da</span> <span class="ac-w">folha</span> <span class="ac-w">está</span> <span class="ac-w">mais</span> <span class="ac-w">forte.</span> <span class="ac-w">Cada</span> <span class="ac-w">fórmula</span> <span class="ac-w">tem</span> <span class="ac-w">no</span> <span class="ac-w">máximo</span> <span class="ac-w">cinco</span> <span class="ac-w">ingredientes,</span> <span class="ac-w">e</span> <span class="ac-w">o</span> <span class="ac-w">rótulo</span> <span class="ac-w">diz</span> <span class="ac-w">quanto</span> <span class="ac-w">de</span> <span class="ac-w">cada</span> <span class="ac-w">um.</span></p>
-<div class="ac-3" style="margin-top:clamp(56px,7vw,96px);border-top:1px solid rgba(31,27,22,.14);padding-top:28px">
-<div><p style="margin:0;font:400 44px/1 Fraunces,serif">5</p><p style="margin:8px 0 0;color:#6b6359;font-size:15px">ingredientes, no máximo, por fórmula</p></div>
-<div><p style="margin:0;font:400 44px/1 Fraunces,serif">300</p><p style="margin:8px 0 0;color:#6b6359;font-size:15px">frascos por lote, numerados à mão</p></div>
-<div><p style="margin:0;font:400 44px/1 Fraunces,serif">6 meses</p><p style="margin:8px 0 0;color:#6b6359;font-size:15px">de validade depois de aberto, impressa no rótulo</p></div>
-</div>
+<section id="rotulo" class="rotulo-sec w" aria-labelledby="h-rot">
+  <div class="txt">
+    <h2 id="h-rot">O rótulo diz quanto de cada um.</h2>
+    <p>A maioria dos rótulos lista os ingredientes em ordem e para por aí. O nosso traz a porcentagem de cada um, o número do lote e quantos dias o frasco dura depois de aberto.</p>
+    <p class="meta">Ao lado, o rótulo do bálsamo da noite, como sai do sítio.</p>
+  </div>
+  <div class="rotulo anima" id="rotulo-obj" role="img" aria-label="Rótulo do Bálsamo de karité e alecrim, 50 g, lote 14: manteiga de karité 46%, óleo de girassol 30%, óleo de alecrim macerado 14%, cera de abelha 8%, óleo essencial de alecrim 2%. Validade após aberto: 6 meses.">
+    <div class="topo"><span class="nome">Bálsamo de karité<br>e alecrim</span><span class="lote">50 g<br>Lote 14 · nº 127/300</span></div>
+    <div class="ing"><span>Manteiga de karité</span><span>46%</span><span class="barra"><i style="--p:46%"></i></span></div>
+    <div class="ing"><span>Óleo de girassol</span><span>30%</span><span class="barra"><i style="--p:30%"></i></span></div>
+    <div class="ing"><span>Óleo de alecrim macerado</span><span>14%</span><span class="barra"><i style="--p:14%"></i></span></div>
+    <div class="ing"><span>Cera de abelha</span><span>8%</span><span class="barra"><i style="--p:8%"></i></span></div>
+    <div class="ing"><span>Óleo essencial de alecrim</span><span>2%</span><span class="barra"><i style="--p:2%"></i></span></div>
+    <div class="rodape"><span>Após aberto: 6 meses</span><span>Feito à mão em Colombo, PR</span></div>
+  </div>
 </section>
 
-<!-- 02 ROTINAS -->
-<section id="rotinas" class="ac-pad" style="padding:clamp(64px,8vw,128px) clamp(20px,6vw,96px);background:#ebe5d9">
-<div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin-bottom:24px;font-size:14px;color:#6b6359">
-<span>(02) Três rotinas</span><span>Dois ou três passos, nunca dez</span>
-</div>
-<h2 style="margin:0 0 clamp(40px,5vw,72px);max-width:18ch;font:300 clamp(36px,4.4vw,68px)/1.05 Fraunces,serif;letter-spacing:-.03em">Escolha a rotina. <span style="color:#7a7268">A gente não empurra o resto.</span></h2>
-<div class="ac-3">
-<article style="display:flex;flex-direction:column;gap:18px">
-<img class="ac-sharp" src="img/rotina-manha.webp" alt="Frasco conta-gotas e potes com tampa de bambu sob luz de janela" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px">
-<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><h3 style="margin:0;font:400 32px/1.1 Fraunces,serif">Manhã</h3><span style="font-size:14px;color:#6b6359">3 passos</span></div>
-<ul style="margin:0;padding:0;list-style:none;border-top:1px solid rgba(31,27,22,.16)">
-<li style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(31,27,22,.1)"><span>Gel de limpeza de alecrim</span><span>R$ 64</span></li>
-<li style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(31,27,22,.1)"><span>Sérum de calêndula</span><span>R$ 96</span></li>
-<li style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(31,27,22,.1)"><span>Hidratante leve de aloe</span><span>R$ 82</span></li>
-</ul>
-<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><p style="margin:0;font:400 24px/1 Fraunces,serif">R$ 242 <span style="font:400 14px 'Hanken Grotesk',sans-serif;color:#6b6359">a rotina</span></p><a href="#montar" data-rot="Manhã" class="ac-btn ac-line" style="min-height:44px;font-size:14px">Quero esta</a></div>
-</article>
-<article style="display:flex;flex-direction:column;gap:18px">
-<img class="ac-sharp" src="img/rotina-noite.webp" alt="Frascos âmbar com sombra de folhas na parede" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px">
-<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><h3 style="margin:0;font:400 32px/1.1 Fraunces,serif">Noite</h3><span style="font-size:14px;color:#6b6359">2 passos</span></div>
-<ul style="margin:0;padding:0;list-style:none;border-top:1px solid rgba(31,27,22,.16)">
-<li style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(31,27,22,.1)"><span>Óleo de limpeza de girassol</span><span>R$ 72</span></li>
-<li style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(31,27,22,.1)"><span>Bálsamo de karité e alecrim</span><span>R$ 118</span></li>
-</ul>
-<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto"><p style="margin:0;font:400 24px/1 Fraunces,serif">R$ 190 <span style="font:400 14px 'Hanken Grotesk',sans-serif;color:#6b6359">a rotina</span></p><a href="#montar" data-rot="Noite" class="ac-btn ac-line" style="min-height:44px;font-size:14px">Quero esta</a></div>
-</article>
-<article style="display:flex;flex-direction:column;gap:18px">
-<img class="ac-sharp" src="img/rotina-reativa.webp" alt="Um frasco âmbar e dois potes sobre linho claro" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px">
-<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><h3 style="margin:0;font:400 32px/1.1 Fraunces,serif">Pele reativa</h3><span style="font-size:14px;color:#6b6359">2 passos</span></div>
-<ul style="margin:0;padding:0;list-style:none;border-top:1px solid rgba(31,27,22,.16)">
-<li style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(31,27,22,.1)"><span>Leite de limpeza de camomila</span><span>R$ 68</span></li>
-<li style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(31,27,22,.1)"><span>Creme de aveia e camomila</span><span>R$ 104</span></li>
-</ul>
-<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto"><p style="margin:0;font:400 24px/1 Fraunces,serif">R$ 172 <span style="font:400 14px 'Hanken Grotesk',sans-serif;color:#6b6359">a rotina</span></p><a href="#montar" data-rot="Pele reativa" class="ac-btn ac-line" style="min-height:44px;font-size:14px">Quero esta</a></div>
-</article>
-</div>
+<section id="rotinas" class="secao w" aria-labelledby="h-rotinas">
+  <div class="cab">
+    <h2 id="h-rotinas">Três rotinas, de dois ou três passos.</h2>
+    <p class="meta">Escolha uma. Se ela resolver, não precisa de mais nada da loja.</p>
+  </div>
+  <article class="rot">
+    <img src="img/rotina-manha.webp" alt="Frasco conta-gotas e potes com tampa de bambu sob luz de janela" loading="lazy" width="900" height="1125">
+    <div><h3>Manhã</h3><p class="meta">Limpa, trata e hidrata sem deixar a pele brilhando.</p>
+      <ol><li><span>Gel de limpeza de alecrim</span><span>R$ 64</span></li><li><span>Sérum de calêndula</span><span>R$ 96</span></li><li><span>Hidratante leve de aloe</span><span>R$ 82</span></li></ol></div>
+    <div class="fim"><span class="total">R$ 242</span><a class="btn" href="#montar" data-rot="Manhã">Quero esta</a></div>
+  </article>
+  <article class="rot">
+    <img src="img/rotina-noite.webp" alt="Frascos âmbar com sombra de folhas na parede" loading="lazy" width="900" height="1125">
+    <div><h3>Noite</h3><p class="meta">Tira o protetor e a maquiagem e deixa a pele protegida até de manhã.</p>
+      <ol><li><span>Óleo de limpeza de girassol</span><span>R$ 72</span></li><li><span>Bálsamo de karité e alecrim</span><span>R$ 118</span></li></ol></div>
+    <div class="fim"><span class="total">R$ 190</span><a class="btn" href="#montar" data-rot="Noite">Quero esta</a></div>
+  </article>
+  <article class="rot">
+    <img src="img/rotina-reativa.webp" alt="Um frasco âmbar e dois potes sobre linho claro" loading="lazy" width="900" height="1125">
+    <div><h3>Pele reativa</h3><p class="meta">Para quem fica vermelha com quase tudo. Sem óleo essencial.</p>
+      <ol><li><span>Leite de limpeza de camomila</span><span>R$ 68</span></li><li><span>Creme de aveia e camomila</span><span>R$ 104</span></li></ol></div>
+    <div class="fim"><span class="total">R$ 172</span><a class="btn" href="#montar" data-rot="Pele reativa">Quero esta</a></div>
+  </article>
 </section>
 
-<!-- 03 INGREDIENTES -->
-<section id="ingredientes" class="ac-pad" style="padding:clamp(64px,8vw,128px) clamp(20px,6vw,96px)">
-<div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin-bottom:24px;font-size:14px;color:#6b6359">
-<span>(03) Ingredientes</span><span>De onde vem cada um</span>
-</div>
-<div class="ac-2">
-<div class="ac-sticky" style="position:sticky;top:32px;display:flex;flex-direction:column;gap:28px">
-<h2 style="margin:0;max-width:14ch;font:300 clamp(36px,4.4vw,68px)/1.05 Fraunces,serif;letter-spacing:-.03em">Seis plantas. <em style="color:#5e6b4e">Nenhum mistério.</em></h2>
-<img class="ac-sharp" src="img/ingredientes.webp" alt="Frascos e potes vistos de cima sobre linho, com sombra de janela" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px">
-</div>
-<div style="border-top:1px solid rgba(31,27,22,.2)">
-<div style="border-bottom:1px solid rgba(31,27,22,.2)">
-<button type="button" class="ac-acc" aria-expanded="true" aria-controls="pan-a" data-acc="a"><span>Alecrim</span><span style="font:400 14px 'Hanken Grotesk',sans-serif;color:#6b6359">Colombo, PR · <span data-sig="a">−</span></span></button>
-<div id="pan-a"><p style="margin:0 0 24px;max-width:46ch;color:#3d3730">Do nosso canteiro, colhido de manhã e destilado no mesmo dia. Ajuda a pele oleosa a se equilibrar e dá o cheiro de mato que fica no banheiro. Está no gel de limpeza e no bálsamo da noite.</p></div>
-</div>
-<div style="border-bottom:1px solid rgba(31,27,22,.2)">
-<button type="button" class="ac-acc" aria-expanded="false" aria-controls="pan-b" data-acc="b"><span>Camomila</span><span style="font:400 14px 'Hanken Grotesk',sans-serif;color:#6b6359">Mandirituba, PR · <span data-sig="b">+</span></span></button>
-<div id="pan-b" hidden><p style="margin:0 0 24px;max-width:46ch;color:#3d3730">Comprada de duas famílias da cidade vizinha, seca à sombra. Acalma a vermelhidão e é a base da rotina para pele reativa.</p></div>
-</div>
-<div style="border-bottom:1px solid rgba(31,27,22,.2)">
-<button type="button" class="ac-acc" aria-expanded="false" aria-controls="pan-c" data-acc="c"><span>Calêndula</span><span style="font:400 14px 'Hanken Grotesk',sans-serif;color:#6b6359">Colombo, PR · <span data-sig="c">+</span></span></button>
-<div id="pan-c" hidden><p style="margin:0 0 24px;max-width:46ch;color:#3d3730">Plantada entre as fileiras de alecrim e macerada em óleo por seis semanas. Ajuda a pele a se recuperar de ressecamento e pequenas irritações.</p></div>
-</div>
-<div style="border-bottom:1px solid rgba(31,27,22,.2)">
-<button type="button" class="ac-acc" aria-expanded="false" aria-controls="pan-d" data-acc="d"><span>Óleo de girassol</span><span style="font:400 14px 'Hanken Grotesk',sans-serif;color:#6b6359">Prensado a frio, PR · <span data-sig="d">+</span></span></button>
-<div id="pan-d" hidden><p style="margin:0 0 24px;max-width:46ch;color:#3d3730">Leve e sem cheiro, tira protetor solar e maquiagem sem esfregar. É o primeiro passo da rotina da noite.</p></div>
-</div>
-<div style="border-bottom:1px solid rgba(31,27,22,.2)">
-<button type="button" class="ac-acc" aria-expanded="false" aria-controls="pan-e" data-acc="e"><span>Aloe vera</span><span style="font:400 14px 'Hanken Grotesk',sans-serif;color:#6b6359">Folha fresca · <span data-sig="e">+</span></span></button>
-<div id="pan-e" hidden><p style="margin:0 0 24px;max-width:46ch;color:#3d3730">Usamos o gel da folha, não o pó. Hidrata sem pesar e é por isso que o hidratante da manhã some na pele em segundos.</p></div>
-</div>
-<div style="border-bottom:1px solid rgba(31,27,22,.2)">
-<button type="button" class="ac-acc" aria-expanded="false" aria-controls="pan-f" data-acc="f"><span>Manteiga de karité</span><span style="font:400 14px 'Hanken Grotesk',sans-serif;color:#6b6359">Comércio justo, Gana · <span data-sig="f">+</span></span></button>
-<div id="pan-f" hidden><p style="margin:0 0 24px;max-width:46ch;color:#3d3730">A única que vem de longe. Comprada de uma cooperativa de mulheres, sem refino, para o bálsamo da noite segurar a água na pele até de manhã.</p></div>
-</div>
-</div>
-</div>
+<section id="ingredientes" class="secao w" style="padding-top:0" aria-labelledby="h-ing">
+  <div class="ings">
+    <div class="fixo">
+      <h2 id="h-ing" style="font-size:clamp(36px,4.6vw,72px);line-height:1">De onde vem cada planta</h2>
+      <img src="img/ingredientes.webp" alt="Frascos e potes vistos de cima sobre linho, com sombra de janela" loading="lazy" width="1200" height="900">
+    </div>
+    <div class="acc">
+      <div><button type="button" aria-expanded="true" aria-controls="p-a" data-acc="a">Alecrim <small>Colombo, PR</small><i aria-hidden="true">−</i></button><div class="pan" id="p-a"><p>Do nosso canteiro, colhido de manhã e destilado no mesmo dia. Ajuda a pele oleosa a se equilibrar. Está no gel de limpeza e no bálsamo da noite.</p></div></div>
+      <div><button type="button" aria-expanded="false" aria-controls="p-b" data-acc="b">Camomila <small>Mandirituba, PR</small><i aria-hidden="true">+</i></button><div class="pan" id="p-b" hidden><p>Comprada de duas famílias da cidade vizinha e seca à sombra. Acalma a vermelhidão e é a base da rotina para pele reativa.</p></div></div>
+      <div><button type="button" aria-expanded="false" aria-controls="p-c" data-acc="c">Calêndula <small>Colombo, PR</small><i aria-hidden="true">+</i></button><div class="pan" id="p-c" hidden><p>Plantada entre as fileiras de alecrim e deixada no óleo por seis semanas. Ajuda a pele a se recuperar de ressecamento e pequenas irritações.</p></div></div>
+      <div><button type="button" aria-expanded="false" aria-controls="p-d" data-acc="d">Óleo de girassol <small>Prensado a frio</small><i aria-hidden="true">+</i></button><div class="pan" id="p-d" hidden><p>Leve e sem cheiro, tira protetor solar e maquiagem sem esfregar. É o primeiro passo da rotina da noite.</p></div></div>
+      <div><button type="button" aria-expanded="false" aria-controls="p-e" data-acc="e">Aloe vera <small>Folha fresca</small><i aria-hidden="true">+</i></button><div class="pan" id="p-e" hidden><p>Usamos o gel da folha, não o pó. Hidrata sem pesar: o hidratante da manhã some na pele em segundos.</p></div></div>
+      <div><button type="button" aria-expanded="false" aria-controls="p-f" data-acc="f">Manteiga de karité <small>Gana, comércio justo</small><i aria-hidden="true">+</i></button><div class="pan" id="p-f" hidden><p>A única que vem de longe. Comprada de uma cooperativa de mulheres, sem refino, para o bálsamo segurar a água na pele a noite toda.</p></div></div>
+    </div>
+  </div>
 </section>
 
-<!-- FAIXA -->
-<div aria-hidden="true" style="overflow:hidden;border-block:1px solid rgba(31,27,22,.14);padding:18px 0;background:#f4f0e8">
-<div class="ac-marq" style="display:flex;width:max-content;gap:40px;font:italic 300 clamp(24px,2.6vw,36px)/1 Fraunces,serif;color:#5e6b4e;white-space:nowrap">
-<span>Alecrim de Colombo</span><span>•</span><span>Camomila de Mandirituba</span><span>•</span><span>Calêndula entre as fileiras</span><span>•</span><span>Lotes de 300 frascos</span><span>•</span><span>Alecrim de Colombo</span><span>•</span><span>Camomila de Mandirituba</span><span>•</span><span>Calêndula entre as fileiras</span><span>•</span><span>Lotes de 300 frascos</span><span>•</span>
-</div>
-</div>
-
-<!-- DEPOIMENTO -->
-<section class="ac-pad" style="padding:clamp(72px,9vw,144px) clamp(20px,6vw,96px);background:#1d2a24;color:#f4f0e8">
-<figure style="margin:0 auto;max-width:1040px;display:flex;flex-direction:column;gap:40px">
-<blockquote style="margin:0;font:300 clamp(30px,3.6vw,52px)/1.2 Fraunces,serif;letter-spacing:-.02em">“Troquei seis produtos por dois e minha pele <em style="color:#c9d1b8">parou de reclamar.</em>”</blockquote>
-<figcaption style="display:flex;align-items:center;gap:16px;font-size:15px;color:#c7cdbf">
-<span aria-hidden="true" style="display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#5e6b4e;color:#fff;font:400 20px Fraunces,serif">H</span>
-<span><strong style="display:block;color:#f4f0e8;font-weight:500">Helena M., 41 anos</strong>Pele sensível · usa a rotina Pele reativa há 8 meses</span>
-</figcaption>
+<figure class="dep w" style="margin:0">
+  <blockquote>“Troquei seis produtos por dois e minha pele parou de reclamar.”</blockquote>
+  <figcaption><b>Helena M., 41 anos</b> · pele sensível, usa a rotina Pele reativa há oito meses</figcaption>
 </figure>
+
+<section id="diario" class="secao w" aria-labelledby="h-diario">
+  <div class="cab">
+    <h2 id="h-diario">Diário do sítio</h2>
+    <p class="meta">Uma nota por mês, escrita por quem colhe.</p>
+  </div>
+  <div class="diario">
+    <article class="grande"><img src="img/diario-flor.webp" alt="Alecrim florido com flores azul-claras" loading="lazy" width="1000" height="750"><p class="meta">Agosto · 4 min</p><h3>Quando o alecrim floresce, a gente para de colher</h3></article>
+    <div class="lista">
+      <article><img src="img/diario-ambar.webp" alt="Dois frascos âmbar empilhados sobre potes de vidro" loading="lazy" width="1000" height="750"><div><p class="meta">Setembro · 3 min</p><h3>Por que o frasco é âmbar e não transparente</h3></div></article>
+      <article><img src="img/diario-rotina.webp" alt="Frasco conta-gotas e sabonete em barra sobre linho, sob sol da manhã" loading="lazy" width="1000" height="750"><div><p class="meta">Outubro · 5 min</p><h3>Pele reativa no inverno de Curitiba</h3></div></article>
+    </div>
+  </div>
 </section>
 
-<!-- 04 DIÁRIO -->
-<section id="diario" class="ac-pad" style="padding:clamp(64px,8vw,128px) clamp(20px,6vw,96px)">
-<div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin-bottom:24px;font-size:14px;color:#6b6359">
-<span>(04) Diário</span><span>Escrito no sítio, uma vez por mês</span>
-</div>
-<h2 style="margin:0 0 clamp(40px,5vw,64px);font:300 clamp(36px,4.4vw,68px)/1.05 Fraunces,serif;letter-spacing:-.03em">Notas do canteiro</h2>
-<div class="ac-3">
-<article style="display:flex;flex-direction:column;gap:14px"><img class="ac-sharp" src="img/diario-flor.webp" alt="Alecrim florido com flores azul-claras" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px"><p style="margin:0;font-size:13px;color:#6b6359">Agosto · 4 min de leitura</p><h3 style="margin:0;font:400 26px/1.2 Fraunces,serif">Quando o alecrim floresce, a gente para de colher</h3></article>
-<article style="display:flex;flex-direction:column;gap:14px"><img class="ac-sharp" src="img/diario-ambar.webp" alt="Dois frascos âmbar empilhados sobre potes de vidro" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px"><p style="margin:0;font-size:13px;color:#6b6359">Setembro · 3 min de leitura</p><h3 style="margin:0;font:400 26px/1.2 Fraunces,serif">Por que o frasco é âmbar e não transparente</h3></article>
-<article style="display:flex;flex-direction:column;gap:14px"><img class="ac-sharp" src="img/diario-rotina.webp" alt="Frasco conta-gotas e sabonete em barra sobre linho, sob sol da manhã" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px"><p style="margin:0;font-size:13px;color:#6b6359">Outubro · 5 min de leitura</p><h3 style="margin:0;font:400 26px/1.2 Fraunces,serif">Pele reativa no inverno de Curitiba</h3></article>
-</div>
+<section id="montar" class="montar w" aria-labelledby="h-montar">
+  <div>
+    <h2 id="h-montar">Conte da sua pele. A Marta responde.</h2>
+    <p style="max-width:40ch">A Marta formula tudo o que sai do sítio. Ela lê cada mensagem e sugere a menor rotina que resolve. Se dois produtos bastam, ela vai dizer dois.</p>
+  </div>
+  <form id="f" novalidate>
+    <label>Rotina<select name="rotina" id="f-rotina"><option value="">Escolha</option><option value="Manhã">Manhã · R$ 242</option><option value="Noite">Noite · R$ 190</option><option value="Pele reativa">Pele reativa · R$ 172</option><option value="Ainda não sei">Ainda não sei</option></select></label>
+    <label>Sua pele é<select name="pele" id="f-pele"><option value="">Escolha</option><option>Normal</option><option>Seca</option><option>Oleosa</option><option>Mista</option><option>Sensível ou reativa</option></select></label>
+    <label>O que mais incomoda (opcional)<input type="text" name="incomoda" id="f-incomoda" placeholder="Ex.: vermelhidão no inverno" autocomplete="off"></label>
+    <div class="duo">
+      <label>Seu nome<input type="text" name="nome" id="f-nome" autocomplete="given-name"></label>
+      <label>Cidade (opcional)<input type="text" name="cidade" id="f-cidade" autocomplete="address-level2"></label>
+    </div>
+    <p class="erro" id="f-erro" role="alert" hidden></p>
+    <p class="ok" id="f-ok" role="status" hidden>Mensagem pronta, <span id="f-pn"></span>. Se o WhatsApp não abriu, <a id="f-wa" href="https://wa.me/5541998765432" target="_blank" rel="noopener">abra por aqui</a>.</p>
+    <button type="submit" class="btn cheio" style="width:100%">Enviar pelo WhatsApp</button>
+    <p class="meta" style="font-size:14px">Abre o WhatsApp com a mensagem escrita. A Marta responde em até um dia útil.</p>
+  </form>
 </section>
 
-<!-- 05 MONTAR ROTINA -->
-<section id="montar" class="ac-pad" style="padding:clamp(64px,8vw,128px) clamp(20px,6vw,96px);background:#ebe5d9">
-<div class="ac-2">
-<div style="display:flex;flex-direction:column;gap:24px">
-<p style="margin:0;font-size:14px;color:#6b6359">(05) Montar minha rotina</p>
-<h2 style="margin:0;max-width:13ch;font:300 clamp(36px,4.4vw,68px)/1.05 Fraunces,serif;letter-spacing:-.03em">Conte da sua pele. <em style="color:#5e6b4e">A Marta responde.</em></h2>
-<p style="margin:0;max-width:40ch;color:#3d3730">A Marta formula tudo o que sai do sítio. Ela lê cada mensagem e sugere a menor rotina que resolve. Se dois produtos bastam, ela vai dizer dois.</p>
-<img src="img/colheita.webp" alt="Mãos colhendo ramos de alecrim no canteiro" loading="lazy" class="ac-hidem" style="display:block;width:min(360px,100%);aspect-ratio:4/5;object-fit:cover;border-radius:4px">
-</div>
-<form id="f" novalidate style="display:flex;flex-direction:column;gap:18px;padding:clamp(24px,3vw,40px);background:#f4f0e8;border-radius:6px">
-<label class="ac-field">Rotina
-<select name="rotina" id="f-rotina"><option value="">Escolha</option><option value="Manhã">Manhã · R$ 242</option><option value="Noite">Noite · R$ 190</option><option value="Pele reativa">Pele reativa · R$ 172</option><option value="Ainda não sei">Ainda não sei</option></select></label>
-<label class="ac-field">Sua pele é
-<select name="pele" id="f-pele"><option value="">Escolha</option><option>Normal</option><option>Seca</option><option>Oleosa</option><option>Mista</option><option>Sensível ou reativa</option></select></label>
-<label class="ac-field">O que mais incomoda (opcional)
-<input type="text" name="incomoda" id="f-incomoda" placeholder="Ex.: vermelhidão no inverno" autocomplete="off"></label>
-<div class="ac-cols" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px">
-<label class="ac-field">Seu nome
-<input type="text" name="nome" id="f-nome" autocomplete="given-name"></label>
-<label class="ac-field">Cidade
-<input type="text" name="cidade" id="f-cidade" autocomplete="address-level2" placeholder="Para calcular o frete"></label>
-</div>
-<p id="f-erro" role="alert" hidden style="margin:0;font-size:15px;color:#8a3324"></p>
-<p id="f-ok" role="status" hidden style="margin:0;font-size:15px;color:#3f4a33">Mensagem pronta, <span id="f-pn"></span>. Se o WhatsApp não abriu, <a id="f-wa" href="https://wa.me/5541998765432" target="_blank" rel="noopener">toque aqui</a>.</p>
-<button type="submit" class="ac-btn ac-solid" style="cursor:pointer;width:100%">Enviar pelo WhatsApp</button>
-<p style="margin:0;font-size:13px;color:#6b6359">Abre o WhatsApp com a mensagem pronta. Resposta em até um dia útil.</p>
-</form>
-</div>
-</section>
-
-<!-- RODAPÉ LONGO -->
-<footer class="ac-foot" style="position:relative;isolation:isolate;overflow:hidden;min-height:clamp(760px,62vw,980px);background:#f4f0e8;display:flex;flex-direction:column">
-<div class="ac-pad ac-finfo" style="position:relative;z-index:2;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;padding:clamp(56px,7vw,96px) clamp(20px,6vw,96px) 0">
-<div style="display:flex;flex-direction:column;gap:14px">
-<p style="margin:0;font:400 40px/1 Fraunces,serif;letter-spacing:-.02em">Alecrim</p>
-<p style="margin:0;max-width:26ch;font:italic 300 22px/1.35 Fraunces,serif;color:#3d3730">Feito devagar, no tempo da planta.</p>
-</div>
-<div><p style="margin:0 0 14px;font-weight:600;font-size:15px">O sítio</p><p style="margin:0;font-size:15px;color:#6b6359">Estrada do Capivari, km 4<br>Colombo, PR<br>Visitas no 1º sábado do mês</p></div>
-<div><p style="margin:0 0 14px;font-weight:600;font-size:15px">Loja</p><p style="margin:0;display:flex;flex-direction:column;gap:6px;font-size:15px"><a href="#rotinas" style="color:#6b6359">Rotinas</a><a href="#ingredientes" style="color:#6b6359">Ingredientes</a><a href="#diario" style="color:#6b6359">Diário</a></p></div>
-<div><p style="margin:0 0 14px;font-weight:600;font-size:15px">Conversa</p><p style="margin:0;display:flex;flex-direction:column;gap:6px;font-size:15px"><a href="https://wa.me/5541998765432" target="_blank" rel="noopener" style="color:#6b6359;white-space:nowrap">WhatsApp (41) 99876-5432</a><a href="#montar" style="color:#6b6359">Montar minha rotina</a></p></div>
-</div>
-<img class="ac-scene" width="2560" height="1100" src="img/canteiro.webp" alt="" loading="lazy" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:68%;object-fit:cover;object-position:50% 100%;z-index:1">
-<div class="ac-pad" style="position:relative;z-index:2;margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:18px clamp(20px,6vw,96px);background:rgba(244,240,232,.9);font-size:13px;color:#3d3730">
-<span>© 2026 Alecrim · projeto conceitual da GabitsDesign, marca e dados fictícios</span>
-<span>Fotos: Polina Kovaleva (Pexels), Ahmet Koç, Babette Landmesser e Corina Rainer (Unsplash)</span>
-<a href="#topo" style="color:#3d3730">Voltar ao topo ↑</a>
-</div>
+<footer class="lf">
+  <div class="info w">
+    <div><h2>alecrim</h2><p class="frase">Feito devagar, no tempo da planta.</p></div>
+    <div><h3>O sítio</h3><p>Estrada do Capivari, km 4<br>Colombo, PR<br>Visitas no 1º sábado do mês</p></div>
+    <div><h3>Loja</h3><p><a href="#rotulo">O rótulo</a><br><a href="#rotinas">Rotinas</a><br><a href="#ingredientes">Ingredientes</a><br><a href="#diario">Diário</a></p></div>
+    <div><h3>Conversa</h3><p><a href="https://wa.me/5541998765432" target="_blank" rel="noopener" style="white-space:nowrap">WhatsApp (41) 99876-5432</a><br><a href="#montar">Montar minha rotina</a></p></div>
+  </div>
+  <img class="cena" src="img/canteiro.webp" alt="" loading="lazy" width="2560" height="1100">
+  <div class="legal w"><span>© 2026 Alecrim · projeto conceitual da GabitsDesign, marca e dados fictícios</span><span>Fotos: Polina Kovaleva (Pexels), Ahmet Koç, Babette Landmesser e Corina Rainer (Unsplash)</span><a href="#topo" style="color:#3d3a33">Voltar ao topo ↑</a></div>
 </footer>
-
 </div>
+
 <script>
 {
-const $=(q)=>document.querySelector(q);
-document.querySelectorAll('[data-acc]').forEach((b)=>b.addEventListener('click',()=>{
-  const k=b.dataset.acc,p=$('#pan-'+k),aberto=b.getAttribute('aria-expanded')==='true';
-  b.setAttribute('aria-expanded',String(!aberto));p.hidden=aberto;$('[data-sig="'+k+'"]').textContent=aberto?'+':'−';
-}));
-const f=$('#f'),erro=$('#f-erro'),ok=$('#f-ok');
-document.querySelectorAll('[data-rot]').forEach((a)=>a.addEventListener('click',()=>{f.rotina.value=a.dataset.rot;limpa();}));
-function limpa(){erro.hidden=true;ok.hidden=true;}
-f.addEventListener('input',limpa);
-function msg(){
-  const v=(k)=>f[k].value.trim();
-  return 'Olá, Alecrim! Quero montar minha rotina.\n\nRotina: '+(v('rotina')||'…')+'\nPele: '+(v('pele')||'…')+(v('incomoda')?'\nO que incomoda: '+v('incomoda'):'')+'\nNome: '+(v('nome')||'…')+(v('cidade')?'\nCidade: '+v('cidade'):'');
-}
-f.addEventListener('submit',(e)=>{
-  e.preventDefault();
-  const faltam=[];
-  if(!f.rotina.value)faltam.push('a rotina');
-  if(!f.pele.value)faltam.push('seu tipo de pele');
-  if(!f.nome.value.trim())faltam.push('seu nome');
-  if(faltam.length){erro.textContent='Falta preencher: '+faltam.join(', ')+'.';erro.hidden=false;ok.hidden=true;(faltam[0]==='a rotina'?f.rotina:faltam[0]==='seu nome'?f.nome:f.pele).focus();return;}
-  const link='https://wa.me/5541998765432?text='+encodeURIComponent(msg());
-  $('#f-wa').href=link;$('#f-pn').textContent=f.nome.value.trim().split(' ')[0];ok.hidden=false;erro.hidden=true;
-  const w=window.open(link,'_blank','noopener');
-});
+  const $ = (q) => document.querySelector(q);
+
+  // Acordeão de ingredientes
+  document.querySelectorAll('[data-acc]').forEach((b) => b.addEventListener('click', () => {
+    const aberto = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', String(!aberto));
+    $('#p-' + b.dataset.acc).hidden = aberto;
+    b.querySelector('i').textContent = aberto ? '+' : '−';
+  }));
+
+  // Rótulo: as barras enchem uma vez, quando o rótulo aparece
+  const rotulo = $('#rotulo-obj');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const obsRotulo = new IntersectionObserver((es) => {
+      if (es[0].isIntersecting) { rotulo.classList.add('visto'); obsRotulo.disconnect(); }
+    }, { threshold: 0.4 });
+    obsRotulo.observe(rotulo);
+  } else { rotulo.classList.remove('anima'); }
+
+  // Formulário que monta a mensagem do WhatsApp
+  const f = $('#f'), erro = $('#f-erro'), ok = $('#f-ok');
+  const limpa = () => { erro.hidden = true; ok.hidden = true; };
+  document.querySelectorAll('[data-rot]').forEach((a) => a.addEventListener('click', () => { f.rotina.value = a.dataset.rot; limpa(); }));
+  f.addEventListener('input', limpa);
+  const msg = () => {
+    const v = (k) => f[k].value.trim();
+    return 'Olá, Alecrim! Quero montar minha rotina.\n\nRotina: ' + (v('rotina') || '…') + '\nPele: ' + (v('pele') || '…') +
+      (v('incomoda') ? '\nO que incomoda: ' + v('incomoda') : '') + '\nNome: ' + (v('nome') || '…') + (v('cidade') ? '\nCidade: ' + v('cidade') : '');
+  };
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const faltam = [];
+    if (!f.rotina.value) faltam.push(['a rotina', f.rotina]);
+    if (!f.pele.value) faltam.push(['seu tipo de pele', f.pele]);
+    if (!f.nome.value.trim()) faltam.push(['seu nome', f.nome]);
+    if (faltam.length) {
+      erro.textContent = 'Falta preencher: ' + faltam.map((x) => x[0]).join(', ') + '.';
+      erro.hidden = false; ok.hidden = true; faltam[0][1].focus(); return;
+    }
+    const link = 'https://wa.me/5541998765432?text=' + encodeURIComponent(msg());
+    $('#f-wa').href = link;
+    $('#f-pn').textContent = f.nome.value.trim().split(' ')[0];
+    ok.hidden = false; erro.hidden = true;
+    try { window.open(link, '_blank', 'noopener'); } catch (err) {}
+  });
 }
 </script>
 </body>

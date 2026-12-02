@@ -1,5 +1,22 @@
 # LOG
 
+## 2026-12-02 10:50 (America/Sao_Paulo) — Alecrim sem cara de IA (anti-slop-site + impeccable)
+
+**Pedido:** "Usa as skills q uso sempre e tira cara de slop disso".
+**Diagnóstico** (`references/vicios.md` + `impeccable detect`): Fraunces com palavra em itálico colorida em todo título, fundo creme, rótulo em caixa alta acima do hero, numeração (01)…(05), faixa rolante, linha de números (5 / 300 / 6 meses), três cards iguais nas rotinas e no diário, avatar com inicial no depoimento, desfoque animado em todas as fotos, mesmo espaçamento em toda seção, botões em pílula, texto cinza sem contraste no bloco bege.
+**Conceito novo:** "rótulo de farmácia de manipulação, não revista de beleza". Referência fora da web: o rótulo do próprio frasco.
+**O que mudou**
+- Fontes: Familjen Grotesk nos títulos, Source Serif 4 no texto, Courier Prime só dentro do rótulo. Sem itálico decorativo.
+- Cores do linho e do vidro das fotos: papel #ecebe5, tinta #1e1f1b, verde-alecrim #3d5238 só no que se clica, âmbar #7a4216 só no rótulo. Gravura do rodapé reexportada no fundo novo.
+- Cantos retos e bordas de 1,5 px; nada de pílula (só as cápsulas de foto no título).
+- Hero: título enorme à esquerda, texto e botões à direita, foto sangrando de borda a borda com etiqueta datilografada do lote.
+- Momento da página: o rótulo do bálsamo com a porcentagem de cada ingrediente (46/30/14/8/2), lote 127/300 e validade; as barras enchem uma vez quando aparece (única animação; desliga com "reduzir movimento").
+- Rotinas viraram lista de preços em linhas (foto | passos numerados | total e botão); diário com um artigo grande e dois em lista; depoimento sem avatar.
+- Removidos: faixa rolante, linha de números, eyebrows, numeração, desfoques, entrada palavra a palavra.
+**Verificação:** Playwright em 360, 390, 768, 1024 e 1440 px sem rolagem lateral e sem erros de script.
+**Publicação:** https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP (versão 1796218244-1c7d). O canvas do Claude Design ainda tem a versão anterior.
+**Arquivos:** `web-design/estilos/demos/alecrim/index.html`, `LOG.md`.
+
 ## 2026-12-02 10:30 (America/Sao_Paulo) — Alecrim publicada como página (artefato)
 
 **Pedido:** "Manda em artefato".
