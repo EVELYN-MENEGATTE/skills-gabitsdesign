@@ -66,7 +66,7 @@ em{font-style:italic;color:var(--salvia)}
 .hero h1 span{display:inline-block;animation:sobe 1s var(--ease) both}
 .hero h1 span:nth-child(2){animation-delay:.08s}.hero h1 span:nth-child(3){animation-delay:.16s}
 @keyframes sobe{from{opacity:0;transform:translateY(36%)}to{opacity:1;transform:none}}
-.hero .resto{position:relative;max-width:720px;padding-bottom:4px}.hero .lead{max-width:34ch;font-size:clamp(17px,1.35vw,20px);color:var(--texto)}
+.hero .resto{position:relative;max-width:720px;padding-bottom:4px}.kicker{font-size:14px;font-weight:500;letter-spacing:.02em;color:var(--salvia-esc);margin-bottom:-8px}.card .para{font-size:15px;color:var(--texto);margin-top:-6px}.hero .lead{max-width:34ch;font-size:clamp(17px,1.35vw,20px);color:var(--texto)}
 .acoes{display:flex;flex-wrap:wrap;gap:12px}
 .info{display:flex;flex-wrap:wrap;gap:8px 22px;padding-block:18px 26px;border-top:1px solid var(--linha);font-size:14px;color:var(--texto);max-width:640px}
 .info span{display:inline-flex;align-items:center;gap:8px}
@@ -215,6 +215,7 @@ em{font-style:italic;color:var(--salvia)}
   .hero-txt{padding:0 var(--lado);gap:0;max-width:none}
   .hero h1{font-size:clamp(50px,14.5vw,64px);line-height:.95}
   .hero h1 em{color:#c9d1b8}
+  .kicker{color:#eef1e8;margin-bottom:12px;text-shadow:0 1px 12px rgba(0,0,0,.45)}
   .hero .resto{padding:18px var(--lado) 0;display:flex;flex-direction:column}
   .hero .lead{color:rgba(244,240,232,.9);font-size:16px;max-width:32ch}
   .hero .acoes{margin-top:22px!important;flex-direction:column;gap:10px}
@@ -266,26 +267,27 @@ em{font-style:italic;color:var(--salvia)}
   <div class="w">
     <a class="marca" href="#inicio" aria-label="Alecrim, cosmética botânica, início"><svg aria-hidden="true"><use href="#ramo"/></svg><span><b>Alecrim</b><small>cosmética botânica</small></span></a>
     <nav aria-label="Principal"><a href="#rotinas">Rotinas</a><a href="#ingredientes">Ingredientes</a><a href="#diario">Diário</a><a href="#antes">Envio e dúvidas</a></nav>
-    <a class="btn cheio" href="#montar" style="min-height:44px;padding:0 20px">Montar minha rotina</a>
+    <a class="btn cheio" href="#montar" style="min-height:44px;padding:0 20px">Fazer pedido</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" id="menu-abrir">Menu <i aria-hidden="true"></i></button>
   </div>
 </header>
 
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
   <div class="lin"><span class="marca"><svg aria-hidden="true"><use href="#ramo"/></svg><span><b>Alecrim</b><small>cosmética botânica</small></span></span><button class="menu-fechar" type="button" id="menu-fechar">Fechar</button></div>
-  <nav aria-label="Menu"><a href="#rotinas">Rotinas</a><a href="#ingredientes">Ingredientes</a><a href="#diario">Diário</a><a href="#antes">Envio e dúvidas</a><a href="#montar">Montar minha rotina</a></nav>
+  <nav aria-label="Menu"><a href="#rotinas">Rotinas</a><a href="#ingredientes">Ingredientes</a><a href="#diario">Diário</a><a href="#antes">Envio e dúvidas</a><a href="#montar">Fazer pedido</a></nav>
   <div class="rodape-menu"><p>Estrada do Capivari, km 4 · Colombo, PR</p><a class="btn cheio" href="https://wa.me/5541998765432?text=Ol%C3%A1%2C%20Alecrim!%20Tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Conversar no WhatsApp</a></div>
 </div>
 
 <main id="inicio">
 <section class="hero" aria-labelledby="h1">
   <div class="hero-txt w">
+    <p class="kicker">Cosméticos naturais para pele sensível</p>
     <h1 id="h1"><span>Pele,</span><br><span><em>calmamente</em></span><br><span>cuidada.</span></h1>
   </div>
   <div class="hero-foto"><img src="img/hero.webp" alt="Frascos âmbar e potes de vidro com tampa de bambu sobre linho, na luz da manhã" width="2000" height="1250" fetchpriority="high"></div>
   <div class="resto w">
-    <p class="lead">Cinco ingredientes, no máximo. Nenhum que você não saiba pronunciar. Feito em lotes de 300 frascos no nosso sítio em Colombo, PR.</p>
-    <div class="acoes" style="margin-top:26px"><a class="btn cheio" href="#montar">Montar minha rotina</a><a class="btn" href="#quiz">Qual rotina é a minha?</a></div>
+    <p class="lead">Limpeza, sérum e hidratante com até cinco ingredientes, feitos com plantas do nosso sítio em Colombo, PR. Peça pelo WhatsApp e receba em todo o Brasil.</p>
+    <div class="acoes" style="margin-top:26px"><a class="btn cheio" href="#rotinas">Ver rotinas e preços</a><a class="btn" href="#quiz">Qual rotina é a minha?</a></div>
     <div class="info" style="margin-top:32px">
       <span><svg aria-hidden="true"><use href="#caixa"/></svg><span id="envio">Pedidos até 14h saem no mesmo dia</span></span>
       <span><svg aria-hidden="true"><use href="#folha"/></svg>Frete grátis acima de R$ 250</span>
@@ -315,8 +317,8 @@ em{font-style:italic;color:var(--salvia)}
 <section class="rotinas w" id="rotinas" aria-labelledby="h-rotinas">
   <div class="cab">
     <div>
-      <div class="rot" style="margin-bottom:20px"><span>Três rotinas</span><span>Dois ou três passos, nunca dez</span></div>
-      <h2 class="titulo" id="h-rotinas">Escolha a rotina. <span style="color:#7a7268">A gente não empurra o resto.</span></h2>
+      <div class="rot" style="margin-bottom:20px"><span>Rotinas</span><span>Dois ou três produtos, nunca dez</span></div>
+      <h2 class="titulo" id="h-rotinas">Três rotinas prontas. <span style="color:#7a7268">Escolha uma e pronto.</span></h2>
     </div>
     <div class="quiz" id="quiz" aria-live="polite">
       <div class="quiz-topo"><span>Não sabe qual escolher?</span><span id="q-passo">1 de 3</span></div>
@@ -337,20 +339,23 @@ em{font-style:italic;color:var(--salvia)}
     <article class="card" data-rotina="Manhã">
       <img src="img/rotina-manha.webp" alt="Frasco conta-gotas e potes com tampa de bambu sob luz de janela" loading="lazy" width="900" height="1125">
       <div class="nome"><h3>Manhã</h3><span style="font-size:14px;color:var(--apoio)">3 passos</span></div>
-      <ul><li><span>Gel de limpeza de alecrim</span><span>R$ 64</span></li><li><span>Sérum de calêndula</span><span>R$ 96</span></li><li><span>Hidratante leve de aloe</span><span>R$ 82</span></li></ul>
-      <div class="fim"><p class="preco">R$ 242 <small>a rotina</small></p><a class="btn" href="#montar" data-escolher="Manhã">Quero esta</a></div>
+      <p class="para">Para começar o dia: limpa, trata e hidrata sem deixar a pele brilhando.</p>
+      <ul><li><span>Gel de limpeza de alecrim · 150 ml</span><span>R$ 64</span></li><li><span>Sérum de calêndula · 30 ml</span><span>R$ 96</span></li><li><span>Hidratante leve de aloe · 50 ml</span><span>R$ 82</span></li></ul>
+      <div class="fim"><p class="preco">R$ 242 <small>a rotina</small></p><a class="btn" href="#montar" data-escolher="Manhã">Pedir esta rotina</a></div>
     </article>
     <article class="card" data-rotina="Noite">
       <img src="img/rotina-noite.webp" alt="Frascos âmbar com sombra de folhas na parede" loading="lazy" width="900" height="1125">
       <div class="nome"><h3>Noite</h3><span style="font-size:14px;color:var(--apoio)">2 passos</span></div>
-      <ul><li><span>Óleo de limpeza de girassol</span><span>R$ 72</span></li><li><span>Bálsamo de karité e alecrim</span><span>R$ 118</span></li></ul>
-      <div class="fim"><p class="preco">R$ 190 <small>a rotina</small></p><a class="btn" href="#montar" data-escolher="Noite">Quero esta</a></div>
+      <p class="para">Tira protetor e maquiagem sem esfregar e deixa a pele macia até de manhã.</p>
+      <ul><li><span>Óleo de limpeza de girassol · 100 ml</span><span>R$ 72</span></li><li><span>Bálsamo de karité e alecrim · 50 g</span><span>R$ 118</span></li></ul>
+      <div class="fim"><p class="preco">R$ 190 <small>a rotina</small></p><a class="btn" href="#montar" data-escolher="Noite">Pedir esta rotina</a></div>
     </article>
     <article class="card" data-rotina="Pele reativa">
       <img src="img/rotina-reativa.webp" alt="Um frasco âmbar e dois potes sobre linho claro" loading="lazy" width="900" height="1125">
       <div class="nome"><h3>Pele reativa</h3><span style="font-size:14px;color:var(--apoio)">2 passos</span></div>
-      <ul><li><span>Leite de limpeza de camomila</span><span>R$ 68</span></li><li><span>Creme de aveia e camomila</span><span>R$ 104</span></li></ul>
-      <div class="fim"><p class="preco">R$ 172 <small>a rotina</small></p><a class="btn" href="#montar" data-escolher="Pele reativa">Quero esta</a></div>
+      <p class="para">Para pele que arde ou fica vermelha com quase tudo. Sem óleo essencial.</p>
+      <ul><li><span>Leite de limpeza de camomila · 150 ml</span><span>R$ 68</span></li><li><span>Creme de aveia e camomila · 50 ml</span><span>R$ 104</span></li></ul>
+      <div class="fim"><p class="preco">R$ 172 <small>a rotina</small></p><a class="btn" href="#montar" data-escolher="Pele reativa">Pedir esta rotina</a></div>
     </article>
   </div>
 </section>
@@ -390,7 +395,7 @@ em{font-style:italic;color:var(--salvia)}
 
 <section class="antes w" id="antes" aria-labelledby="h-antes">
   <div class="rot" style="margin-bottom:20px"><span>Antes de pedir</span><span>Envio, pagamento e retirada</span></div>
-  <h2 class="titulo" id="h-antes">Do sítio até a <em>sua pia.</em></h2>
+  <h2 class="titulo" id="h-antes">Do sítio até a <em>sua casa.</em></h2>
   <div class="fichas">
     <div><h3>Envio</h3><p>Pelos Correios para todo o Brasil. De 2 a 8 dias úteis, conforme a cidade.</p><span class="hoje" id="envio-ficha">Pedidos até 14h saem hoje</span></div>
     <div><h3>Frete</h3><p>Grátis acima de R$ 250. Abaixo disso, a Marta passa o valor na conversa.</p></div>
@@ -411,9 +416,9 @@ em{font-style:italic;color:var(--salvia)}
 
 <section class="montar w" id="montar" aria-labelledby="h-montar">
   <div class="lado">
-    <div class="rot"><span>Montar minha rotina</span></div>
-    <h2 class="titulo" id="h-montar">Conte da sua pele. <em>A Marta responde.</em></h2>
-    <p style="max-width:40ch;color:var(--texto)">A Marta formula tudo o que sai do sítio. Ela lê cada mensagem e sugere a menor rotina que resolve. Se dois produtos bastam, ela vai dizer dois.</p>
+    <div class="rot"><span>Fazer pedido</span></div>
+    <h2 class="titulo" id="h-montar">Peça pelo WhatsApp. <em>A Marta confirma.</em></h2>
+    <p style="max-width:40ch;color:var(--texto)">Preencha ao lado e o WhatsApp abre com o pedido escrito. A Marta, que formula tudo o que sai do sítio, confirma se a rotina combina com a sua pele e manda o frete e o link de pagamento. Se dois produtos bastarem, ela vai dizer dois.</p>
     <img src="img/colheita.webp" alt="Mãos colhendo ramos de alecrim no canteiro" loading="lazy" width="1000" height="1250">
   </div>
   <form class="form" id="f" novalidate>
@@ -427,7 +432,7 @@ em{font-style:italic;color:var(--salvia)}
     </div>
     <p class="erro" id="f-erro" role="alert" hidden></p>
     <p class="ok" id="f-ok" role="status" hidden>Mensagem pronta, <span id="f-pn"></span>. Se o WhatsApp não abriu sozinho, <a id="f-wa" href="https://wa.me/5541998765432" target="_blank" rel="noopener">abra por aqui</a>.</p>
-    <button type="submit" class="btn cheio" style="width:100%"><svg aria-hidden="true"><use href="#zap"/></svg>Enviar pelo WhatsApp</button>
+    <button type="submit" class="btn cheio" style="width:100%"><svg aria-hidden="true"><use href="#zap"/></svg>Enviar pedido pelo WhatsApp</button>
     <p class="nota">Abre o WhatsApp com a mensagem escrita. Nada é cobrado aqui: o pagamento é combinado na conversa. Resposta em até um dia útil.</p>
   </form>
 </section>
@@ -438,7 +443,7 @@ em{font-style:italic;color:var(--salvia)}
     <div><a class="marca" href="#inicio" aria-label="Alecrim, voltar ao início"><svg aria-hidden="true"><use href="#ramo"/></svg><span><b>Alecrim</b><small>cosmética botânica</small></span></a><p class="frase">Feito devagar, no tempo da planta.</p></div>
     <div><h3>O sítio</h3><p>Estrada do Capivari, km 4<br>Colombo, PR<br>Visitas no 1º sábado do mês</p></div>
     <div><h3>Loja</h3><p><a href="#rotinas">Rotinas</a><br><a href="#ingredientes">Ingredientes</a><br><a href="#diario">Diário</a><br><a href="#antes">Envio e dúvidas</a></p></div>
-    <div><h3>Conversa</h3><p><a href="https://wa.me/5541998765432" target="_blank" rel="noopener" style="white-space:nowrap">WhatsApp (41) 99876-5432</a><br><a href="#montar">Montar minha rotina</a></p></div>
+    <div><h3>Conversa</h3><p><a href="https://wa.me/5541998765432" target="_blank" rel="noopener" style="white-space:nowrap">WhatsApp (41) 99876-5432</a><br><a href="#montar">Fazer pedido</a></p></div>
   </div>
   <img class="cena" src="img/canteiro.webp" alt="" loading="lazy" width="2560" height="1100">
   <div class="legal w"><span>© 2026 Alecrim · projeto fictício para portfólio, marca e dados inventados</span><span>Fotos: Polina Kovaleva (Pexels), Ahmet Koç, Babette Landmesser e Corina Rainer (Unsplash). Gravura do rodapé: GabitsDesign.</span><a href="#inicio" style="color:var(--texto)">Voltar ao topo ↑</a><a class="credito-autor" href="https://wa.me/5521982057908?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Alecrim%20que%20voc%C3%AA%20fez%20e%20gostei%20muito.%20Quero%20conversar%20sobre%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" aria-label="Site feito por GabitsDesign. Falar no WhatsApp"><svg viewBox="0 0 42921 42921" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M31912.38 34192.89c-3196.26,1653.16 -7740.36,1739.02 -11294.6,727.78 -3177.17,-903.87 -6055.36,-3182.7 -7526.36,-5321.79 -1714.74,-2493.5 530.78,-7811.24 1620.38,-9864.54 1363.22,-2569.1 3456.11,-5455.26 5465.24,-7219.23 325.01,362.03 589.45,1618.97 664.38,2225.08 323.73,2619.01 -610.63,4680.94 -2012.63,6659.58 -994.18,1403.15 -1919.09,1887.05 -2857.69,3035.34 -2400.16,2936.33 -778.09,6616.35 3039.32,6468.92 2605.66,-100.62 5895.46,-1791.82 9701.33,763.86 843.98,566.72 2782.43,1713.86 3200.64,2525zm-30793.77 -9560.78c-583.38,241.85 -1064.52,497.32 -1116.11,1137.16 -98.13,1215.25 2755.45,1043 4457.37,2387.34 1747.18,1380.08 2549.28,3495.03 3545.21,5606.67 1535.68,3255.94 3078.63,5750.86 5918.93,7754.66 617.78,435.82 2195.94,1532.84 3275.91,1390.54 589.38,-77.63 1089.27,-561.06 966.79,-1258.62 -96.24,-547.84 -712.53,-787.4 -1284.65,-1064.65 -3022.72,-1465 -4932.03,-4116.58 -6415.98,-7254.43 -1063.98,-2249.76 -1855.09,-4147.27 -3285.35,-5866.93 -718.54,-863.94 -4124.67,-3634.97 -6062.11,-2831.73zm9438.64 139.2c-1305.29,-4419.4 -1151.39,-7870.12 143.86,-12416.72 694.86,-2439.01 1969.06,-5249.29 3487.88,-7227.05 286.7,-373.36 531.18,-621.62 816.4,-974.42 245.49,-303.7 517.35,-654.67 817.34,-920.87 106.76,153.23 505.62,1706.58 623.58,2047.7 730.74,2111.91 2508.34,4621.73 2641.81,5216.51 -1149.77,1194.62 -2508.67,2555.28 -3643.27,4021.96 -541.09,699.45 -1067.35,1453.06 -1595.03,2298.39 -1296.66,2077.38 -2684.03,5654.28 -3292.56,7954.49zm11399.74 -14004.12c281.78,-148.58 2655.57,-2005.89 3868.53,-2753.43 1082.66,-667.21 3204.75,-1702.93 4529.06,-1989.5 -155.66,1292.34 -664.31,2669.8 -614.61,4161.09l269.84 4804.3c271.93,4510.25 -2633.92,7566.83 -5838.8,9150.99 -1200.01,593.09 -3546.76,1285.19 -3866.71,1850.23 -219.86,388.13 -197.61,987.3 193.36,1325.79 694.93,601.73 2191.02,-171.1 2989.95,-382.67 1002.67,-265.59 2113.8,-427.45 3273.88,-430.15 3727.3,-8.77 6475.6,1816.58 8081.01,4044.49 1811.58,2514.07 2003.26,4775.09 4758.44,7224.15 -439.66,352.86 -3057.66,999.91 -3908.99,1142.96 -3739.51,628.43 -5830.17,701.07 -9591.33,-89.02 -869.07,-182.57 -3278.6,-978.93 -3878.71,-1344.54 1260.71,-86.06 2404.21,100.89 3736.2,-84.91 1072.75,-149.59 2018.16,-369.92 3039.99,-674.43 1637.99,-488.08 4370.91,-1542.76 5034.88,-2637.09 -567.13,-1083.88 -2240.66,-2849.46 -2916.43,-3423.74 -6806.27,-5784.24 -12965.03,134.82 -13951.38,-2886.42 -677.53,-2075.42 2825.93,-3253.58 4728.42,-7232.71 707.88,-1480.57 1128.12,-2947.05 1147.88,-4820.55 28.06,-2660.89 -773.3,-3454.43 -1084.48,-4954.83zm10008.94 -689.6c113.78,-4094.53 2273.64,-6267.4 489.97,-6653.18 -1409.15,-304.77 -5502.87,1516.12 -6539.2,2053.17 -1325.46,686.84 -2707.16,1609.12 -3912.84,2530.46 -380.51,290.81 -757.05,665.8 -1171.75,904.95 -424.15,-790.3 -1104.04,-1681.35 -1574.52,-2526.21 -1519.62,-2729.15 -1244.59,-5715.99 -1985.52,-6205.02 -1053.32,-695.2 -2162.89,798.52 -2621.3,1220.31 -5998.17,5518.79 -8824.1,16671.02 -6104.6,24500.8 1209.99,3483.7 2298.79,4866.08 4659.7,7649.18 600.31,707.68 1230.63,1340.29 2008.38,1999.62 2326.31,1972.1 4867.96,3502.78 7782.91,4564.94 530.1,193.16 2847.58,850.52 3207.72,926.4 4902.49,1032.89 9921.13,352.73 14239.97,-1191.04 1092.64,-390.56 2437.59,-786.45 2474.55,-1667.8 31.29,-744.37 -396.02,-908.86 -866.57,-1252.48 -433.59,-316.58 -710.11,-531.25 -1096.15,-905.49 -1670.9,-1619.98 -2032.26,-2683.49 -3226.81,-4973.71 -1341.64,-2572.34 -3738.43,-4901.48 -6446.87,-5887.3 -2554.06,-929.57 -3640.91,-508.12 -3087.74,-1012.99 4342.45,-3963.22 3631.87,-9082.67 3770.67,-14074.6z"/></svg><span>Site feito por <b>GabitsDesign</b></span></a></div>

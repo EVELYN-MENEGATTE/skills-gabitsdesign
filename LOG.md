@@ -1,5 +1,20 @@
 # LOG
 
+## 2026-12-02 11:25 (America/Sao_Paulo) — Alecrim: revisão de copy (teste dos 5 segundos)
+
+**Pedido:** "Faz uma revisão da copy como profissional e se pergunta se o cliente entende sobre o que é a empresa em 5 segundos".
+**Diagnóstico:** em 5 s não dava para saber que é uma marca de cosméticos que vende online. "Pele, calmamente cuidada" serve para clínica de estética; o texto falava de ingredientes e frascos, mas não de produto, público nem de como comprar; no celular a foto (mãos colhendo alecrim) não mostra produto; "Montar minha rotina" não diz o que acontece.
+**Mudanças:**
+- Linha acima do título: "Cosméticos naturais para pele sensível" (categoria + público).
+- Texto do topo: "Limpeza, sérum e hidratante com até cinco ingredientes, feitos com plantas do nosso sítio em Colombo, PR. Peça pelo WhatsApp e receba em todo o Brasil." (o quê, origem, como comprar, onde entrega).
+- Botões do topo: "Ver rotinas e preços" + "Qual rotina é a minha?"; botão do cabeçalho e do menu: "Fazer pedido".
+- Rotinas: título "Três rotinas prontas. Escolha uma e pronto."; uma frase de para quem é cada rotina; tamanho de cada produto (ml/g); botão "Pedir esta rotina".
+- "Antes de pedir": "Do sítio até a sua casa" (antes "sua pia").
+- Pedido: título "Peça pelo WhatsApp. A Marta confirma." e texto que explica o passo a passo (mensagem escrita, Marta confirma a rotina, manda frete e link de pagamento); botão "Enviar pedido pelo WhatsApp".
+- Mantidos: título "Pele, calmamente cuidada." (briefing), promessa dos cinco ingredientes, depoimento, diário.
+**Verificação:** 360, 390 e 1440 px, topo cabe na primeira tela do celular.
+**Publicado:** https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 11:15 (America/Sao_Paulo) — Alecrim: hero do celular e rodapé de volta ao primeiro jeito
 
 **Pedidos:** "Ainda não arrumou a hero mobile, tira print e vê" e "Eu gostei do primeiro footer, por que tirou".
