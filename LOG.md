@@ -1,5 +1,15 @@
 # LOG
 
+## 2026-12-02 12:30 (America/Sao_Paulo) — Alecrim: entrega simples, créditos no ícone, pular animação e contato
+
+**Pedidos:** simplificar "Como chega até você"; tirar do rodapé os textos de créditos e pôr um ícone de informação discreto que explica tudo; opção de pular a animação do sérum; faltou informação de contato.
+- **Como chega até você:** os 4 blocos com título e parágrafo viraram 4 cartões de uma linha com ícone: "Correios para todo o Brasil / Chega em 2 a 8 dias úteis. Pedidos até 14h saem hoje.", "Frete grátis acima de R$ 250", "Pix ou cartão / até 3x sem juros", "Ou busque no sítio / 1º sábado do mês, 9h às 13h".
+- **Rodapé:** sumiram as linhas de créditos. Ao lado do "© 2026 Alecrim" fica um ícone (i) que abre um balão "Sobre este site": projeto fictício, o que foi inventado, autores das fotos e das gravuras. Fecha no ×, no Esc ou clicando fora; o foco volta para o ícone. O selo "Site feito por GabitsDesign" continua.
+- **Pular animação:** botão "Pular animação ↓" no canto de baixo da cena do frasco (com "Role para encher o frasco ↓" do outro lado); leva direto para as rotinas. No celular o frasco subiu um pouco para os dois não encostarem nele.
+- **Contato:** novo bloco "Prefere falar direto?" no fim da seção de pedido, com WhatsApp (41) 99876-5432, e-mail contato@alecrim.example, Instagram @alecrim.sitio e horário de atendimento (seg a sex 8h–17h, sáb 8h–12h). Coluna "Contato" no rodapé com os mesmos dados e link "Contato" no menu do topo e no menu do celular. (Contatos fictícios, como nos outros sites do portfólio.)
+- Verificação: 360, 390 e 1440 px sem rolagem lateral e sem erros; balão de créditos e botão de pular testados.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 12:15 (America/Sao_Paulo) — Alecrim: avaliações realistas e fotos mais rápidas
 
 **Pedidos:** "Coloca mais avaliações realistas, troca a que tem" e "depois vê por que as fotos demoram a carregar".
