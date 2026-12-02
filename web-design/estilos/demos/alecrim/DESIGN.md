@@ -1,0 +1,140 @@
+---
+name: Alecrim
+description: Cosmética botânica em pequenos lotes — editorial claro com gravuras em traço único
+colors:
+  papel: "#f4f0e8"
+  papel-2: "#ebe5d9"
+  folha: "#fbf9f4"
+  tinta: "#1f1b16"
+  texto: "#3d3730"
+  apoio: "#6b6359"
+  salvia: "#5e6b4e"
+  salvia-escura: "#4f5a41"
+  mata: "#1d2a24"
+  ambar: "#b9772a"
+  ouro-claro: "#d9b77a"
+typography:
+  display:
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "clamp(52px, 7vw, 108px)"
+    fontWeight: 300
+    lineHeight: 0.96
+    letterSpacing: "-0.04em"
+  titulo:
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "clamp(36px, 4.4vw, 68px)"
+    fontWeight: 300
+    lineHeight: 1.05
+    letterSpacing: "-0.03em"
+  card-titulo:
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "34px"
+    fontWeight: 400
+    lineHeight: 1
+  corpo:
+    fontFamily: "Hanken Grotesk, system-ui, sans-serif"
+    fontSize: "17px"
+    fontWeight: 400
+    lineHeight: 1.6
+  apoio:
+    fontFamily: "Hanken Grotesk, system-ui, sans-serif"
+    fontSize: "14px"
+    fontWeight: 400
+    lineHeight: 1.5
+rounded:
+  pill: "999px"
+  card: "20px"
+  bloco: "16px"
+  campo: "10px"
+  foto: "12px"
+spacing:
+  lado: "max(5vw, 20px)"
+  secao: "clamp(64px, 8vw, 128px)"
+components:
+  button-primary:
+    backgroundColor: "{colors.salvia}"
+    textColor: "#ffffff"
+    rounded: "{rounded.pill}"
+    padding: "0 24px"
+    height: "50px"
+  button-primary-hover:
+    backgroundColor: "{colors.salvia-escura}"
+  button-outline:
+    textColor: "{colors.tinta}"
+    rounded: "{rounded.pill}"
+    padding: "0 24px"
+    height: "50px"
+  card-rotina:
+    backgroundColor: "{colors.folha}"
+    rounded: "{rounded.card}"
+    padding: "10px"
+  field:
+    backgroundColor: "#ffffff"
+    textColor: "{colors.tinta}"
+    rounded: "{rounded.campo}"
+    height: "50px"
+---
+
+# Design System: Alecrim
+
+## Overview
+Uma revista impressa sobre uma marca pequena do Paraná: papel creme, serifada leve com itálico em uma ou duas palavras, muito ar, fotos de produto na mesma luz de janela sobre linho, e um mundo de gravuras em traço único verde-sálvia (plantas, frasco, canteiro com araucárias). O momento de assinatura é a cena "O sérum por dentro": o frasco âmbar fixo enche enquanto as cinco plantas entram nele com a rolagem.
+
+## Colors
+### Primary
+- **Sálvia `#5e6b4e`** — botões cheios, ícones, gravuras, itálicos de destaque. Hover `#4f5a41`.
+### Neutral
+- **Papel `#f4f0e8`** fundo principal; **Papel 2 `#ebe5d9`** seções alternadas; **Folha `#fbf9f4`** cartões e formulário.
+- **Tinta `#1f1b16`** títulos; **Texto `#3d3730`** corpo; **Apoio `#6b6359`** legendas (5,2:1 no papel).
+- **Mata `#1d2a24`** só na cena do frasco e no menu do celular.
+### Tertiary
+- **Âmbar `#b9772a` / ouro `#d9b77a`** só no líquido do frasco, nas estrelas e nas origens dentro da cena escura.
+### Named Rules
+- **Um acento só:** sálvia é a única cor de ação. Âmbar nunca vira botão.
+- `#7a7268` só no título em dois tons (texto grande).
+
+## Typography
+Fraunces (300/400, itálico) para títulos, nomes e citações; Hanken Grotesk (400/500/600) para texto, rótulos e botões.
+### Hierarchy
+- Display (hero) clamp 52–108 px, 300, lh .96, -0.04em.
+- Título de seção clamp 36–68 px, 300, lh 1.05.
+- Título de card/ingrediente 26–34 px, 400.
+- Corpo 17 px / 1.6; apoio 13–15 px.
+### Named Rules
+- Itálico colorido em no máximo uma parte do título.
+- Nada de rótulo em caixa alta acima de título.
+
+## Layout
+- Margem lateral `max(5vw, 20px)`; seções com `clamp(64px, 8vw, 128px)` de respiro.
+- Grades assimétricas (7/5, 5/6, 4/7). No celular, rotinas e avaliações viram carrossel com encaixe (86% da largura).
+- Cabeçalho fixo que some a 85% do rodapé.
+
+## Elevation & Depth
+Plano. Sombras só em hover de card (`0 22px 40px -28px`), no cartão do lote e no frasco (drop-shadow).
+
+## Shapes
+Pílula para botões e etiquetas; 20 px nos cards de rotina; 16 px nos blocos de entrega; 10 px nos campos; 12 px nas fotos; cápsulas de foto dentro do título.
+
+## Components
+### Buttons
+Cheio sálvia com texto branco; contorno 1 px tinta 35%. Altura 50 px (44 px no cabeçalho). Ícone do WhatsApp à esquerda quando abre conversa.
+### Chips
+"De manhã / À noite / Pele sensível" com ícone sobre a foto; selo "Indicada para você" sálvia.
+### Cards / Containers
+Card de rotina: foto 4:3, nome, frase de uso, passos numerados (verbo, produto, tamanho, preço), total e botão no pé.
+### Inputs / Fields
+50 px, borda 1 px, raio 10 px, fundo branco; borda vermelha `#8a3324` quando falta.
+### Navigation
+Desktop: links + "Fazer pedido". Celular: botão "Menu" abre tela cheia verde-mata com Esc e foco preso. WhatsApp flutuante no celular, escondido no topo, na cena do frasco, no formulário e no rodapé.
+### O sérum por dentro (assinatura)
+Seção de 520svh com palco fixo: texto do passo à esquerda, frasco SVG e cinco gravuras à direita; a planta da vez fica clara, voa para a boca do frasco, o líquido sobe 1/5, o nome aparece no rótulo. "Pular animação ↓". Movimento reduzido/sem JS: lista estática.
+
+## Do's and Don'ts
+### Do:
+- Usar gravuras próprias no lugar de ícones decorativos.
+- Mostrar origem e quantidade em vez de adjetivos.
+- Frases curtas e diretas.
+### Don't:
+- Não usar gatilhos de urgência ou escassez no topo.
+- Não usar mais de um acento de ação.
+- Não animar a mesma entrada em todas as seções.

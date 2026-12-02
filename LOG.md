@@ -1,5 +1,25 @@
 # LOG
 
+## 2026-12-02 11:50 (America/Sao_Paulo) — Alecrim: Impeccable ajustes, etapas 1 a 3 (init, document, adapt)
+
+**Pedido:** "Impeccable ajustes" (roteiro de 9 etapas). Cópia de segurança antes: `versoes/index-antes-impeccable.html` e `versoes/index-antes-adapt.html` (na pasta de trabalho).
+
+**1. init** — criado `PRODUCT.md`: propósito (vender sérum, sabonete e hidratante pelo WhatsApp), público, objetivos, tom, restrições do plano Plus. Marcado como [não confirmado]: preços, endereço, telefone, avaliações (4,8 / 126), fotos de banco, prazos de envio.
+
+**2. document** — criado `DESIGN.md` (tokens no frontmatter: 11 cores, 5 papéis de tipografia Fraunces + Hanken Grotesk, raios, componentes; 8 seções incluindo o componente assinatura "O sérum por dentro") e o apoio `.impeccable/design.json` (schemaVersion 2).
+
+**3. adapt** — auditoria em 360, 390, 768, 1024 e 1440 px (script `adapt.py`: rolagem lateral + áreas de toque < 44 px):
+- Classe `sem-js` no `<html>`, trocada por `js` no carregamento. Sem JavaScript: quiz escondido, botão "Menu" escondido e "Fazer pedido" visível no topo.
+- Áreas de toque de 44 px no celular: links do rodapé, botão (i) dos créditos, "Pular animação", "Site feito por GabitsDesign".
+- Carrosséis do celular: cartões de rotina `min(86%,380px)` e avaliações `min(84%,360px)` (o próximo aparece na borda).
+- Dúvidas frequentes em 1 coluna até 1100 px (no tablet as perguntas ficavam espremidas).
+- Verificado: sem rolagem lateral em nenhum tamanho; movimento reduzido mostra o sérum como lista estática; sem JS e modo escuro conferidos em captura.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP (versão 1796222914-e3e1).
+
+**Arquivos alterados**
+- Criados: `web-design/estilos/demos/alecrim/PRODUCT.md`, `DESIGN.md`, `.impeccable/design.json`
+- Editados: `web-design/estilos/demos/alecrim/index.html`, `LOG.md`
+
 ## 2026-12-02 13:00 (America/Sao_Paulo) — Alecrim: barra do topo some no rodapé
 
 **Pedido:** "Oculte nav bar ao chegar em 85% do footer".

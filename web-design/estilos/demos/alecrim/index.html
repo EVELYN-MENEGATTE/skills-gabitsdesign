@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="sem-js">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.replace("sem-js","js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alecrim — cosmética botânica em pequenos lotes</title>
 <meta name="description" content="Cosmética botânica feita em lotes de 300 frascos num sítio em Colombo, PR. Produtos simples para o rosto, com no máximo cinco ingredientes. Pedido pelo WhatsApp. Projeto conceitual da GabitsDesign.">
@@ -393,6 +394,19 @@ em{font-style:italic;color:var(--salvia)}
 }
 @media (max-width:520px){.fichas{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ajustes de tamanho (impeccable adapt) */
+.sem-js .quiz{display:none}
+@media (max-width:860px){
+  .sem-js .menu-btn{display:none}.sem-js .topo .btn{display:inline-flex}
+  .lf-linha a{padding:11px 0}
+  .creditos-btn{width:44px;height:44px}
+  .pular{min-height:44px}
+  .lf .legal .credito-autor{min-height:44px}
+  .card{flex-basis:min(86%,380px)}
+  .rev{flex-basis:min(84%,360px)}
+}
+@media (max-width:1100px){.faqs{grid-template-columns:1fr}}
 </style>
 </head>
 <body>

@@ -1,0 +1,124 @@
+{
+ "schemaVersion": 2,
+ "generatedAt": "2026-12-02T14:45:35.796726+00:00",
+ "title": "Design System: Alecrim",
+ "extensions": {
+  "colorMeta": {
+   "salvia": {
+    "role": "primary",
+    "displayName": "Sálvia"
+   },
+   "papel": {
+    "role": "neutral",
+    "displayName": "Papel"
+   },
+   "mata": {
+    "role": "neutral",
+    "displayName": "Mata"
+   },
+   "ambar": {
+    "role": "tertiary",
+    "displayName": "Âmbar do frasco"
+   }
+  },
+  "typographyMeta": {
+   "display": {
+    "displayName": "Display",
+    "purpose": "Título do topo."
+   },
+   "titulo": {
+    "displayName": "Título de seção",
+    "purpose": "Um por seção."
+   }
+  },
+  "shadows": [
+   {
+    "name": "card-hover",
+    "value": "0 22px 40px -28px rgba(31,27,22,.45)",
+    "purpose": "Card de rotina no hover."
+   },
+   {
+    "name": "frasco",
+    "value": "drop-shadow(0 30px 40px rgba(0,0,0,.45))",
+    "purpose": "Frasco na cena escura."
+   }
+  ],
+  "motion": [
+   {
+    "name": "ease",
+    "value": "cubic-bezier(.2,.7,.2,1)",
+    "purpose": "Padrão de transições."
+   },
+   {
+    "name": "cena-frasco",
+    "value": "scroll-scrub, transform/opacity",
+    "purpose": "Assinatura O sérum por dentro."
+   }
+  ],
+  "breakpoints": [
+   {
+    "name": "mobile",
+    "value": "860px"
+   },
+   {
+    "name": "tablet",
+    "value": "1100px"
+   },
+   {
+    "name": "estreito",
+    "value": "560px"
+   }
+  ]
+ },
+ "components": [
+  {
+   "name": "Botão principal",
+   "kind": "button",
+   "refersTo": "button-primary",
+   "description": "Ação principal (pedido, escolher rotina).",
+   "html": "<a class=\"btn cheio\" href=\"#\">Escolher esta rotina</a>",
+   "css": ".btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font:500 15px 'Hanken Grotesk',sans-serif;text-decoration:none}.btn.cheio{background:#5e6b4e;color:#fff}.btn.cheio:hover{background:#4f5a41}"
+  },
+  {
+   "name": "Botão contorno",
+   "kind": "button",
+   "refersTo": "button-outline",
+   "description": "Ação secundária.",
+   "html": "<a class=\"btn\" href=\"#\">Me ajude a escolher</a>",
+   "css": ".btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;border:1px solid rgba(31,27,22,.35);color:#1f1b16;font:500 15px 'Hanken Grotesk',sans-serif;text-decoration:none}"
+  },
+  {
+   "name": "Campo",
+   "kind": "input",
+   "refersTo": "field",
+   "description": "Campo do pedido.",
+   "html": "<label class=\"campo\">Seu nome<input></label>",
+   "css": ".campo{display:flex;flex-direction:column;gap:8px;font:500 14px 'Hanken Grotesk',sans-serif}.campo input{min-height:50px;padding:0 14px;border:1px solid rgba(31,27,22,.28);border-radius:10px;background:#fff;font:16px 'Hanken Grotesk',sans-serif}"
+  }
+ ],
+ "narrative": {
+  "northStar": "Revista impressa de uma marca pequena do Paraná",
+  "overview": "Papel creme, serifada leve, fotos na mesma luz e gravuras em traço único sálvia. A assinatura é o frasco que enche com a rolagem.",
+  "keyCharacteristics": [
+   "Gravuras próprias",
+   "Um acento sálvia",
+   "Texto curto e simples",
+   "Pedido pelo WhatsApp"
+  ],
+  "rules": [
+   {
+    "name": "Um acento só",
+    "body": "Sálvia é a única cor de ação.",
+    "section": "colors"
+   }
+  ],
+  "dos": [
+   "Gravuras no lugar de ícones decorativos",
+   "Origem e quantidade no lugar de adjetivos"
+  ],
+  "donts": [
+   "Urgência ou escassez",
+   "Mesma entrada em toda seção"
+  ]
+ }
+}
