@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-02 10:30 (America/Sao_Paulo) — Alecrim publicada como página (artefato)
+
+**Pedido:** "Manda em artefato".
+- Versão HTML estática (sem o editor do Design), com JS puro para acordeão, "Quero esta" e formulário do WhatsApp: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP (fotos como arquivos próprios em `img/`).
+- Testado com Playwright em 390 e 1440 px: sem rolagem lateral, sem erros, acordeão, aviso do formulário e "Quero esta" funcionando.
+- Corrigido no celular (página e canvas): o texto do rodapé ficava por cima da gravura; agora as informações vão em 2 colunas e a gravura do canteiro vem logo abaixo, maior, sem sobreposição. Telefone não quebra mais no meio.
+- Arquivos: `web-design/estilos/demos/alecrim/index.html` (novo), `Main.dc.html` (atualizado), `LOG.md`.
+
 ## 2026-12-02 10:40 (America/Sao_Paulo) — Demo 2: Alecrim (estilo-editorial-claro)
 
 **Pedido:** "Gera proximo site com a proxima skill" → tema 2 do TEMAS.md, Alecrim (cosmética botânica, Colombo/PR).

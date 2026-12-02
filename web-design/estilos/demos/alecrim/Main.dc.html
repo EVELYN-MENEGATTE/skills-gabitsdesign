@@ -28,7 +28,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 @supports (animation-timeline:view()){.ac-w{animation:ac-lit linear both;animation-timeline:view();animation-range:entry 100% cover 42%}.ac-sharp{animation:ac-focus linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}
 @keyframes ac-lit{from{color:#b4ab9f}to{color:#1f1b16}}
 @keyframes ac-marq{to{transform:translateX(-50%)}}.ac-marq{animation:ac-marq 36s linear infinite}
-@media (max-width:860px){.ac-hero,.ac-2{grid-template-columns:1fr}.ac-3{grid-template-columns:1fr;gap:40px}.ac-hidem{display:none!important}.ac-sticky{position:static!important}.ac-heroimg{content:url(/_blob/5ba72682702063dbaea94c58ad2d02c8);aspect-ratio:3/4!important}.ac-cols{grid-template-columns:1fr 1fr!important}.ac-scene{height:46%!important;object-position:50% 100%!important}.ac-pad{padding-left:20px!important;padding-right:20px!important}}
+@media (max-width:860px){.ac-hero,.ac-2{grid-template-columns:1fr}.ac-3{grid-template-columns:1fr;gap:40px}.ac-hidem{display:none!important}.ac-sticky{position:static!important}.ac-heroimg{content:url(/_blob/5ba72682702063dbaea94c58ad2d02c8);aspect-ratio:3/4!important}.ac-cols{grid-template-columns:1fr 1fr!important}.ac-scene{position:static!important;height:auto!important;aspect-ratio:4/3;object-fit:cover;object-position:42% 100%;content:url(/_blob/a5962f3cb1ef88397cb8c5116a27373b)}.ac-foot{min-height:0!important}.ac-finfo{grid-template-columns:1fr 1fr!important;gap:28px 20px!important}.ac-finfo>div:first-child{grid-column:1/-1}.ac-pad{padding-left:20px!important;padding-right:20px!important}}
 @media (prefers-reduced-motion:reduce){.ac-rise,.ac-focus,.ac-w,.ac-sharp,.ac-marq{animation:none!important}}
 </style>
 </helmet>
@@ -222,17 +222,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </section>
 
 <!-- RODAPÉ LONGO -->
-<footer style="position:relative;isolation:isolate;overflow:hidden;min-height:clamp(760px,62vw,980px);background:#f4f0e8;display:flex;flex-direction:column">
-<div class="ac-pad" style="position:relative;z-index:2;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;padding:clamp(56px,7vw,96px) clamp(20px,6vw,96px) 0">
+<footer class="ac-foot" style="position:relative;isolation:isolate;overflow:hidden;min-height:clamp(760px,62vw,980px);background:#f4f0e8;display:flex;flex-direction:column">
+<div class="ac-pad ac-finfo" style="position:relative;z-index:2;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;padding:clamp(56px,7vw,96px) clamp(20px,6vw,96px) 0">
 <div style="display:flex;flex-direction:column;gap:14px">
 <p style="margin:0;font:400 40px/1 Fraunces,serif;letter-spacing:-.02em">Alecrim</p>
 <p style="margin:0;max-width:26ch;font:italic 300 22px/1.35 Fraunces,serif;color:#3d3730">Feito devagar, no tempo da planta.</p>
 </div>
 <div><p style="margin:0 0 14px;font-weight:600;font-size:15px">O sítio</p><p style="margin:0;font-size:15px;color:#6b6359">Estrada do Capivari, km 4<br>Colombo, PR<br>Visitas no 1º sábado do mês</p></div>
 <div><p style="margin:0 0 14px;font-weight:600;font-size:15px">Loja</p><p style="margin:0;display:flex;flex-direction:column;gap:6px;font-size:15px"><a href="#rotinas" style="color:#6b6359">Rotinas</a><a href="#ingredientes" style="color:#6b6359">Ingredientes</a><a href="#diario" style="color:#6b6359">Diário</a></p></div>
-<div><p style="margin:0 0 14px;font-weight:600;font-size:15px">Conversa</p><p style="margin:0;display:flex;flex-direction:column;gap:6px;font-size:15px"><a href="https://wa.me/5541998765432" target="_blank" rel="noopener" style="color:#6b6359">WhatsApp (41) 99876-5432</a><a href="#montar" style="color:#6b6359">Montar minha rotina</a></p></div>
+<div><p style="margin:0 0 14px;font-weight:600;font-size:15px">Conversa</p><p style="margin:0;display:flex;flex-direction:column;gap:6px;font-size:15px"><a href="https://wa.me/5541998765432" target="_blank" rel="noopener" style="color:#6b6359;white-space:nowrap">WhatsApp (41) 99876-5432</a><a href="#montar" style="color:#6b6359">Montar minha rotina</a></p></div>
 </div>
-<img class="ac-scene" src="/_blob/8980c11d9ddc2b059e0b66d19ef7ffcb" alt="" loading="lazy" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:68%;object-fit:cover;object-position:50% 100%;z-index:1">
+<img class="ac-scene" width="2560" height="1100" src="/_blob/8980c11d9ddc2b059e0b66d19ef7ffcb" alt="" loading="lazy" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:68%;object-fit:cover;object-position:50% 100%;z-index:1">
 <div class="ac-pad" style="position:relative;z-index:2;margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:18px clamp(20px,6vw,96px);background:rgba(244,240,232,.9);font-size:13px;color:#3d3730">
 <span>© 2026 Alecrim · projeto conceitual da GabitsDesign, marca e dados fictícios</span>
 <span>Fotos: Polina Kovaleva (Pexels), Ahmet Koç, Babette Landmesser e Corina Rainer (Unsplash)</span>
