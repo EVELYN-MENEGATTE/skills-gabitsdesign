@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-02 11:05 (America/Sao_Paulo) — Alecrim: hero do celular refeito
+
+**Pedido:** "Hero mobile pessima".
+- Antes: primeira tela do celular só com texto (rótulo em caixa alta, título, parágrafo e dois botões); a foto ficava abaixo da dobra.
+- Agora (até 860 px): título maior logo no topo, foto de ponta a ponta logo abaixo, com a última linha do título ("cuidada.") encostando na parede clara da foto; parágrafo e botões depois da foto. O rótulo em caixa alta sai no celular.
+- Foto do celular recortada de novo (`img/hero-cel.webp`, 900×1250) com mais parede em cima e os frascos inteiros embaixo.
+- Desktop sem mudança. Testado em 360, 390 e 430 px sem rolagem lateral.
+- Publicado: página (versão 1796218600-6e42) e canvas (versão 1796218601-fa49, nova foto enviada como asset).
+
 ## 2026-12-02 11:00 (America/Sao_Paulo) — Alecrim: volta à versão editorial e correção do celular
 
 **Pedido:** "Ficou pior kkkk volta pro antigo e corrija todo mobile".
