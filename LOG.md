@@ -1,5 +1,23 @@
 # LOG
 
+## 2026-12-02 11:00 (America/Sao_Paulo) — Alecrim: volta à versão editorial e correção do celular
+
+**Pedido:** "Ficou pior kkkk volta pro antigo e corrija todo mobile".
+- A versão "rótulo honesto" foi descartada (guardada em `demos/alecrim/versao-rotulo-descartada.html`); voltou a versão editorial anterior, com a gravura do rodapé no fundo creme original.
+- Correções no celular (página e canvas do Claude Design):
+  - fotos sem desfoque animado no celular (pesava na rolagem);
+  - números (5 / 300 / 6 meses) em linhas compactas, número ao lado do texto, sem quebrar "6 meses";
+  - fotos das rotinas em 3:2 com o produto enquadrado (antes 4:5 ocupando a tela);
+  - foto dos ingredientes mais baixa (16:10);
+  - acordeão: origem embaixo do nome e o +/− separado à direita (antes o sinal quebrava junto da origem);
+  - diário: primeiro artigo grande, os outros dois em linha com miniatura;
+  - formulário: nome e cidade em uma coluna (o texto de exemplo era cortado);
+  - botões do topo com largura total; título com cápsulas e parágrafo alinhados à esquerda; links do rodapé com área de toque maior;
+  - foto do topo em 4:5 com os frascos enquadrados.
+- Verificação: Playwright em 320, 360, 390, 414, 600, 768, 1024 e 1440 px sem rolagem lateral e sem erros.
+- Publicado: página https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP (versão 1796218432-9d3a) e canvas https://claude.ai/artifact/2RDAwfghNd8Y6HFxwBnGiQ (versão 1796218434-ff7a).
+- Arquivos: `demos/alecrim/index.html`, `Main.dc.html`, `versao-rotulo-descartada.html`, `LOG.md`.
+
 ## 2026-12-02 10:50 (America/Sao_Paulo) — Alecrim sem cara de IA (anti-slop-site + impeccable)
 
 **Pedido:** "Usa as skills q uso sempre e tira cara de slop disso".
