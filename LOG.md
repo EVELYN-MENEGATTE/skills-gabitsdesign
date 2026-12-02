@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-02 17:25 (America/Sao_Paulo) — Alecrim: publicado no portfólio da GabitsDesign com página "Por dentro"
+
+**Pedido:** "Pagina por dentro e publica na main".
+- Publicado no repositório GabitsDesign-Site (commit 9d28b5f, direto na `main`, autorizado): site em `portfolio/websites/alecrim/`, página `portfolio/websites/alecrim/por-dentro/` (11 tópicos do plano Plus, frasco 3D marcado como extra) e card no portfólio. Detalhes no `docs/LOG.md` daquele repositório.
+- No ar: https://gabitsdesign.com.br/portfolio/websites/alecrim/ e https://gabitsdesign.com.br/portfolio/websites/alecrim/por-dentro/
+- Nesta demo: `index.html` ganhou Open Graph e a proteção para recortes (links `#` e `scrollIntoView` rolam só a própria janela dentro de iframe).
+
+**Arquivos alterados:** `web-design/estilos/demos/alecrim/index.html`, `LOG.md`.
+
 ## 2026-12-02 16:45 (America/Sao_Paulo) — Alecrim: kits voltam a ter foto; 3D só no sérum
 
 **Pedido:** "Nos kits deixa foto mesmo e nao 3d, deixa 3d so nos ingredientes".

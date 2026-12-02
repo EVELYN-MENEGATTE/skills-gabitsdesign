@@ -7,6 +7,11 @@
 <title>Alecrim — cosmética botânica em pequenos lotes</title>
 <meta name="description" content="Cosmética botânica feita em lotes de 300 frascos num sítio em Colombo, PR. Produtos simples para o rosto, com no máximo cinco ingredientes. Pedido pelo WhatsApp. Projeto conceitual da GabitsDesign.">
 <meta name="theme-color" content="#f4f0e8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alecrim — cosmética botânica em pequenos lotes">
+<meta property="og:description" content="Produtos simples para o rosto, com no máximo cinco ingredientes, feitos num sítio em Colombo, PR. Projeto conceitual da GabitsDesign.">
+<meta property="og:image" content="https://gabitsdesign.com.br/portfolio/websites/img/alecrim-print.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="image" href="img/hero-cel-colheita-600.webp" media="(max-width: 860px)" fetchpriority="high">
 <link rel="preload" as="image" imagesrcset="img/hero-1280.webp 1280w, img/hero-1600.webp 1600w, img/hero.webp 2000w" imagesizes="100vw" media="(min-width: 861px)" fetchpriority="high">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -750,6 +755,16 @@ em{font-style:italic;color:var(--salvia)}
 
 <script>
 {
+  // Dentro de um recorte (iframe da página "Por dentro"): links # e scrollIntoView rolam só esta janela
+  if (window.top !== window) {
+    Element.prototype.scrollIntoView = function () { window.scrollTo({ top: this.getBoundingClientRect().top + window.scrollY - 76, behavior: 'smooth' }); };
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
+      const alvo = a.getAttribute('href') === '#' ? null : document.querySelector(a.getAttribute('href'));
+      e.preventDefault();
+      window.scrollTo({ top: alvo ? alvo.getBoundingClientRect().top + window.scrollY - 76 : 0, behavior: 'smooth' });
+    }, true);
+  }
   const $ = (q) => document.querySelector(q);
   const $$ = (q) => [...document.querySelectorAll(q)];
   const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
