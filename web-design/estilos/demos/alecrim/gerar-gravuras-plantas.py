@@ -153,7 +153,21 @@ def aloe():
     o.append(path(f"M{cx-36},{base} q36,8 72,0", 1.1, .7))
     return o
 
-ILUS = {"girassol": girassol(), "calendula": calendula(), "camomila": camomila(), "alecrim": alecrim(), "aloe": aloe()}
+
+def karite():
+    o = []; cx, cy = 100, 92
+    o.append(stem(100, 198, 100, cy+6, 4, 2))
+    for i in range(9):
+        a = math.radians(-90 + (i - 4) * 26 + random.uniform(-5, 5))
+        o += leaf(cx, cy, a, 70 + random.uniform(-10, 8), 11, 1.1)
+    for (x, y) in ((84, 128), (114, 134)):
+        o.append(stem(cx, cy+10, x, y-12, 3, 1))
+        o.append(path(f"M{x-9},{y} a9,12 0 1,0 18,0 a9,12 0 1,0 -18,0", 1.3))
+        for kk in range(5):
+            o.append(line(x+3, y-8+kk*4, x+8, y-10+kk*4, .7, .7))
+    return o
+
+ILUS = {"girassol": girassol(), "calendula": calendula(), "camomila": camomila(), "alecrim": alecrim(), "aloe": aloe(), "karite": karite()}
 out = {}
 for k, parts in ILUS.items():
     out[k] = ('<svg viewBox="0 0 200 200" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">'

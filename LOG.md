@@ -1,5 +1,14 @@
 # LOG
 
+## 2026-12-02 12:00 (America/Sao_Paulo) — Alecrim: cards de rotina novos e fim dos menus recolhíveis
+
+**Pedido:** "Na parte de rotinas os cards podem melhorar e diminui a quantidade de menus recolhíveis, dá um jeito".
+- Cards de rotina: fundo claro com borda e cantos arredondados; foto 4:3 com etiqueta de quando usar (ícone de sol "De manhã", lua "À noite", folha "Pele sensível"); cada produto vira um passo numerado com o verbo em cima (Lavar, Tratar, Hidratar, Limpar, Nutrir, Acalmar), nome, tamanho e preço; total grande ("Os três juntos R$ 242") e botão cheio "Escolher esta rotina" sempre alinhado embaixo. Indicação do quiz: borda verde e selo "Indicada para você" no canto da foto.
+- No celular os cards viram um carrossel de deslizar (86% da largura, com encaixe), com "Deslize para ver as outras rotinas →" e contador "1 de 3"; o quiz leva o carrossel até a rotina indicada.
+- Menus recolhíveis: eram 11 (6 ingredientes + 5 perguntas), agora são 0. Ingredientes viraram uma grade aberta de 6 itens com a gravura de cada planta (nova gravura da manteiga de karité), origem, uma frase e "Vai em:"; perguntas comuns ficam abertas em duas colunas.
+- Verificação: 390 e 1440 px sem rolagem lateral e sem erros; quiz → carrossel até "Pele reativa" testado.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 11:50 (America/Sao_Paulo) — Alecrim: momento de assinatura "O sérum por dentro"
 
 **Pedido:** "Eu abro o site e não vejo nada demais, vejo só um site igual outros criados por IA, sem personalidade".
