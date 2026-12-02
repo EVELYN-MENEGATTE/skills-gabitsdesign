@@ -1,5 +1,43 @@
 # LOG
 
+## 2026-12-02 12:30 (America/Sao_Paulo) — Alecrim: rótulo 3D legível, botão sobre o sérum e Impeccable ajustes, etapas 5 a 9
+
+**Pedido:** "Melhora a legibilidade do texto no rotulo e corrija o botao q aprece em cima do serum. Depois termine a impeccable ajustes". Como a pessoa pediu para terminar sem parar, nas etapas 4 e 5 foi seguida a opção recomendada: P1 e P2 da crítica, dados fictícios mantidos (já avisados nos créditos).
+
+**Rótulo e botão (frasco 3D)**
+- Rótulo redesenhado em 2048×1528: "Alecrim" 230 px, ingredientes 100 px peso 600 em tinta quase preta, texto só no miolo (parte de frente do frasco), sem tone mapping para não acinzentar. Rótulo maior (arco 2,0 rad, altura 1,5).
+- O frasco gira até ficar de frente no fim, e nos últimos 14% da seção a câmera se aproxima do rótulo completo; o halo de fundo encolhe junto para não aparecer borda.
+- Botão "Ver o sérum na rotina da manhã" caía em cima do frasco no celular: a área dos passos agora tem a altura do maior passo (medida em JS, também no resize e após as fontes).
+- "Pular animação" ficava sobre a base do frasco no celular: o canvas termina 56 px antes do fim do palco.
+
+**5. shape**
+- Fotos de banco repetidas nos cards de rotina trocadas por fotos 3D dos próprios produtos (estúdio em Three.js renderizado em PNG e convertido em WebP 1200/800): frasco pump, conta-gotas e pote com rótulos Alecrim; fundo papel (Manhã), mata (Noite) e sálvia-névoa (Pele reativa).
+- Cabeçalhos de seção variados: rótulo + informação à direita só em 3 seções; títulos em itálico só no hero, "Cada frasco…", sérum e pedido.
+- Botões: "Ver os produtos" → "Ver as rotinas"; "Escolher esta" → "Escolher esta rotina"; menu "Envio e dúvidas" → "Entrega e dúvidas".
+- Celular: WhatsApp flutuante some também em "Como trabalhamos", ingredientes, diário e dúvidas; título com cápsulas não quebra entre palavra e foto (`.nq`).
+- Formulário: "Seu nome" e "Cidade" alinhados pela base.
+
+**6. typeset** — 17 variáveis por papel em `:root` (`--t-meta` 13 px até `--t-display`), todos os `font-size` do CSS passam por elas; mínimo 13 px; `text-wrap: pretty` nos parágrafos.
+
+**7. animate** — opções do quiz entram da direita ao trocar de pergunta; resumo do pedido acende em sálvia quando a rotina chega do quiz/card; botões com `scale(.98)` ao pressionar; card parado no hover (só a foto aproxima). Movimento reduzido deixa de zerar tudo: mantém cor, opacidade e borda (180 ms).
+
+**8. delight** — o texto sob o formulário e a confirmação dizem quando a Marta responde, pelo horário de Colombo (seg a sex, 8h às 17h).
+
+**9. overdrive** — a área escolhida é o frasco 3D (pedido da pessoa). Validado em 1440/768/390/360 px, com movimento reduzido (3D nem baixa) e com WebGL desligado (SVG de reserva).
+
+**Verificação final**
+- Sem rolagem lateral e sem alvo de toque < 44 px em 360/390/768/1024/1440.
+- Quiz → "Escolher esta rotina" → formulário preenchido e resumo "Pele reativa · 2 produtos · R$ 172"; sem erros.
+- Sem JS: quiz escondido, fotos dos cards presentes. Modo escuro: mantém a paleta clara.
+- Detector: 48 → 20 achados. Os 14 de tamanho de fonte sumiram; restam 6 cores/2 raios pontuais, e os falsos positivos do briefing (creme, Fraunces), contraste em texto sobre fundo escuro/foto e padding em seções de fundo inteiro.
+- `DESIGN.md` atualizado: cores e raios novos, tabela da escala tipográfica, regras de título, seções Motion e Delight, assinatura 3D.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP (versão 1796225213-e88b).
+
+**Arquivos alterados**
+- Criados: `web-design/estilos/demos/alecrim/img/rotina-{manha,noite,reativa}-3d{,-800}.webp`, `web-design/estilos/demos/alecrim/src3d/estudio-produtos.fonte.js`
+- Editados: `web-design/estilos/demos/alecrim/index.html`, `DESIGN.md`, `js/frasco3d.js`, `src3d/frasco3d.fonte.js`, `LOG.md`
+- Cópias de segurança (pasta de trabalho): `versoes/index-antes-shape.html`, `-typeset`, `-animate`, `-delight`
+
 ## 2026-12-02 12:10 (America/Sao_Paulo) — Alecrim: frasco do sérum em 3D (Three.js)
 
 **Pedido:** "Quero substituir o serum feito em svg por outro, threejs vc consegue usar pra fazer ele?" → "Pode fazer".

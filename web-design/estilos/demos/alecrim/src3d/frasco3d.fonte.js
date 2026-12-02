@@ -16,39 +16,40 @@ const pts = (a) => a.map(([x, y]) => new Vector2(x, y));
 
 function canvasRotulo() {
   const c = document.createElement('canvas');
-  c.width = 1024; c.height = 720;
+  c.width = 2048; c.height = 1528;
   return c;
 }
 
+// rótulo: o texto fica no miolo (de 18% a 82% da largura), que é a parte de frente do frasco
 function desenhaRotulo(c, on) {
   const g = c.getContext('2d');
-  g.fillStyle = '#f7f3ea'; g.fillRect(0, 0, c.width, c.height);
-  // leve textura de papel
-  g.globalAlpha = 0.05; g.fillStyle = '#6b6359';
-  for (let i = 0; i < 900; i++) g.fillRect((i * 97.13) % c.width, (i * 53.7) % c.height, 2, 2);
+  const W = c.width, H = c.height, cx = W / 2;
+  g.fillStyle = '#f8f4ec'; g.fillRect(0, 0, W, H);
+  g.globalAlpha = 0.04; g.fillStyle = '#6b6359';
+  for (let i = 0; i < 2400; i++) g.fillRect((i * 97.13) % W, (i * 53.7) % H, 3, 3);
   g.globalAlpha = 1;
-  g.strokeStyle = '#1f1b16'; g.lineWidth = 3; g.strokeRect(150, 26, 724, 668);
-  g.fillStyle = '#1f1b16'; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
-  g.font = '400 120px Fraunces, Georgia, serif'; g.fillText('Alecrim', 512, 152);
-  g.fillStyle = '#4f4840'; g.font = '600 36px "Hanken Grotesk", system-ui, sans-serif';
-  g.fillText('Sérum de calêndula · 30 ml', 512, 206);
-  g.strokeStyle = 'rgba(31,27,22,.5)'; g.lineWidth = 2;
-  g.beginPath(); g.moveTo(210, 246); g.lineTo(814, 246); g.stroke();
+  g.strokeStyle = '#1f1b16'; g.lineWidth = 6; g.strokeRect(330, 50, W - 660, H - 100);
+  g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+  g.fillStyle = '#1f1b16'; g.font = '400 230px Fraunces, Georgia, serif'; g.fillText('Alecrim', cx, 300);
+  g.fillStyle = '#3d3730'; g.font = '600 74px "Hanken Grotesk", system-ui, sans-serif';
+  g.fillText('Sérum de calêndula · 30 ml', cx, 410);
+  g.strokeStyle = '#1f1b16'; g.lineWidth = 4;
+  g.beginPath(); g.moveTo(430, 470); g.lineTo(W - 430, 470); g.stroke();
   g.textAlign = 'left';
+  const x0 = 470;
   NOMES.forEach((n, i) => {
-    const y = 322 + i * 68;
+    const y = 610 + i * 150;
+    g.font = '600 100px "Hanken Grotesk", system-ui, sans-serif';
     if (on[i]) {
-      g.fillStyle = '#1f1b16'; g.font = '600 48px "Hanken Grotesk", system-ui, sans-serif';
-      g.fillText((i + 1) + '. ' + n, 226, y);
+      g.fillStyle = '#14110e'; g.fillText((i + 1) + '. ' + n, x0, y);
     } else {
-      g.strokeStyle = 'rgba(31,27,22,.28)'; g.lineWidth = 2;
-      g.beginPath(); g.moveTo(276, y - 4); g.lineTo(720, y - 4); g.stroke();
-      g.fillStyle = 'rgba(31,27,22,.4)'; g.font = '600 48px "Hanken Grotesk", system-ui, sans-serif';
-      g.fillText((i + 1) + '.', 226, y);
+      g.fillStyle = 'rgba(31,27,22,.32)'; g.fillText((i + 1) + '.', x0, y);
+      g.strokeStyle = 'rgba(31,27,22,.25)'; g.lineWidth = 4;
+      g.beginPath(); g.moveTo(x0 + 120, y - 10); g.lineTo(W - 470, y - 10); g.stroke();
     }
   });
-  g.fillStyle = '#4f4840'; g.font = '600 28px "Hanken Grotesk", system-ui, sans-serif'; g.textAlign = 'center';
-  g.fillText('Lote 14 · feito em Colombo (PR)', 512, 668);
+  g.textAlign = 'center'; g.fillStyle = '#3d3730'; g.font = '600 60px "Hanken Grotesk", system-ui, sans-serif';
+  g.fillText('Lote 14 · Colombo (PR)', cx, H - 110);
 }
 
 function texturaListras() {
@@ -148,17 +149,17 @@ export async function iniciar(cena, sec) {
   let assinatura = '';
   if (document.fonts && document.fonts.load) {
     await Promise.race([
-      Promise.all([document.fonts.load('400 104px Fraunces'), document.fonts.load('600 48px "Hanken Grotesk"')]),
+      Promise.all([document.fonts.load('400 230px Fraunces'), document.fonts.load('600 100px "Hanken Grotesk"')]),
       new Promise((r) => setTimeout(r, 1500)),
     ]).catch(() => {});
   }
   desenhaRotulo(cvR, [false, false, false, false, false]);
   const texR = new CanvasTexture(cvR); texR.colorSpace = SRGBColorSpace;
   texR.anisotropy = renderer.capabilities.getMaxAnisotropy();
-  const arco = 1.9;
-  const rotulo = new Mesh(new CylinderGeometry(1.006, 1.006, 1.34, 96, 1, true, -arco / 2, arco),
-    new MeshStandardMaterial({ map: texR, roughness: 0.85 }));
-  rotulo.position.y = 1.32; frasco.add(rotulo);
+  const arco = 2.0;
+  const rotulo = new Mesh(new CylinderGeometry(1.006, 1.006, 1.5, 128, 1, true, -arco / 2, arco),
+    new MeshStandardMaterial({ map: texR, roughness: 0.9, envMapIntensity: 0.5, toneMapped: false }));
+  rotulo.position.y = 1.3; frasco.add(rotulo);
 
   // luz de estúdio atrás do frasco: dá ao vidro âmbar algo para deixar passar
   const halo = new Mesh(new PlaneGeometry(9, 9), new MeshBasicMaterial({ map: texturaHalo(), toneMapped: false }));
@@ -168,25 +169,33 @@ export async function iniciar(cena, sec) {
   const sombra = new Mesh(new PlaneGeometry(3.4, 3.4), new MeshBasicMaterial({ map: texturaSombra(), transparent: true, depthWrite: false }));
   sombra.rotation.x = -Math.PI / 2; sombra.position.y = 0.001; frasco.add(sombra);
 
-  // enquadramento: o frasco ocupa ~84% da altura da área
-  const ALVO = new Vector3(0, 2.28, 0), BOCA = new Vector3(0, 3.5, 0);
-  let largura = 1, altura = 1;
+  // enquadramento: frasco inteiro durante a rolagem; no fim a câmera chega perto do rótulo
+  const ALVO = new Vector3(0, 2.28, 0), ALVO_PERTO = new Vector3(0, 1.6, 0), BOCA = new Vector3(0, 3.5, 0);
+  const olhar = new Vector3();
+  let largura = 1, altura = 1, dLonge = 10, dPerto = 6;
+  function distancia(alturaVista, larguraVista) {
+    const t = Math.tan((camera.fov * Math.PI / 180) / 2);
+    return Math.max(alturaVista / 2 / t, larguraVista / 2 / (t * camera.aspect));
+  }
   function ajusta() {
     const r = cena.getBoundingClientRect();
     largura = Math.max(1, r.width); altura = Math.max(1, r.height);
     renderer.setSize(largura, altura, false);
     camera.aspect = largura / altura;
-    const t = Math.tan((camera.fov * Math.PI / 180) / 2);
-    const ocupa = largura < 600 ? 0.78 : 0.84;
-    const dAlt = (4.7 / ocupa) / 2 / t;
-    const dLarg = (2.2 / 0.7) / 2 / (t * camera.aspect);
-    const d = Math.max(dAlt, dLarg);
-    camera.position.set(0, ALVO.y + d * 0.12, d);
-    camera.lookAt(ALVO);
+    const celular = largura < 600;
+    dLonge = distancia(4.7 / (celular ? 0.88 : 0.84), 2.2 / 0.7);
+    dPerto = distancia(celular ? 3.0 : 3.7, celular ? 2.4 : 2.8);
     camera.updateProjectionMatrix();
   }
-  ajusta();
+  function camLugar(z) {
+    const d = dLonge + (dPerto - dLonge) * z;
+    olhar.lerpVectors(ALVO, ALVO_PERTO, z);
+    camera.position.set(0, olhar.y + d * 0.1 * (1 - z * 0.6), d);
+    camera.lookAt(olhar);
+  }
+  ajusta(); camLugar(0);
   new ResizeObserver(ajusta).observe(cena);
+  let zoom = 0;
 
   // leve inclinação seguindo o mouse (só com mouse)
   let px = 0, pxAlvo = 0;
@@ -217,9 +226,15 @@ export async function iniciar(cena, sec) {
     liquido.rotation.z = Math.sin(t * 2.2) * Math.min(0.025, balanco * 0.05);
 
     px += (pxAlvo - px) * Math.min(1, dt * 4);
-    frasco.rotation.y = -0.32 + (est.p || 0) * 0.64 + Math.sin(t * 0.5) * 0.05 + px * 0.22;
+    // gira até ficar de frente no fim, quando o rótulo está completo
+    frasco.rotation.y = -0.34 * (1 - (est.p || 0)) + Math.sin(t * 0.5) * 0.03 + px * 0.18;
     frasco.position.y = Math.sin(t * 0.8) * 0.03;
 
+    // aproxima no fim (de 86% a 100% da seção), com entrada e saída suaves
+    const zp = Math.min(1, Math.max(0, ((est.p || 0) - 0.84) / 0.12));
+    zoom += ((zp * zp * (3 - 2 * zp)) - zoom) * Math.min(1, dt * 5);
+    camLugar(zoom);
+    halo.scale.setScalar(1 - 0.42 * zoom); halo.position.y = 2.4 - 0.8 * zoom;
     renderer.render(scene, camera);
 
     // boca do frasco na tela, para as gravuras

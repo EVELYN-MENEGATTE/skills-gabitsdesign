@@ -13,6 +13,13 @@ colors:
   mata: "#1d2a24"
   ambar: "#b9772a"
   ouro-claro: "#d9b77a"
+  salvia-clara: "#c9d1b8"
+  salvia-nevoa: "#b9c2ad"
+  salvia-acende: "#cfd8c0"
+  linha-mata: "#c7cdbf"
+  erro: "#8a3324"
+  vidro-ambar: "#d8944a"
+  liquido-mel: "#c29048"
 typography:
   display:
     fontFamily: "Fraunces, Georgia, serif"
@@ -47,6 +54,9 @@ rounded:
   bloco: "16px"
   campo: "10px"
   foto: "12px"
+  bloco-2: "14px"
+  cartao: "18px"
+  miudo: "4px"
 spacing:
   lado: "max(5vw, 20px)"
   secao: "clamp(64px, 8vw, 128px)"
@@ -95,13 +105,27 @@ Uma revista impressa sobre uma marca pequena do Paraná: papel creme, serifada l
 
 ## Typography
 Fraunces (300/400, itálico) para títulos, nomes e citações; Hanken Grotesk (400/500/600) para texto, rótulos e botões.
-### Hierarchy
-- Display (hero) clamp 52–108 px, 300, lh .96, -0.04em.
-- Título de seção clamp 36–68 px, 300, lh 1.05.
-- Título de card/ingrediente 26–34 px, 400.
-- Corpo 17 px / 1.6; apoio 13–15 px.
+### Hierarchy (variáveis CSS em `:root`, uma por papel)
+| Variável | Tamanho | Uso |
+|---|---|---|
+| `--t-display` / `--t-display-cel` | clamp 52–108 / 50–64 | h1 do hero |
+| `--t-h2-xl` | clamp 38–88 | título com cápsulas ("Cada frasco feito à mão") |
+| `--t-h2` | clamp 36–68 | título de seção (`.titulo`) |
+| `--t-h2-s` | clamp 30–52 | títulos de bloco menores |
+| `--t-h3-xl` / `--t-h3-l` / `--t-h3` | clamp 30–46 / 28–38 / 26–34 | passo do sérum / "Perguntas comuns" / nome do card |
+| `--t-num` | clamp 44–64 | números (5, 300, 4,8) |
+| `--t-manifesto` | clamp 22–32 | parágrafo serifado |
+| `--t-h4` / `--t-h4-l` | clamp 24–28 / 22–30 | ingrediente, post, quiz |
+| `--t-h5` | 21 | citação, resumo do pedido |
+| `--t-lead` | clamp 17–20 | texto de abertura |
+| `--t-corpo` | 17 | corpo, `--lh-corpo` 1,6 |
+| `--t-small` | 15 | botões, campos, cartões |
+| `--t-meta` | 13 | rótulos e metadados (mínimo do site) |
+
+Nenhum `font-size` em px solto no CSS: tudo passa por essas variáveis. Parágrafos com `text-wrap: pretty`, títulos com `balance`.
 ### Named Rules
-- Itálico colorido em no máximo uma parte do título.
+- Itálico colorido em no máximo uma parte do título, e só no hero, em "Cada frasco feito à mão", no sérum e no pedido. As outras seções têm título reto.
+- Cabeçalho de seção com rótulo à esquerda e informação à direita só em "Como trabalhamos", no sérum e nas rotinas; nas outras, só o rótulo.
 - Nada de rótulo em caixa alta acima de título.
 
 ## Layout
@@ -110,7 +134,7 @@ Fraunces (300/400, itálico) para títulos, nomes e citações; Hanken Grotesk (
 - Cabeçalho fixo que some a 85% do rodapé.
 
 ## Elevation & Depth
-Plano. Sombras só em hover de card (`0 22px 40px -28px`), no cartão do lote e no frasco (drop-shadow).
+Plano. Sombras só em hover de card (`0 22px 40px -28px`), no cartão do lote e no frasco (sombra de contato no 3D).
 
 ## Shapes
 Pílula para botões e etiquetas; 20 px nos cards de rotina; 16 px nos blocos de entrega; 10 px nos campos; 12 px nas fotos; cápsulas de foto dentro do título.
@@ -121,13 +145,23 @@ Cheio sálvia com texto branco; contorno 1 px tinta 35%. Altura 50 px (44 px no 
 ### Chips
 "De manhã / À noite / Pele sensível" com ícone sobre a foto; selo "Indicada para você" sálvia.
 ### Cards / Containers
-Card de rotina: foto 4:3, nome, frase de uso, passos numerados (verbo, produto, tamanho, preço), total e botão no pé.
+Card de rotina: foto 4:3 dos próprios produtos (renderizada em 3D, fundo por rotina: papel de manhã, mata à noite, sálvia-névoa para pele reativa; arquivos `img/rotina-*-3d.webp`), nome, frase de uso, passos numerados (verbo, produto, tamanho, preço), total e botão no pé.
 ### Inputs / Fields
 50 px, borda 1 px, raio 10 px, fundo branco; borda vermelha `#8a3324` quando falta.
 ### Navigation
 Desktop: links + "Fazer pedido". Celular: botão "Menu" abre tela cheia verde-mata com Esc e foco preso. WhatsApp flutuante no celular, escondido no topo, na cena do frasco, no formulário e no rodapé.
-### O sérum por dentro (assinatura)
-Seção de 520svh com palco fixo: texto do passo à esquerda, frasco SVG e cinco gravuras à direita; a planta da vez fica clara, voa para a boca do frasco, o líquido sobe 1/5, o nome aparece no rótulo. "Pular animação ↓". Movimento reduzido/sem JS: lista estática.
+### O sérum por dentro (assinatura, overdrive)
+Seção de 520svh com palco fixo: texto do passo à esquerda, frasco em 3D (Three.js, `js/frasco3d.js`) e cinco gravuras à direita. A planta da vez fica clara e voa até a boca do frasco (posição projetada do 3D); o líquido sobe 1/5 e o nome entra no rótulo curvo. O frasco gira até ficar de frente e, nos últimos 14% da seção, a câmera se aproxima do rótulo completo. "Pular animação ↓". O 3D só baixa perto da seção; o frasco SVG continua como reserva (movimento reduzido, sem WebGL, perda de contexto). Adicional fora do plano Plus.
+
+## Motion
+- Foco: o frasco 3D. Nenhuma outra seção tem entrada ao rolar.
+- Quiz: opções da pergunta nova entram da direita (320 ms, atraso total 120 ms).
+- Resumo do pedido acende em sálvia (1,2 s) quando a rotina chega do quiz ou do card.
+- Botões: `scale(.98)` ao pressionar. Card de rotina: fica parado no hover; só a foto aproxima (1,035).
+- Movimento reduzido: sem deslocamento; cor, opacidade e borda continuam com transição de 180 ms.
+
+## Delight
+- O texto sob o formulário e a confirmação dizem quando a Marta responde, pelo horário de Colombo (seg a sex, 8h às 17h).
 
 ## Do's and Don'ts
 ### Do:
