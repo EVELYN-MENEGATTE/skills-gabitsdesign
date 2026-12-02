@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-02 13:00 (America/Sao_Paulo) — Alecrim: barra do topo some no rodapé
+
+**Pedido:** "Oculte nav bar ao chegar em 85% do footer".
+- A barra fixa do topo desliza para cima e some quando 85% do rodapé já entrou na tela; volta ao rolar para cima. Não some com o menu do celular aberto. Sem animação para quem usa "reduzir movimento".
+- Verificação (390 e 1440 px): visível com 50% e 80% do rodapé, oculta com 86% e 100%, visível de novo no topo; sem erros.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 12:55 (America/Sao_Paulo) — Alecrim: informações do rodapé mais baixas
 
 **Pedido:** "Pode abaixar mais as infos".

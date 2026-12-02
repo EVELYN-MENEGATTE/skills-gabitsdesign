@@ -38,6 +38,7 @@ em{font-style:italic;color:var(--salvia)}
 /* cabeçalho */
 .topo{position:sticky;top:0;z-index:40;background:rgba(244,240,232,.94);border-bottom:1px solid transparent;transition:border-color .3s}
 .topo.rolou{border-color:var(--linha)}
+.topo{transition:border-color .3s,transform .4s var(--ease)}.topo.oculto{transform:translateY(-100%)}
 .topo .w{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
 .marca{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--tinta)}
 .marca svg{width:30px;height:38px;color:var(--salvia);flex:none}
@@ -671,8 +672,15 @@ em{font-style:italic;color:var(--salvia)}
 
   // Cabeçalho: linha ao rolar
   const topo = $('#topo');
-  const marcaTopo = () => topo.classList.toggle('rolou', scrollY > 8);
-  addEventListener('scroll', marcaTopo, { passive: true }); marcaTopo();
+  const rodape = document.querySelector('footer.lf');
+  const marcaTopo = () => {
+    topo.classList.toggle('rolou', scrollY > 8);
+    // some quando 85% do rodapé já entrou na tela
+    const r = rodape.getBoundingClientRect();
+    const visto = (innerHeight - r.top) / r.height;
+    topo.classList.toggle('oculto', visto >= 0.85 && document.getElementById('menu').hidden);
+  };
+  addEventListener('scroll', marcaTopo, { passive: true }); addEventListener('resize', marcaTopo); marcaTopo();
 
   // Menu do celular
   const menu = $('#menu'), abrir = $('#menu-abrir'), fechar = $('#menu-fechar');
