@@ -1,5 +1,22 @@
 # LOG
 
+## 2026-12-02 11:05 (America/Sao_Paulo) — Alecrim no nível dos Plus/Pro do portfólio
+
+**Pedido:** "Veja todos os sites plano plus e pro que tenho e veja o nível do que entrego. Isso tá muito abaixo".
+**Comparação** (Playwright, 1440 e 390 px): Brasa Lenta, Alva Neri, Grão 27, Soma, Cecília Naves, Marina Azevedo, Objeto em Cena (Plus); Átrio, Ateliê Vértice, Nória, ORVEN (Pro). Padrão comum que faltava na Alecrim: logo/símbolo, menu de tela cheia e WhatsApp flutuante no celular, hero de tela cheia com informação viva e cartão flutuante, componente interativo de verdade (quiz da Soma, abas da Alva, cardápio do Grão), bloco de informação prática (horários, endereço, pagamento, dúvidas) e o selo "Site feito por GabitsDesign".
+**O que entrou (escopo Plus, 9 seções):**
+- Logo: ramo de alecrim em SVG + "Alecrim / cosmética botânica"; favicon próprio (`img/favicon.svg`).
+- Cabeçalho fixo; no celular, botão "Menu" com tela cheia verde-mata (Esc, foco preso, volta o foco).
+- Hero desktop em tela cheia com a foto, título sobre a parede clara, linha de informação (prazo de envio calculado no horário de Brasília, frete grátis acima de R$ 250, retirada no sítio) e cartão flutuante "Lote 14 · 174 de 300 frascos". Celular: título em cima e foto de ponta a ponta encostando na última linha.
+- Quiz "Não sabe qual escolher?" (3 perguntas) que indica a rotina, destaca o card com "Indicada para você" e preenche o formulário.
+- Nova seção "Antes de pedir": envio, frete, pagamento, retirada e 5 dúvidas frequentes em acordeão.
+- Formulário com resumo vivo da rotina (passos, preço, frete), campos marcados quando faltam, mensagem do WhatsApp montada.
+- WhatsApp flutuante no celular (some no topo e no formulário); faixa "Site feito por GabitsDesign" com link para o WhatsApp da GabitsDesign.
+- Saiu a faixa rolante. Correção de bug: imagens com `width/height` ignoravam o `aspect-ratio` (agora `height:auto`).
+**Verificação:** 390 e 1440 px sem rolagem lateral e sem erros; testados menu (abre, Esc, link fecha), quiz → rotina → formulário, validação, link do WhatsApp e botão flutuante.
+**Publicado:** https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP (versão 1796220198-52ff). O canvas do Claude Design ficou na versão anterior.
+**Arquivos:** `web-design/estilos/demos/alecrim/index.html`, `img/favicon.svg`, `LOG.md`.
+
 ## 2026-12-02 11:05 (America/Sao_Paulo) — Alecrim: hero do celular refeito
 
 **Pedido:** "Hero mobile pessima".
