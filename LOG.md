@@ -1,5 +1,16 @@
 # LOG
 
+## 2026-12-02 11:50 (America/Sao_Paulo) — Alecrim: momento de assinatura "O sérum por dentro"
+
+**Pedido:** "Eu abro o site e não vejo nada demais, vejo só um site igual outros criados por IA, sem personalidade".
+**Ideia:** transformar a promessa da marca ("no máximo cinco ingredientes, nenhum que você não saiba pronunciar") numa cena que só a Alecrim teria, como a vela do Brasa Lenta.
+**O que foi feito:**
+- Nova seção logo depois de "Como trabalhamos", em fundo verde-mata: o frasco âmbar do Sérum de calêndula (SVG desenhado à mão, com conta-gotas, rótulo da casa e reflexo) fica fixo na tela enquanto a pessoa rola. As cinco plantas em gravura (girassol, calêndula, camomila, alecrim e aloe, geradas em código no mesmo traço do rodapé) cercam o frasco; a da vez fica clara e entra pela boca do frasco, o líquido dourado sobe um quinto com uma ondinha, o nome aparece escrito no rótulo e o texto ao lado conta de onde ela vem. No fim: "Só isso dentro do frasco." e botão para o sérum na rotina da manhã.
+- Só transform/opacity e um atributo do SVG por quadro, rAF apenas com a seção na tela (≈60 fps em 390 e 1440 px no teste). Com "reduzir movimento" ou sem JavaScript, vira uma lista normal dos cinco ingredientes com o frasco ao lado.
+- O WhatsApp flutuante some durante a cena. Acordeão de ingredientes ajustado para dizer que alecrim, camomila, girassol e aloe também vão no sérum.
+- Scripts guardados: `demos/alecrim/gerar-gravuras-plantas.py` e `montar-secao-frasco.py`.
+**Publicado:** https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 11:35 (America/Sao_Paulo) — Alecrim: texto mais simples e menos comercial
 
 **Pedido:** "Deixe o texto mais acessível pra leitores burros e menos comercial".
