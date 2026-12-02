@@ -313,7 +313,7 @@ em{font-style:italic;color:var(--salvia)}
 
 /* rodapé longo */
 .lf{position:relative;background:var(--papel);display:flex;flex-direction:column}
-.lf-info{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding-top:clamp(48px,6vw,80px)}
+.lf-info{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding-top:clamp(88px,9vw,136px)}
 .lf .frase{font:italic 300 21px/1.35 Fraunces,serif;color:var(--texto);margin-bottom:4px}
 .lf-info .btn{min-height:46px;margin-bottom:8px}
 .lf-linha{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0;font-size:15px;color:var(--apoio)}
@@ -321,7 +321,7 @@ em{font-style:italic;color:var(--salvia)}
 .lf-linha>*+*::before{content:"·";margin:0 10px;color:rgba(31,27,22,.35)}
 .lf-linha a{color:var(--apoio);text-decoration:none}.lf-linha a:hover{color:var(--tinta);text-decoration:underline}
 .lf-nav{margin-top:4px;font-weight:500}.lf-nav a{color:var(--tinta)}
-.lf-cena{position:relative;margin-top:clamp(-40px,-3vw,-16px)}
+.lf-cena{position:relative;margin-top:calc(-1 * clamp(60px,8vw,130px))}
 .lf-cena .cena{display:block;width:100%;height:auto;aspect-ratio:2560/1100;object-fit:cover;object-position:50% 100%}
 .lf-cena::after{content:"";position:absolute;inset:auto 0 0 0;height:110px;background:linear-gradient(180deg,rgba(244,240,232,0),rgba(244,240,232,.92) 70%);pointer-events:none}
 .lf .legal{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap;padding-block:12px 14px;font-size:13px;color:var(--texto)}
@@ -387,7 +387,7 @@ em{font-style:italic;color:var(--salvia)}
   .lf-cena .cena{aspect-ratio:1/1;object-position:58% 100%}
   .lf .legal{padding-bottom:12px;flex-wrap:nowrap;font-size:12px}
   .lf .legal .credito-autor{font-size:12px;gap:6px;min-height:40px}.lf .legal .credito-autor svg{width:20px;height:20px}
-  .lf-cena{margin-top:-12px}
+  .lf-cena{margin-top:-64px}
   .lf-linha{font-size:14px;gap:6px 18px}.lf-linha>*+*::before{display:none}
 }
 @media (max-width:520px){.fichas{grid-template-columns:1fr}}

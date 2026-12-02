@@ -1,5 +1,12 @@
 # LOG
 
+## 2026-12-02 12:55 (America/Sao_Paulo) — Alecrim: informações do rodapé mais baixas
+
+**Pedido:** "Pode abaixar mais as infos".
+- Mais espaço acima da marca (88–136 px) e a gravura sobe por baixo das informações (60–130 px no computador, 64 px no celular), ocupando o céu vazio do desenho. As informações ficam mais perto das araucárias sem encostar nelas, e o rodapé não fica mais comprido.
+- Verificação: 390 e 1440 px; créditos e selo seguem visíveis na base da gravura.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 12:50 (America/Sao_Paulo) — Alecrim: rodapé centralizado
 
 **Pedido:** "Infos centralizado no footer em pilha sem alongar muito".
