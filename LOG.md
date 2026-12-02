@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-02 12:50 (America/Sao_Paulo) — Alecrim: rodapé centralizado
+
+**Pedido:** "Infos centralizado no footer em pilha sem alongar muito".
+- As colunas viraram uma pilha centralizada e curta: marca, frase, botão "Falar no WhatsApp", uma linha de contato (telefone, e-mail, Instagram, horário), uma linha do sítio (endereço e visitas) e uma linha de links (Rotinas, Ingredientes, Diário, Envio e dúvidas, Contato). No computador os itens são separados por ponto; no celular só por espaço, para não sobrar ponto no começo da linha quando quebra.
+- Créditos e selo continuam por cima da gravura.
+- Verificação: 390 e 1440 px sem rolagem lateral e sem erros.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 12:45 (America/Sao_Paulo) — Alecrim: rodapé reorganizado
 
 **Pedido:** "No footer as infos que estão embaixo da foto podem ficar em cima dela sem atrapalhar e alinha melhor as outras infos, tira o rolar pra cima, e add botão de contato".
