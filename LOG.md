@@ -1,5 +1,13 @@
 # LOG
 
+## 2026-12-02 11:15 (America/Sao_Paulo) — Alecrim: hero do celular e rodapé de volta ao primeiro jeito
+
+**Pedidos:** "Ainda não arrumou a hero mobile, tira print e vê" e "Eu gostei do primeiro footer, por que tirou".
+- Hero no celular (até 860 px): a palavra "cuidada." ficava metade sobre o papel e metade sobre a foto, e os botões só apareciam depois de rolar. Agora a foto das mãos colhendo alecrim (Ahmet Koç, `img/hero-cel-colheita.webp`, 900×1500) ocupa a primeira tela inteira, com degradê escuro embaixo e título, texto, botões e prazo de envio em creme por cima, como na Soma e na Cecília Naves. Desktop sem mudança.
+- Rodapé: a faixa escura "Site feito por GabitsDesign" que tinha entrado depois da gravura saiu; o selo foi para a linha clara sobre a gravura, e o rodapé volta a terminar no canteiro, como na primeira versão. No celular a gravura ficou maior (quadrada, centrada na casa e nas araucárias) e sobe por trás do fim do texto, no céu vazio. O WhatsApp flutuante também some no rodapé.
+- Testado em 360, 390, 430 e 1440 px sem rolagem lateral e sem erros.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 11:05 (America/Sao_Paulo) — Alecrim no nível dos Plus/Pro do portfólio
 
 **Pedido:** "Veja todos os sites plano plus e pro que tenho e veja o nível do que entrego. Isso tá muito abaixo".
