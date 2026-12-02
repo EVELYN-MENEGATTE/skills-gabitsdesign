@@ -1,5 +1,17 @@
 # LOG
 
+## 2026-12-02 12:45 (America/Sao_Paulo) — Alecrim: rodapé reorganizado
+
+**Pedido:** "No footer as infos que estão embaixo da foto podem ficar em cima dela sem atrapalhar e alinha melhor as outras infos, tira o rolar pra cima, e add botão de contato".
+- A linha "© 2026 Alecrim (i)" e o selo "Site feito por GabitsDesign" agora ficam por cima da gravura, na base, sobre um degradê suave da cor do papel, para ler sem esconder o desenho. No celular cabem numa linha só.
+- "Voltar ao topo" removido.
+- Informações alinhadas numa grade: marca + frase + botão à esquerda, depois três colunas com o mesmo título pequeno e a mesma lista (O sítio, Loja, Contato). No celular: marca e botão em cima, O sítio e Loja lado a lado, Contato embaixo.
+- Botão "Falar no WhatsApp" no rodapé.
+- Correção: a gravura passava por cima do botão e das últimas linhas no desktop; agora as informações ficam acima dela.
+- O balão de créditos (ícone i) continua funcionando sobre a gravura.
+- Verificação: 390 e 1440 px sem rolagem lateral e sem erros.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
 ## 2026-12-02 12:30 (America/Sao_Paulo) — Alecrim: entrega simples, créditos no ícone, pular animação e contato
 
 **Pedidos:** simplificar "Como chega até você"; tirar do rodapé os textos de créditos e pôr um ícone de informação discreto que explica tudo; opção de pular a animação do sérum; faltou informação de contato.

@@ -312,13 +312,19 @@ em{font-style:italic;color:var(--salvia)}
 .form .nota{font-size:13px;color:var(--apoio)}
 
 /* rodapé longo */
-.lf{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(760px,62vw,980px);display:flex;flex-direction:column}
-.lf .info-r{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));gap:36px 40px;padding-top:clamp(56px,7vw,96px)}
-.lf .frase{margin-top:16px;max-width:24ch;font:italic 300 22px/1.35 Fraunces,serif;color:var(--texto)}
-.lf h3{font:600 15px 'Hanken Grotesk',sans-serif;letter-spacing:0;margin-bottom:12px}
-.lf .info-r p,.lf .info-r a{font-size:15px;line-height:1.8;color:var(--apoio)}
-.lf .cena{position:absolute;inset:auto 0 0 0;z-index:1;width:100%;height:68%;object-fit:cover;object-position:50% 100%}
-.lf .legal{position:relative;overflow:visible;z-index:2;margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;padding-block:12px;background:rgba(244,240,232,.92);font-size:13px;color:var(--texto)}
+.lf{position:relative;background:var(--papel);display:flex;flex-direction:column}
+.lf-info{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:36px 40px;padding-top:clamp(56px,7vw,96px);align-items:start}
+.lf-marca{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.lf .frase{max-width:24ch;font:italic 300 22px/1.35 Fraunces,serif;color:var(--texto)}
+.lf-marca .btn{min-height:46px;margin-top:4px}
+.lf-col h3{font:600 13px 'Hanken Grotesk',sans-serif;letter-spacing:.06em;text-transform:none;color:var(--tinta);margin:10px 0 14px}
+.lf-col p,.lf-col li{font-size:15px;line-height:1.5;color:var(--apoio)}
+.lf-col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lf-col a{color:var(--apoio);text-decoration:none}.lf-col a:hover{color:var(--tinta);text-decoration:underline}
+.lf-cena{position:relative;margin-top:clamp(-40px,-3vw,-16px)}
+.lf-cena .cena{display:block;width:100%;height:auto;aspect-ratio:2560/1100;object-fit:cover;object-position:50% 100%}
+.lf-cena::after{content:"";position:absolute;inset:auto 0 0 0;height:110px;background:linear-gradient(180deg,rgba(244,240,232,0),rgba(244,240,232,.92) 70%);pointer-events:none}
+.lf .legal{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap;padding-block:12px 14px;font-size:13px;color:var(--texto)}
 .credito{background:var(--mata);color:#c7cdbf}
 .credito .w{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;flex-wrap:wrap;padding-block:12px}
 .credito p{font-size:14px}
@@ -376,11 +382,16 @@ em{font-style:italic;color:var(--salvia)}
   .posts article:not(:first-child) h3{font-size:20px}
   .montar .lado img{display:none}
   .duo{grid-template-columns:1fr}
-  .lf{min-height:0}.lf .info-r{grid-template-columns:1fr 1fr;gap:28px 20px}.lf .info-r>div:first-child{grid-column:1/-1}
-  .lf .info-r p a{display:inline-block;padding:3px 0}
-  .lf .cena{position:relative;z-index:1;height:auto;aspect-ratio:1/1;margin-top:-22%;object-position:58% 100%}
-  .lf .info-r{padding-bottom:0}
-  .lf .legal{padding-bottom:84px}
+}
+@media (max-width:860px){
+  .lf-info{grid-template-columns:1fr 1fr;gap:28px 20px}
+  .lf-marca{grid-column:1/-1}
+  .lf-col:last-child{grid-column:1/-1}
+  .lf-col:last-child ul{grid-template-columns:1fr;gap:8px}
+  .lf-cena .cena{aspect-ratio:1/1;object-position:58% 100%}
+  .lf .legal{padding-bottom:12px;flex-wrap:nowrap;font-size:12px}
+  .lf .legal .credito-autor{font-size:12px;gap:6px;min-height:40px}.lf .legal .credito-autor svg{width:20px;height:20px}
+  .lf-cena{margin-top:-24px}
 }
 @media (max-width:520px){.fichas{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -628,23 +639,28 @@ em{font-style:italic;color:var(--salvia)}
 </main>
 
 <footer class="lf">
-  <div class="info-r w">
-    <div><a class="marca" href="#inicio" aria-label="Alecrim, voltar ao início"><svg aria-hidden="true"><use href="#ramo"/></svg><span><b>Alecrim</b><small>cosmética botânica</small></span></a><p class="frase">Feito devagar, no tempo da planta.</p></div>
-    <div><h3>O sítio</h3><p>Estrada do Capivari, km 4<br>Colombo, PR<br>Visitas no 1º sábado do mês</p></div>
-    <div><h3>Loja</h3><p><a href="#rotinas">Rotinas</a><br><a href="#ingredientes">Ingredientes</a><br><a href="#diario">Diário</a><br><a href="#antes">Envio e dúvidas</a></p></div>
-    <div><h3>Contato</h3><p><a href="https://wa.me/5541998765432" target="_blank" rel="noopener" style="white-space:nowrap">WhatsApp (41) 99876-5432</a><br><a href="mailto:contato@alecrim.example">contato@alecrim.example</a><br><a href="https://instagram.com/" target="_blank" rel="noopener">@alecrim.sitio</a><br>Seg a sex, 8h às 17h</p></div>
+  <div class="lf-info w">
+    <div class="lf-marca">
+      <a class="marca" href="#inicio" aria-label="Alecrim, voltar ao início"><svg aria-hidden="true"><use href="#ramo"/></svg><span><b>Alecrim</b><small>cosmética botânica</small></span></a>
+      <p class="frase">Feito devagar, no tempo da planta.</p>
+      <a class="btn cheio" href="https://wa.me/5541998765432?text=Ol%C3%A1%2C%20Alecrim!" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#zap"/></svg>Falar no WhatsApp</a>
+    </div>
+    <div class="lf-col"><h3>O sítio</h3><p>Estrada do Capivari, km 4<br>Colombo, PR<br>Visitas no 1º sábado do mês</p></div>
+    <div class="lf-col"><h3>Loja</h3><ul><li><a href="#rotinas">Rotinas</a></li><li><a href="#ingredientes">Ingredientes</a></li><li><a href="#diario">Diário</a></li><li><a href="#antes">Envio e dúvidas</a></li></ul></div>
+    <div class="lf-col"><h3>Contato</h3><ul><li><a href="https://wa.me/5541998765432" target="_blank" rel="noopener">(41) 99876-5432</a></li><li><a href="mailto:contato@alecrim.example">contato@alecrim.example</a></li><li><a href="https://instagram.com/" target="_blank" rel="noopener">@alecrim.sitio</a></li><li>Seg a sex, 8h às 17h</li></ul></div>
   </div>
-  <img class="cena" src="img/canteiro-1600.webp" srcset="img/canteiro-1600.webp 1600w, img/canteiro.webp 2560w" sizes="100vw" alt="" loading="lazy" decoding="async" width="2560" height="1100">
-  <div class="legal w">
-    <span class="esq">© 2026 Alecrim <button class="creditos-btn" type="button" id="cred-btn" aria-expanded="false" aria-controls="creditos" aria-label="Sobre este site e créditos das imagens"><svg aria-hidden="true"><use href="#info"/></svg></button></span>
-    <a href="#inicio" style="color:var(--texto)">Voltar ao topo ↑</a>
-    <a class="credito-autor" href="https://wa.me/5521982057908?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Alecrim%20que%20voc%C3%AA%20fez%20e%20gostei%20muito.%20Quero%20conversar%20sobre%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" aria-label="Site feito por GabitsDesign. Falar no WhatsApp"><svg viewBox="0 0 42921 42921" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M31912.38 34192.89c-3196.26,1653.16 -7740.36,1739.02 -11294.6,727.78 -3177.17,-903.87 -6055.36,-3182.7 -7526.36,-5321.79 -1714.74,-2493.5 530.78,-7811.24 1620.38,-9864.54 1363.22,-2569.1 3456.11,-5455.26 5465.24,-7219.23 325.01,362.03 589.45,1618.97 664.38,2225.08 323.73,2619.01 -610.63,4680.94 -2012.63,6659.58 -994.18,1403.15 -1919.09,1887.05 -2857.69,3035.34 -2400.16,2936.33 -778.09,6616.35 3039.32,6468.92 2605.66,-100.62 5895.46,-1791.82 9701.33,763.86 843.98,566.72 2782.43,1713.86 3200.64,2525zm-30793.77 -9560.78c-583.38,241.85 -1064.52,497.32 -1116.11,1137.16 -98.13,1215.25 2755.45,1043 4457.37,2387.34 1747.18,1380.08 2549.28,3495.03 3545.21,5606.67 1535.68,3255.94 3078.63,5750.86 5918.93,7754.66 617.78,435.82 2195.94,1532.84 3275.91,1390.54 589.38,-77.63 1089.27,-561.06 966.79,-1258.62 -96.24,-547.84 -712.53,-787.4 -1284.65,-1064.65 -3022.72,-1465 -4932.03,-4116.58 -6415.98,-7254.43 -1063.98,-2249.76 -1855.09,-4147.27 -3285.35,-5866.93 -718.54,-863.94 -4124.67,-3634.97 -6062.11,-2831.73zm9438.64 139.2c-1305.29,-4419.4 -1151.39,-7870.12 143.86,-12416.72 694.86,-2439.01 1969.06,-5249.29 3487.88,-7227.05 286.7,-373.36 531.18,-621.62 816.4,-974.42 245.49,-303.7 517.35,-654.67 817.34,-920.87 106.76,153.23 505.62,1706.58 623.58,2047.7 730.74,2111.91 2508.34,4621.73 2641.81,5216.51 -1149.77,1194.62 -2508.67,2555.28 -3643.27,4021.96 -541.09,699.45 -1067.35,1453.06 -1595.03,2298.39 -1296.66,2077.38 -2684.03,5654.28 -3292.56,7954.49zm11399.74 -14004.12c281.78,-148.58 2655.57,-2005.89 3868.53,-2753.43 1082.66,-667.21 3204.75,-1702.93 4529.06,-1989.5 -155.66,1292.34 -664.31,2669.8 -614.61,4161.09l269.84 4804.3c271.93,4510.25 -2633.92,7566.83 -5838.8,9150.99 -1200.01,593.09 -3546.76,1285.19 -3866.71,1850.23 -219.86,388.13 -197.61,987.3 193.36,1325.79 694.93,601.73 2191.02,-171.1 2989.95,-382.67 1002.67,-265.59 2113.8,-427.45 3273.88,-430.15 3727.3,-8.77 6475.6,1816.58 8081.01,4044.49 1811.58,2514.07 2003.26,4775.09 4758.44,7224.15 -439.66,352.86 -3057.66,999.91 -3908.99,1142.96 -3739.51,628.43 -5830.17,701.07 -9591.33,-89.02 -869.07,-182.57 -3278.6,-978.93 -3878.71,-1344.54 1260.71,-86.06 2404.21,100.89 3736.2,-84.91 1072.75,-149.59 2018.16,-369.92 3039.99,-674.43 1637.99,-488.08 4370.91,-1542.76 5034.88,-2637.09 -567.13,-1083.88 -2240.66,-2849.46 -2916.43,-3423.74 -6806.27,-5784.24 -12965.03,134.82 -13951.38,-2886.42 -677.53,-2075.42 2825.93,-3253.58 4728.42,-7232.71 707.88,-1480.57 1128.12,-2947.05 1147.88,-4820.55 28.06,-2660.89 -773.3,-3454.43 -1084.48,-4954.83zm10008.94 -689.6c113.78,-4094.53 2273.64,-6267.4 489.97,-6653.18 -1409.15,-304.77 -5502.87,1516.12 -6539.2,2053.17 -1325.46,686.84 -2707.16,1609.12 -3912.84,2530.46 -380.51,290.81 -757.05,665.8 -1171.75,904.95 -424.15,-790.3 -1104.04,-1681.35 -1574.52,-2526.21 -1519.62,-2729.15 -1244.59,-5715.99 -1985.52,-6205.02 -1053.32,-695.2 -2162.89,798.52 -2621.3,1220.31 -5998.17,5518.79 -8824.1,16671.02 -6104.6,24500.8 1209.99,3483.7 2298.79,4866.08 4659.7,7649.18 600.31,707.68 1230.63,1340.29 2008.38,1999.62 2326.31,1972.1 4867.96,3502.78 7782.91,4564.94 530.1,193.16 2847.58,850.52 3207.72,926.4 4902.49,1032.89 9921.13,352.73 14239.97,-1191.04 1092.64,-390.56 2437.59,-786.45 2474.55,-1667.8 31.29,-744.37 -396.02,-908.86 -866.57,-1252.48 -433.59,-316.58 -710.11,-531.25 -1096.15,-905.49 -1670.9,-1619.98 -2032.26,-2683.49 -3226.81,-4973.71 -1341.64,-2572.34 -3738.43,-4901.48 -6446.87,-5887.3 -2554.06,-929.57 -3640.91,-508.12 -3087.74,-1012.99 4342.45,-3963.22 3631.87,-9082.67 3770.67,-14074.6z"/></svg><span>Site feito por <b>GabitsDesign</b></span></a>
-    <div class="creditos" id="creditos" role="dialog" aria-label="Sobre este site" hidden>
+  <div class="lf-cena">
+    <img class="cena" src="img/canteiro-1600.webp" srcset="img/canteiro-1600.webp 1600w, img/canteiro.webp 2560w" sizes="100vw" alt="" loading="lazy" decoding="async" width="2560" height="1100">
+    <div class="legal w">
+      <span class="esq">© 2026 Alecrim <button class="creditos-btn" type="button" id="cred-btn" aria-expanded="false" aria-controls="creditos" aria-label="Sobre este site e créditos das imagens"><svg aria-hidden="true"><use href="#info"/></svg></button></span>
+      <a class="credito-autor" href="https://wa.me/5521982057908?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Alecrim%20que%20voc%C3%AA%20fez%20e%20gostei%20muito.%20Quero%20conversar%20sobre%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" aria-label="Site feito por GabitsDesign. Falar no WhatsApp"><svg viewBox="0 0 42921 42921" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M31912.38 34192.89c-3196.26,1653.16 -7740.36,1739.02 -11294.6,727.78 -3177.17,-903.87 -6055.36,-3182.7 -7526.36,-5321.79 -1714.74,-2493.5 530.78,-7811.24 1620.38,-9864.54 1363.22,-2569.1 3456.11,-5455.26 5465.24,-7219.23 325.01,362.03 589.45,1618.97 664.38,2225.08 323.73,2619.01 -610.63,4680.94 -2012.63,6659.58 -994.18,1403.15 -1919.09,1887.05 -2857.69,3035.34 -2400.16,2936.33 -778.09,6616.35 3039.32,6468.92 2605.66,-100.62 5895.46,-1791.82 9701.33,763.86 843.98,566.72 2782.43,1713.86 3200.64,2525zm-30793.77 -9560.78c-583.38,241.85 -1064.52,497.32 -1116.11,1137.16 -98.13,1215.25 2755.45,1043 4457.37,2387.34 1747.18,1380.08 2549.28,3495.03 3545.21,5606.67 1535.68,3255.94 3078.63,5750.86 5918.93,7754.66 617.78,435.82 2195.94,1532.84 3275.91,1390.54 589.38,-77.63 1089.27,-561.06 966.79,-1258.62 -96.24,-547.84 -712.53,-787.4 -1284.65,-1064.65 -3022.72,-1465 -4932.03,-4116.58 -6415.98,-7254.43 -1063.98,-2249.76 -1855.09,-4147.27 -3285.35,-5866.93 -718.54,-863.94 -4124.67,-3634.97 -6062.11,-2831.73zm9438.64 139.2c-1305.29,-4419.4 -1151.39,-7870.12 143.86,-12416.72 694.86,-2439.01 1969.06,-5249.29 3487.88,-7227.05 286.7,-373.36 531.18,-621.62 816.4,-974.42 245.49,-303.7 517.35,-654.67 817.34,-920.87 106.76,153.23 505.62,1706.58 623.58,2047.7 730.74,2111.91 2508.34,4621.73 2641.81,5216.51 -1149.77,1194.62 -2508.67,2555.28 -3643.27,4021.96 -541.09,699.45 -1067.35,1453.06 -1595.03,2298.39 -1296.66,2077.38 -2684.03,5654.28 -3292.56,7954.49zm11399.74 -14004.12c281.78,-148.58 2655.57,-2005.89 3868.53,-2753.43 1082.66,-667.21 3204.75,-1702.93 4529.06,-1989.5 -155.66,1292.34 -664.31,2669.8 -614.61,4161.09l269.84 4804.3c271.93,4510.25 -2633.92,7566.83 -5838.8,9150.99 -1200.01,593.09 -3546.76,1285.19 -3866.71,1850.23 -219.86,388.13 -197.61,987.3 193.36,1325.79 694.93,601.73 2191.02,-171.1 2989.95,-382.67 1002.67,-265.59 2113.8,-427.45 3273.88,-430.15 3727.3,-8.77 6475.6,1816.58 8081.01,4044.49 1811.58,2514.07 2003.26,4775.09 4758.44,7224.15 -439.66,352.86 -3057.66,999.91 -3908.99,1142.96 -3739.51,628.43 -5830.17,701.07 -9591.33,-89.02 -869.07,-182.57 -3278.6,-978.93 -3878.71,-1344.54 1260.71,-86.06 2404.21,100.89 3736.2,-84.91 1072.75,-149.59 2018.16,-369.92 3039.99,-674.43 1637.99,-488.08 4370.91,-1542.76 5034.88,-2637.09 -567.13,-1083.88 -2240.66,-2849.46 -2916.43,-3423.74 -6806.27,-5784.24 -12965.03,134.82 -13951.38,-2886.42 -677.53,-2075.42 2825.93,-3253.58 4728.42,-7232.71 707.88,-1480.57 1128.12,-2947.05 1147.88,-4820.55 28.06,-2660.89 -773.3,-3454.43 -1084.48,-4954.83zm10008.94 -689.6c113.78,-4094.53 2273.64,-6267.4 489.97,-6653.18 -1409.15,-304.77 -5502.87,1516.12 -6539.2,2053.17 -1325.46,686.84 -2707.16,1609.12 -3912.84,2530.46 -380.51,290.81 -757.05,665.8 -1171.75,904.95 -424.15,-790.3 -1104.04,-1681.35 -1574.52,-2526.21 -1519.62,-2729.15 -1244.59,-5715.99 -1985.52,-6205.02 -1053.32,-695.2 -2162.89,798.52 -2621.3,1220.31 -5998.17,5518.79 -8824.1,16671.02 -6104.6,24500.8 1209.99,3483.7 2298.79,4866.08 4659.7,7649.18 600.31,707.68 1230.63,1340.29 2008.38,1999.62 2326.31,1972.1 4867.96,3502.78 7782.91,4564.94 530.1,193.16 2847.58,850.52 3207.72,926.4 4902.49,1032.89 9921.13,352.73 14239.97,-1191.04 1092.64,-390.56 2437.59,-786.45 2474.55,-1667.8 31.29,-744.37 -396.02,-908.86 -866.57,-1252.48 -433.59,-316.58 -710.11,-531.25 -1096.15,-905.49 -1670.9,-1619.98 -2032.26,-2683.49 -3226.81,-4973.71 -1341.64,-2572.34 -3738.43,-4901.48 -6446.87,-5887.3 -2554.06,-929.57 -3640.91,-508.12 -3087.74,-1012.99 4342.45,-3963.22 3631.87,-9082.67 3770.67,-14074.6z"/></svg><span>Site feito por <b>GabitsDesign</b></span></a>
+      <div class="creditos" id="creditos" role="dialog" aria-label="Sobre este site" hidden>
       <button type="button" id="cred-fechar" aria-label="Fechar">×</button>
       <h4>Sobre este site</h4>
       <p>Projeto fictício para o portfólio da GabitsDesign. A marca Alecrim, as pessoas, as avaliações, os preços e os contatos foram inventados.</p>
       <p><b>Fotos:</b> Polina Kovaleva (Pexels), Ahmet Koç, Babette Landmesser e Corina Rainer (Unsplash), com licença livre.</p>
       <p><b>Gravuras</b> das plantas, do frasco e do canteiro: desenhadas pela GabitsDesign para este site.</p>
+    </div>
     </div>
   </div>
 </footer>
