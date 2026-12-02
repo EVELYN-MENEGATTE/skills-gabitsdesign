@@ -1,5 +1,20 @@
 # LOG
 
+## 2026-12-02 16:45 (America/Sao_Paulo) — Alecrim: kits voltam a ter foto; 3D só no sérum
+
+**Pedido:** "Nos kits deixa foto mesmo e nao 3d, deixa 3d so nos ingredientes".
+- Cards de rotina (Manhã, Noite, Pele reativa) voltaram às fotos (`img/rotina-manha.webp`, `rotina-noite.webp`, `rotina-reativa.webp`, série de frascos âmbar sobre linho, Polina Kovaleva/Pexels), com os textos alternativos originais.
+- Testadas fotos novas do Unsplash para os kits; descartadas porque mostram rótulos de outras marcas.
+- O 3D fica só na seção "O sérum por dentro", em que os ingredientes entram no frasco.
+- Removidas do artifact e do repositório as 6 imagens `rotina-*-3d*.webp`; o script do estúdio 3D (`src3d/estudio-produtos.fonte.js`) fica guardado.
+- `DESIGN.md`: descrição do card de rotina atualizada.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP.
+
+**Arquivos alterados**
+- Editados: `web-design/estilos/demos/alecrim/index.html`, `DESIGN.md`, `LOG.md`
+- Removidos: `web-design/estilos/demos/alecrim/img/rotina-{manha,noite,reativa}-3d{,-800}.webp`
+- Cópia de segurança (pasta de trabalho): `versoes/index-antes-fotos-kits.html`
+
 ## 2026-12-02 12:55 (America/Sao_Paulo) — Alecrim: animações do plano Plus e menos eyebrows
 
 **Pedido:** "Animacao plus / Tira excesso de eyebrow".

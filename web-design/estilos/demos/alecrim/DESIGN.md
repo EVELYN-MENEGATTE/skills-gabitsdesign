@@ -145,7 +145,7 @@ Cheio sálvia com texto branco; contorno 1 px tinta 35%. Altura 50 px (44 px no 
 ### Chips
 "De manhã / À noite / Pele sensível" com ícone sobre a foto; selo "Indicada para você" sálvia.
 ### Cards / Containers
-Card de rotina: foto 4:3 dos próprios produtos (renderizada em 3D, fundo por rotina: papel de manhã, mata à noite, sálvia-névoa para pele reativa; arquivos `img/rotina-*-3d.webp`), nome, frase de uso, passos numerados (verbo, produto, tamanho, preço), total e botão no pé.
+Card de rotina: foto 4:3 (frascos âmbar sobre linho, `img/rotina-*.webp`; o 3D fica só no sérum), nome, frase de uso, passos numerados (verbo, produto, tamanho, preço), total e botão no pé.
 ### Inputs / Fields
 50 px, borda 1 px, raio 10 px, fundo branco; borda vermelha `#8a3324` quando falta.
 ### Navigation
