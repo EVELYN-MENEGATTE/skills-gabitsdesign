@@ -1,5 +1,31 @@
 # LOG
 
+## 2026-12-02 12:55 (America/Sao_Paulo) — Alecrim: animações do plano Plus e menos eyebrows
+
+**Pedido:** "Animacao plus / Tira excesso de eyebrow".
+
+**Eyebrows (rótulo acima do título)**
+- Saíram de 7 seções: "Como trabalhamos / Colombo, PR", "Rotinas / De manhã…", "Ingredientes", "Avaliações", "Diário · um texto por mês…", "Entrega e pagamento", "Fazer pedido".
+- Ficaram 3, onde dão informação: hero ("Cuidados para o rosto, feitos com plantas"), sérum (agora uma linha só: "Por dentro do sérum de calêndula · 30 ml") e quiz ("Não sabe qual escolher?").
+
+**Animações do catálogo `ANIMACOES-PLUS.md` (Grão 27)** aplicadas no que a página tem:
+- (2) Ingredientes, cartões de entrega e cartões de contato entram em sequência ao rolar; a gravura do ingrediente gira de leve ao entrar.
+- (3) Fotos do diário e do pedido aparecem como cortina que sobe.
+- (9) Botões afundam ao toque (`scale(.96)`); (10) ícone do WhatsApp gira no hover; (13) seta "→" anda no hover; (14) ramo do logo balança no hover.
+- (11) Links de WhatsApp: check + "Abrindo o WhatsApp…" por 1,8 s, em sálvia-escuro (paleta do cliente).
+- (15) Desktop: linha sálvia desliza sob o item do menu da seção visível.
+- (16) Celular: topo sai ao descer e volta ao subir (continua sumindo a 85% do rodapé); (17) WhatsApp flutuante entra e sai com escala; (18) hover só com mouse.
+- Já existiam: entrada do hero, manifesto que acende, frasco 3D (momento autoral), textos pelo horário (19/20).
+- Fora: abas, mapa e tabela de horários (a página não tem).
+- Só com `js` no `<html>`; sem JS e com movimento reduzido o conteúdo aparece direto (conferido).
+- Verificação: sem rolagem lateral em 360/390/768/1024/1440 (em 768 o auditor aponta a foto em zoom dentro de moldura com `overflow:hidden`, não rola); sem erros; detector sem laços infinitos.
+- `DESIGN.md`: seção Motion reescrita pelo catálogo Plus; regra de eyebrow atualizada.
+- Publicado: https://claude.ai/artifact/FHJRUTfUSdsktzfoS3SdHP (versão 1796225876-9478).
+
+**Arquivos alterados**
+- Editados: `web-design/estilos/demos/alecrim/index.html`, `DESIGN.md`, `LOG.md`
+- Cópia de segurança (pasta de trabalho): `versoes/index-antes-animacao-plus.html`
+
 ## 2026-12-02 12:45 (America/Sao_Paulo) — Alecrim: diagramação dos textos no celular e rodapé mais curto
 
 **Pedido:** "Diagrama todos os textos na versão de celular. E o footer agora ficou muito longo."

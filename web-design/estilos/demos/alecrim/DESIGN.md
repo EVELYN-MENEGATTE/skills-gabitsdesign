@@ -125,7 +125,7 @@ Fraunces (300/400, itálico) para títulos, nomes e citações; Hanken Grotesk (
 Nenhum `font-size` em px solto no CSS: tudo passa por essas variáveis. Parágrafos com `text-wrap: pretty`, títulos com `balance`.
 ### Named Rules
 - Itálico colorido em no máximo uma parte do título, e só no hero, em "Cada frasco feito à mão", no sérum e no pedido. As outras seções têm título reto.
-- Cabeçalho de seção com rótulo à esquerda e informação à direita só em "Como trabalhamos", no sérum e nas rotinas; nas outras, só o rótulo.
+- Rótulo acima do título (eyebrow) só no hero ("Cuidados para o rosto, feitos com plantas"), no sérum ("Por dentro do sérum de calêndula · 30 ml") e no quiz. As outras seções começam direto pelo título.
 - Nada de rótulo em caixa alta acima de título.
 
 ## Layout
@@ -154,6 +154,14 @@ Desktop: links + "Fazer pedido". Celular: botão "Menu" abre tela cheia verde-ma
 Seção de 520svh com palco fixo: texto do passo à esquerda, frasco em 3D (Three.js, `js/frasco3d.js`) e cinco gravuras à direita. A planta da vez fica clara e voa até a boca do frasco (posição projetada do 3D); o líquido sobe 1/5 e o nome entra no rótulo curvo. O frasco gira até ficar de frente e, nos últimos 14% da seção, a câmera se aproxima do rótulo completo. "Pular animação ↓". O 3D só baixa perto da seção; o frasco SVG continua como reserva (movimento reduzido, sem WebGL, perda de contexto). Adicional fora do plano Plus.
 
 ## Motion
+Segue o catálogo `ANIMACOES-PLUS.md` (plano Plus), com a curva `--ease`:
+- Listas entram em sequência ao rolar (ingredientes com a gravura girando de leve, cartões de entrega, cartões de contato); atraso de 0,07–0,08 s, repetindo a cada 4. Títulos e parágrafos não animam.
+- Fotos do diário e do pedido aparecem como cortina que sobe (`clip-path`).
+- Botões afundam (`scale(.96)`); ícone do WhatsApp gira de leve no hover; seta "→" anda; ramo do logo balança.
+- Ao tocar num link de WhatsApp: fundo sálvia-escuro, check e "Abrindo o WhatsApp…" por 1,8 s.
+- Desktop: linha sálvia desliza sob o item do menu da seção visível.
+- Celular: o topo sai ao descer e volta ao subir; o WhatsApp flutuante entra e sai com escala.
+- Tudo só com a classe `js` no `<html>`; sem JS e com movimento reduzido, o conteúdo aparece direto.
 - Foco: o frasco 3D. Nenhuma outra seção tem entrada ao rolar.
 - Quiz: opções da pergunta nova entram da direita (320 ms, atraso total 120 ms).
 - Resumo do pedido acende em sálvia (1,2 s) quando a rotina chega do quiz ou do card.
